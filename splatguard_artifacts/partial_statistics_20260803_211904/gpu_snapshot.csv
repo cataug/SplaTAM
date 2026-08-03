@@ -1,0 +1,2 @@
+timestamp, name, memory.total [MiB], memory.used [MiB], memory.free [MiB], utilization.gpu [%]
+2026/08/03 21:19:04.149, NVIDIA A100-PCIE-40GB, 40960 MiB, 3737 MiB, 36591 MiB, 98 %

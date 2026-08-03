@@ -1,0 +1,483 @@
+    PID ELAPSED COMMAND
+      1 2468162 /usr/lib/systemd/systemd --system --deserialize=95 splash
+      2 2468162 [kthreadd]
+      3 2468162 [pool_workqueue_release]
+      4 2468162 [kworker/R-rcu_g]
+      5 2468162 [kworker/R-rcu_p]
+      6 2468162 [kworker/R-slub_]
+      7 2468162 [kworker/R-netns]
+     10 2468162 [kworker/0:0H-events_highpri]
+     12 2468162 [kworker/R-mm_pe]
+     13 2468162 [rcu_tasks_kthread]
+     14 2468162 [rcu_tasks_rude_kthread]
+     15 2468162 [rcu_tasks_trace_kthread]
+     16 2468162 [ksoftirqd/0]
+     17 2468162 [rcu_preempt]
+     18 2468162 [migration/0]
+     19 2468162 [idle_inject/0]
+     20 2468162 [cpuhp/0]
+     21 2468162 [cpuhp/1]
+     22 2468162 [idle_inject/1]
+     23 2468162 [migration/1]
+     24 2468162 [ksoftirqd/1]
+     26 2468162 [kworker/1:0H-events_highpri]
+     27 2468162 [cpuhp/2]
+     28 2468162 [idle_inject/2]
+     29 2468162 [migration/2]
+     30 2468162 [ksoftirqd/2]
+     32 2468162 [kworker/2:0H-events_highpri]
+     33 2468162 [cpuhp/3]
+     34 2468162 [idle_inject/3]
+     35 2468162 [migration/3]
+     36 2468162 [ksoftirqd/3]
+     38 2468162 [kworker/3:0H-events_highpri]
+     39 2468162 [cpuhp/4]
+     40 2468162 [idle_inject/4]
+     41 2468162 [migration/4]
+     42 2468162 [ksoftirqd/4]
+     44 2468162 [kworker/4:0H-events_highpri]
+     45 2468162 [cpuhp/5]
+     46 2468162 [idle_inject/5]
+     47 2468162 [migration/5]
+     48 2468162 [ksoftirqd/5]
+     50 2468162 [kworker/5:0H-events_highpri]
+     51 2468162 [cpuhp/6]
+     52 2468162 [idle_inject/6]
+     53 2468162 [migration/6]
+     54 2468162 [ksoftirqd/6]
+     56 2468162 [kworker/6:0H-events_highpri]
+     57 2468162 [cpuhp/7]
+     58 2468162 [idle_inject/7]
+     59 2468162 [migration/7]
+     60 2468162 [ksoftirqd/7]
+     62 2468162 [kworker/7:0H-events_highpri]
+     63 2468162 [cpuhp/8]
+     64 2468162 [idle_inject/8]
+     65 2468162 [migration/8]
+     66 2468162 [ksoftirqd/8]
+     68 2468162 [kworker/8:0H-events_highpri]
+     69 2468162 [cpuhp/9]
+     70 2468162 [idle_inject/9]
+     71 2468162 [migration/9]
+     72 2468162 [ksoftirqd/9]
+     74 2468162 [kworker/9:0H-events_highpri]
+     75 2468162 [cpuhp/10]
+     76 2468162 [idle_inject/10]
+     77 2468162 [migration/10]
+     78 2468162 [ksoftirqd/10]
+     80 2468162 [kworker/10:0H-events_highpri]
+     81 2468162 [cpuhp/11]
+     82 2468162 [idle_inject/11]
+     83 2468162 [migration/11]
+     84 2468162 [ksoftirqd/11]
+     86 2468162 [kworker/11:0H-events_highpri]
+     87 2468162 [cpuhp/12]
+     88 2468162 [idle_inject/12]
+     89 2468162 [migration/12]
+     90 2468162 [ksoftirqd/12]
+     92 2468162 [kworker/12:0H-events_highpri]
+     93 2468162 [cpuhp/13]
+     94 2468162 [idle_inject/13]
+     95 2468162 [migration/13]
+     96 2468162 [ksoftirqd/13]
+     98 2468162 [kworker/13:0H-events_highpri]
+     99 2468162 [cpuhp/14]
+    100 2468162 [idle_inject/14]
+    101 2468162 [migration/14]
+    102 2468162 [ksoftirqd/14]
+    104 2468162 [kworker/14:0H-events_highpri]
+    105 2468162 [cpuhp/15]
+    106 2468162 [idle_inject/15]
+    107 2468162 [migration/15]
+    108 2468162 [ksoftirqd/15]
+    110 2468162 [kworker/15:0H-events_highpri]
+    111 2468162 [cpuhp/16]
+    112 2468162 [idle_inject/16]
+    113 2468162 [migration/16]
+    114 2468162 [ksoftirqd/16]
+    116 2468162 [kworker/16:0H-events_highpri]
+    117 2468162 [cpuhp/17]
+    118 2468162 [idle_inject/17]
+    119 2468162 [migration/17]
+    120 2468162 [ksoftirqd/17]
+    122 2468162 [kworker/17:0H-events_highpri]
+    123 2468162 [cpuhp/18]
+    124 2468162 [idle_inject/18]
+    125 2468162 [migration/18]
+    126 2468162 [ksoftirqd/18]
+    128 2468162 [kworker/18:0H-events_highpri]
+    129 2468162 [cpuhp/19]
+    130 2468162 [idle_inject/19]
+    131 2468162 [migration/19]
+    132 2468162 [ksoftirqd/19]
+    134 2468162 [kworker/19:0H-events_highpri]
+    135 2468162 [cpuhp/20]
+    136 2468162 [idle_inject/20]
+    137 2468162 [migration/20]
+    138 2468162 [ksoftirqd/20]
+    140 2468162 [kworker/20:0H-events_highpri]
+    141 2468162 [cpuhp/21]
+    142 2468162 [idle_inject/21]
+    143 2468162 [migration/21]
+    144 2468162 [ksoftirqd/21]
+    146 2468162 [kworker/21:0H-events_highpri]
+    147 2468162 [cpuhp/22]
+    148 2468162 [idle_inject/22]
+    149 2468162 [migration/22]
+    150 2468162 [ksoftirqd/22]
+    152 2468162 [kworker/22:0H-events_highpri]
+    153 2468162 [cpuhp/23]
+    154 2468162 [idle_inject/23]
+    155 2468162 [migration/23]
+    156 2468162 [ksoftirqd/23]
+    158 2468162 [kworker/23:0H-events_highpri]
+    159 2468162 [cpuhp/24]
+    160 2468162 [idle_inject/24]
+    161 2468162 [migration/24]
+    162 2468162 [ksoftirqd/24]
+    164 2468162 [kworker/24:0H-events_highpri]
+    165 2468162 [cpuhp/25]
+    166 2468162 [idle_inject/25]
+    167 2468162 [migration/25]
+    168 2468162 [ksoftirqd/25]
+    170 2468162 [kworker/25:0H-events_highpri]
+    171 2468162 [cpuhp/26]
+    172 2468162 [idle_inject/26]
+    173 2468162 [migration/26]
+    174 2468162 [ksoftirqd/26]
+    176 2468162 [kworker/26:0H-events_highpri]
+    177 2468162 [cpuhp/27]
+    178 2468162 [idle_inject/27]
+    179 2468162 [migration/27]
+    180 2468162 [ksoftirqd/27]
+    182 2468162 [kworker/27:0H-events_highpri]
+    183 2468162 [cpuhp/28]
+    184 2468162 [idle_inject/28]
+    185 2468162 [migration/28]
+    186 2468162 [ksoftirqd/28]
+    188 2468162 [kworker/28:0H-events_highpri]
+    189 2468162 [cpuhp/29]
+    190 2468162 [idle_inject/29]
+    191 2468162 [migration/29]
+    192 2468162 [ksoftirqd/29]
+    194 2468162 [kworker/29:0H-events_highpri]
+    195 2468162 [cpuhp/30]
+    196 2468162 [idle_inject/30]
+    197 2468162 [migration/30]
+    198 2468162 [ksoftirqd/30]
+    200 2468162 [kworker/30:0H-events_highpri]
+    201 2468162 [cpuhp/31]
+    202 2468162 [idle_inject/31]
+    203 2468162 [migration/31]
+    204 2468162 [ksoftirqd/31]
+    206 2468162 [kworker/31:0H-events_highpri]
+    207 2468162 [kdevtmpfs]
+    208 2468162 [kworker/R-inet_]
+    209 2468162 [kauditd]
+    211 2468162 [khungtaskd]
+    214 2468162 [oom_reaper]
+    215 2468162 [kworker/R-write]
+    216 2468162 [kcompactd0]
+    217 2468162 [ksmd]
+    220 2468162 [khugepaged]
+    221 2468162 [kworker/R-kinte]
+    222 2468162 [kworker/R-kbloc]
+    223 2468162 [kworker/R-blkcg]
+    224 2468162 [irq/9-acpi]
+    228 2468159 [kworker/R-tpm_d]
+    229 2468159 [kworker/R-ata_s]
+    230 2468159 [kworker/R-md]
+    231 2468159 [kworker/R-md_bi]
+    232 2468159 [kworker/R-edac-]
+    233 2468159 [kworker/R-devfr]
+    234 2468159 [watchdogd]
+    235 2468159 [kworker/R-quota]
+    236 2468159 [kworker/6:1H-kblockd]
+    237 2468156 [kswapd0]
+    238 2468156 [ecryptfs-kthread]
+    239 2468156 [kworker/R-kthro]
+    240 2468156 [kworker/R-acpi_]
+    243 2468156 [scsi_eh_0]
+    244 2468156 [kworker/R-scsi_]
+    245 2468156 [scsi_eh_1]
+    246 2468156 [kworker/R-scsi_]
+    249 2468156 [kworker/R-mld]
+    250 2468156 [kworker/R-ipv6_]
+    257 2468156 [kworker/R-kstrp]
+    271 2468156 [kworker/u65:0]
+    284 2468156 [kworker/R-charg]
+    310 2468156 [kworker/1:1H-kblockd]
+    316 2468156 [kworker/20:1H-kblockd]
+    317 2468156 [kworker/5:1H-kblockd]
+    330 2468156 [kworker/26:1H-kblockd]
+    332 2468156 [kworker/3:1H-kblockd]
+    333 2468156 [kworker/29:1H-kblockd]
+    334 2468156 [kworker/31:1H-kblockd]
+    335 2468156 [kworker/30:1H-kblockd]
+    360 2468156 [kworker/4:1H-kblockd]
+    361 2468156 [kworker/8:1H-kblockd]
+    362 2468156 [kworker/9:1H-kblockd]
+    363 2468156 [kworker/13:1H-kblockd]
+    364 2468156 [kworker/27:1H-kblockd]
+    365 2468156 [kworker/25:1H-kblockd]
+    367 2468156 [kworker/15:1H-kblockd]
+    368 2468156 [kworker/10:1H-kblockd]
+    369 2468156 [kworker/2:1H-kblockd]
+    370 2468156 [kworker/22:1H-kblockd]
+    371 2468156 [kworker/23:1H-kblockd]
+    372 2468156 [kworker/21:1H-kblockd]
+    374 2468156 [kworker/28:1H-kblockd]
+    380 2468156 [kworker/7:1H-kblockd]
+    395 2468156 [kworker/17:1H-kblockd]
+    412 2468156 [kworker/18:1H-kblockd]
+    427 2468156 [kworker/12:1H-kblockd]
+    478 2468156 [scsi_eh_2]
+    479 2468156 [kworker/R-scsi_]
+    480 2468156 [scsi_eh_3]
+    481 2468156 [kworker/R-scsi_]
+    483 2468156 [scsi_eh_4]
+    484 2468156 [kworker/R-scsi_]
+    485 2468156 [scsi_eh_5]
+    486 2468156 [kworker/R-scsi_]
+    487 2468156 [scsi_eh_6]
+    489 2468156 [kworker/R-scsi_]
+    490 2468156 [scsi_eh_7]
+    491 2468156 [kworker/R-scsi_]
+    514 2468155 [kworker/14:1H-kblockd]
+    542 2468154 [kworker/11:1H-kblockd]
+    553 2468154 [kworker/24:1H-kblockd]
+    556 2468154 [jbd2/vda2-8]
+    557 2468154 [kworker/R-ext4-]
+    617 2468154 [kworker/19:1H-kblockd]
+    690 2468154 [kworker/0:1H-kblockd]
+    692 2468154 [kworker/16:1H-kblockd]
+   1068 2468153 [nv_queue]
+   1069 2468153 [nv_queue]
+   1070 2468153 [nv_open_q]
+   1073 2468153 [nvidia-modeset/kthread_q]
+   1074 2468153 [nvidia-modeset/deferred_close_kthread_q]
+   1076 2468153 [irq/82-nvidia]
+   1077 2468153 [irq/83-nvidia]
+   1078 2468153 [irq/84-nvidia]
+   1079 2468153 [irq/85-nvidia]
+   1080 2468153 [irq/86-nvidia]
+   1081 2468153 [irq/87-nvidia]
+   1082 2468153 [nvidia]
+   1083 2468153 [nv_queue]
+   1137 2468152 avahi-daemon: running [tahiti-Standard-PC-i440FX-PIIX-1996.local]
+   1138 2468152 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+   1141 2468152 /usr/libexec/gnome-remote-desktop-daemon --system
+   1144 2468152 /usr/lib/polkit-1/polkitd --no-debug
+   1146 2468152 /usr/libexec/power-profiles-daemon
+   1158 2468152 /usr/sbin/cron -f -P
+   1159 2468152 /usr/libexec/switcheroo-control
+   1165 2468152 /usr/lib/systemd/systemd-logind
+   1167 2468152 /usr/libexec/udisks2/udisksd
+   1193 2468152 avahi-daemon: chroot helper
+   1196 2468152 /usr/sbin/NetworkManager --no-daemon
+   1197 2468152 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+   1253 2468152 /usr/sbin/rsyslogd -n -iNONE
+   1279 2468152 /usr/sbin/ModemManager
+   1369 2468152 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+   1385 2468152 /usr/libexec/colord
+   1424 2468152 [UVM global queue]
+   1425 2468152 [UVM deferred release queue]
+   1426 2468152 [UVM Tools Event Queue]
+   1435 2468152 /usr/sbin/gdm3
+   1436 2468152 /usr/bin/nvidia-persistenced --user nvidia-persistenced --no-persistence-mode --verbose
+   1460 2468151 /usr/local/bin/ollama serve
+   1463 2468151 /usr/sbin/kerneloops --test
+   1469 2468151 /usr/sbin/kerneloops
+   1527 2468151 /usr/libexec/rtkit-daemon
+   2143 2468149 /usr/libexec/upowerd
+   2412 2468149 /usr/sbin/spice-vdagentd
+   2583 2468109 gdm-session-worker [pam/gdm-password]
+   2595 2468104 /usr/lib/systemd/systemd --user --deserialize=57
+   2601 2468104 (sd-pam)
+   2614 2468104 /usr/bin/pipewire
+   2615 2468104 /usr/bin/pipewire -c filter-chain.conf
+   2619 2468104 /usr/bin/wireplumber
+   2620 2468104 /usr/bin/pipewire-pulse
+   2622 2468104 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+   2632 2468104 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+   2666 2468104 /usr/libexec/gdm-x-session --run-script env GNOME_SHELL_SESSION_MODE=ubuntu /usr/bin/gnome-session --session=ubuntu
+   2670 2468104 /usr/lib/xorg/Xorg vt2 -displayfd 3 -auth /run/user/1000/gdm/Xauthority -nolisten tcp -background none -noreset -keeptty -novtswitch -verbose 3
+   2714 2468104 /usr/libexec/xdg-document-portal
+   2718 2468103 /usr/libexec/xdg-permission-store
+   2725 2468103 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+   2851 2468103 /usr/libexec/gnome-session-binary --session=ubuntu
+   2943 2468102 /usr/libexec/at-spi-bus-launcher
+   2950 2468102 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 11 --address=unix:path=/run/user/1000/at-spi/bus_1
+   3086 2468102 /usr/libexec/gcr-ssh-agent --base-dir /run/user/1000/gcr
+   3087 2468102 /usr/libexec/gnome-session-ctl --monitor
+   3101 2468102 /usr/libexec/gvfsd
+   3109 2468102 /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+   3112 2468102 /usr/libexec/gnome-session-binary --systemd-service --session=ubuntu
+   3143 2468102 /usr/bin/gnome-shell
+   3236 2468102 /usr/libexec/mutter-x11-frames
+   3239 2468102 /usr/libexec/at-spi2-registryd --use-gnome-session
+   3328 2468102 /usr/libexec/gnome-shell-calendar-server
+   3336 2468101 /usr/libexec/evolution-source-registry
+   3350 2468101 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.Shell.Notifications
+   3365 2468101 /usr/libexec/goa-daemon
+   3443 2468101 /usr/bin/ibus-daemon --panel disable --xim
+   3444 2468101 /usr/libexec/gsd-a11y-settings
+   3445 2468101 /usr/libexec/gsd-color
+   3448 2468101 /usr/libexec/gsd-datetime
+   3450 2468101 /usr/libexec/gsd-housekeeping
+   3451 2468101 /usr/libexec/gsd-keyboard
+   3453 2468101 /usr/libexec/gsd-media-keys
+   3455 2468101 /usr/libexec/gsd-power
+   3460 2468101 /usr/libexec/gsd-print-notifications
+   3464 2468101 /usr/libexec/gsd-rfkill
+   3469 2468101 /usr/libexec/gsd-screensaver-proxy
+   3474 2468101 /usr/libexec/gsd-sharing
+   3477 2468101 /usr/libexec/gsd-smartcard
+   3479 2468101 /usr/libexec/goa-identity-service
+   3481 2468101 /usr/libexec/gsd-sound
+   3483 2468101 /usr/libexec/gsd-wacom
+   3487 2468101 /usr/libexec/gsd-xsettings
+   3503 2468101 /usr/libexec/evolution-calendar-factory
+   3505 2468101 /usr/bin/spice-vdagent
+   3508 2468101 /usr/libexec/gvfs-udisks2-volume-monitor
+   3554 2468101 /usr/libexec/ibus-memconf
+   3556 2468101 /usr/libexec/ibus-extension-gtk3
+   3558 2468101 /usr/libexec/ibus-x11 --kill-daemon
+   3561 2468101 /usr/libexec/ibus-portal
+   3593 2468101 /usr/libexec/gvfs-goa-volume-monitor
+   3615 2468101 /usr/libexec/evolution-addressbook-factory
+   3623 2468101 /usr/libexec/gsd-printer
+   3629 2468101 /usr/libexec/gvfs-gphoto2-volume-monitor
+   3653 2468101 /usr/libexec/gvfs-mtp-volume-monitor
+   3662 2468101 /usr/libexec/gvfs-afc-volume-monitor
+   3688 2468101 /usr/libexec/evolution-data-server/evolution-alarm-notify
+   3696 2468101 /usr/libexec/gsd-disk-utility-notify
+   3722 2468101 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.ScreenSaver
+   3778 2468101 /usr/libexec/tracker-miner-fs-3
+   3781 2468101 /usr/libexec/ibus-engine-simple
+   3837 2468101 /usr/libexec/dconf-service
+   3856 2468101 /usr/libexec/gvfsd-trash --spawner :1.26 /org/gtk/gvfs/exec_spaw/0
+   3940 2468101 /usr/libexec/xdg-desktop-portal
+   3945 2468101 /usr/libexec/xdg-desktop-portal-gnome
+   4105 2468100 /usr/libexec/gvfsd-metadata
+   4165 2468100 /usr/libexec/xdg-desktop-portal-gtk
+   4378 2468095 /usr/libexec/gvfsd-recent --spawner :1.26 /org/gtk/gvfs/exec_spaw/1
+   4439 2468041 /usr/bin/update-notifier
+   6740 2464550 /usr/libexec/fwupd/fwupd
+   7283 2463617 /usr/bin/ssh-agent -D -a /run/user/1000/keyring/.ssh
+  98148  280207 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+  99523  249543 [kworker/27:0-rcu_gp]
+ 100879  225543 [kworker/12:3-events]
+ 282484 2361260 /snap/snapd/current/usr/bin/snap userd
+ 287348 2356218 /usr/libexec/gnome-terminal-server
+ 328343  224283 [psimon]
+ 328358  224283 /usr/libexec/accounts-daemon
+ 347375  184708 [kworker/15:0-mm_percpu_wq]
+ 347412  182937 [kworker/30:2-events]
+ 347462  181108 [kworker/31:1-mm_percpu_wq]
+ 348447  172828 /usr/bin/nautilus --gapplication-service
+ 348630  172787 bash
+ 504151 2267941 [kworker/R-tls-s]
+ 628013  133203 [kworker/17:2-events]
+ 628116  133175 [kworker/20:0-events]
+ 629555  128754 [kworker/11:1-events]
+ 630113  122943 [kworker/0:2-events]
+ 732520   76741 /usr/sbin/cupsd -l
+ 732541   76741 /usr/sbin/cups-browsed
+ 732568   76734 /usr/lib/cups/notifier/dbus dbus://
+ 732569   76734 /usr/lib/cups/notifier/dbus dbus://
+ 734269   68153 [kworker/4:1-mm_percpu_wq]
+ 737275   57208 [kworker/25:0-cgroup_free]
+ 797822   53480 [kworker/22:0-events]
+ 924886   52891 [kworker/2:2-events_freezable]
+ 925296   52294 [kworker/6:0-events]
+ 927204   49824 bash resume_after_successful_smoke.sh
+ 927358   49819 /home/tahiti/SplaTAM/.conda_splatguard/bin/python -m splatguard.cli run-baseline --max-hours 18 --retry-failed
+ 927359   49819 tee -a /home/tahiti/SplaTAM/splatguard_artifacts/logs/full_pipeline_20260803_072839.log
+ 927834   47930 [kworker/14:3-mm_percpu_wq]
+ 928150   46426 [kworker/8:2-events]
+ 928195   46418 [kworker/23:0-mm_percpu_wq]
+ 928236   46417 [kworker/3:3-mm_percpu_wq]
+ 928276   46007 [kworker/8:0-cgroup_free]
+ 928548   44308 [kworker/7:1-events]
+ 928721   42541 [kworker/1:0-events]
+ 929247   37899 [kworker/13:1-mm_percpu_wq]
+ 929686   35079 [kworker/0:1]
+ 929696   34731 [kworker/27:1-mm_percpu_wq]
+ 929851   33541 [kworker/31:3-rcu_par_gp]
+ 930797   25113 [kworker/20:2]
+ 930825   24268 [kworker/29:2-mm_percpu_wq]
+ 930973   23330 [kworker/6:3]
+ 931067   22708 [kworker/24:0-mm_percpu_wq]
+ 931074   22659 [kworker/28:1-rcu_par_gp]
+ 931228   21756 [kworker/21:2-rcu_gp]
+ 931235   21517 [kworker/13:3-cgwb_release]
+ 931411   19716 [kworker/23:2]
+ 931907   15508 [kworker/14:2]
+ 931909   15418 [kworker/28:2-rcu_par_gp]
+ 931916   15418 [kworker/26:1]
+ 931918   15418 [kworker/3:0]
+ 931986   13737 [kworker/15:2-cgroup_release]
+ 932228   11908 [kworker/10:1]
+ 932230   11908 [kworker/26:0-events]
+ 932248   11077 [kworker/18:0-mm_percpu_wq]
+ 932273   10710 [kworker/16:3-events]
+ 932286   10137 [kworker/19:3-cgroup_release]
+ 932457    9119 [kworker/10:0-events]
+ 932898    7983 [kworker/9:0-events]
+ 932970    7737 [kworker/17:0]
+ 933010    7438 /home/tahiti/Malashin_Projects/.venv_a100/bin/python -u /home/tahiti/DIMA/TFM/AR03_PROJECT/artifacts/TFM2_control/run_tfm2_followup.py
+ 933011    7438 /home/tahiti/Malashin_Projects/.venv_a100/bin/python -u /home/tahiti/DIMA/TFM/AR03_PROJECT/src/trace_tfm_v2_fixed_base_followup.py
+ 933439    5911 [kworker/7:3]
+ 933633    5517 /home/tahiti/Malashin_Projects/.venv_a100/bin/python -Xfrozen_modules=off -m ipykernel_launcher -f /home/tahiti/.local/share/jupyter/runtime/kernel-92d68227-f796-4db5-9b36-895d008aa6a0.json
+ 933729    5337 [kworker/5:2]
+ 933778    4744 [kworker/9:1-rcu_par_gp]
+ 933794    4744 [kworker/18:3-cgroup_free]
+ 933945    3533 [kworker/4:3]
+ 934055    2941 [kworker/16:2]
+ 934068    2548 [kworker/24:1-rcu_par_gp]
+ 934074    2548 [kworker/29:1]
+ 934076    2548 [kworker/25:2-events]
+ 934093    1899 [kworker/12:0-cgroup_free]
+ 934097    1708 [kworker/11:3]
+ 934098    1668 [kworker/u64:2-events_power_efficient]
+ 934102    1588 [kworker/30:0]
+ 934110    1117 [kworker/22:1]
+ 934183    1108 [kworker/2:0]
+ 934185    1108 [kworker/21:0-events]
+ 934204     627 [kworker/u64:0-events_unbound]
+ 934208     527 [kworker/1:3]
+ 934209     521 [kworker/u64:4-ext4-rsv-conversion]
+ 934250      69 /home/tahiti/SplaTAM/.conda_splatguard/bin/python scripts/splatguard_slam.py /home/tahiti/SplaTAM/splatguard_artifacts/generated_configs/baseline/baseline__replica__office1__test__depth_noise_s2__seed42__none.py
+ 934384      23 /usr/libexec/fprintd
+ 934385      23 [kworker/27:2]
+ 934386      23 [kworker/28:0-events]
+ 934398      23 [kworker/u64:1-events_unbound]
+ 934405      19 gjs /usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js -E -P /usr/share/gnome-shell/extensions/ding@rastersoft.com/app
+ 934464      12 bash
+ 934479       0 python scripts/collect_partial_statistics.py
+ 934480       0 tee splatguard_artifacts/logs/collect_partial_statistics_20260803_211903.log
+ 934513       0 ps -eo pid,etimes,args
+1944262 1794040 /snap/snapd-desktop-integration/391/usr/bin/user-session-helper /snap/snapd-desktop-integration/391/usr/bin/snapd-desktop-integration
+1944619 1794039 /snap/snapd-desktop-integration/391/usr/bin/snapd-desktop-integration
+2048928 1763163 /home/tahiti/ConserveFM/.venv_data/bin/python -u /home/tahiti/ConserveFM/tools/download_era5_parallel_raw.py
+2275999 1557492 bash
+2373989 1518316 /usr/libexec/gvfsd-network --spawner :1.26 /org/gtk/gvfs/exec_spaw/2
+2373998 1518316 /usr/libexec/gvfsd-dnssd --spawner :1.26 /org/gtk/gvfs/exec_spaw/3
+2684605 1263572 /usr/lib/systemd/systemd-journald
+2684768 1263571 /usr/lib/systemd/systemd-timesyncd
+2684960 1263570 /usr/lib/systemd/systemd-udevd
+2684963 1263570 [psimon]
+2685117 1263569 /usr/lib/systemd/systemd-oomd
+2685438 1263568 /usr/lib/systemd/systemd-resolved
+3135755  914738 /snap/snapd/current/usr/lib/snapd/snapd
+3668776  422343 [kworker/5:0-events]
+4041674  378344 tmux new -s jupyter
+4041675  378344 -bash
+4041688  378329 /usr/bin/python3 /usr/bin/jupyter-notebook
+4041998  376812 -bash
+4042341  375925 /usr/bin/python3 /usr/bin/jupyter-notebook --no-browser --port=8888
+4042493  375820 [vidmem lazy free]
+4042494  375820 [UVM GPU1 BH]
+4042495  375820 [UVM GPU1 KC]
+4045416  314343 [kworker/19:0-mm_percpu_wq]

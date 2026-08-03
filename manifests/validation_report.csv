@@ -1,0 +1,8 @@
+check,value,status
+at_least_one_sequence,12,PASS
+at_least_one_frame_pair,23443,PASS
+missing_rgb_files,0,PASS
+missing_depth_files,0,PASS
+frames_without_pose,168,WARN
+duplicate_frame_keys,0,PASS
+all_selected_sequences_available,0,PASS

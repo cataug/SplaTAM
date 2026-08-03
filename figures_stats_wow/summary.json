@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-08-03T21:30:38.859118",
+  "source_folder": "/home/tahiti/SplaTAM/splatguard_artifacts/paper_ready_partial_20260803_212937",
+  "output_folder": "/home/tahiti/SplaTAM/figures_stats_wow",
+  "num_runs": 26,
+  "num_sequences": 4,
+  "num_splits": 3,
+  "mean_ate_rmse_cm": 59.47726768521378,
+  "median_ate_rmse_cm": 8.513224238793855,
+  "mean_runtime_s": 1.5091483789453142
+}

@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-08-03T21:29:37.712581",
+  "source_snapshot": "/home/tahiti/SplaTAM/splatguard_artifacts/partial_statistics_20260803_211904",
+  "output_folder": "/home/tahiti/SplaTAM/splatguard_artifacts/paper_ready_partial_20260803_212937",
+  "completed_runs": 26,
+  "valid_frames": 31000,
+  "datasets": [
+    "Replica"
+  ],
+  "sequences": [
+    "office0",
+    "office1",
+    "room0",
+    "room1"
+  ],
+  "splits": {
+    "test": 5,
+    "train": 14,
+    "validation": 7
+  },
+  "mean_ate_rmse_m": 0.5947726768521377,
+  "median_ate_rmse_m": 0.08513224238793854,
+  "mean_frame_runtime_s": 1.5091483789453142
+}

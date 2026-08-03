@@ -1,0 +1,9 @@
+{
+  "created_at": "2026-08-03T21:31:15.096775",
+  "source_folder": "/home/tahiti/SplaTAM/splatguard_artifacts/paper_ready_partial_20260803_212937",
+  "output_folder": "/home/tahiti/SplaTAM/figures_qualitative_wow",
+  "num_candidates": 26,
+  "num_worst_cards": 6,
+  "num_best_cards": 6,
+  "num_clean_cards": 4
+}

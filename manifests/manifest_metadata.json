@@ -1,0 +1,41 @@
+{
+  "created_utc": "2026-08-02T04:17:27.110563+00:00",
+  "project_root": "/home/tahiti/SplaTAM",
+  "data_root": "/home/tahiti/SplaTAM/data",
+  "frame_manifest_rows": 23443,
+  "sequence_manifest_rows": 12,
+  "datasets": [
+    "Replica",
+    "TUM_RGBD"
+  ],
+  "pairing": {
+    "Replica": "matched by numeric frame index",
+    "TUM_RGBD": {
+      "rgb_depth_max_time_difference_seconds": 0.05,
+      "pose_max_time_difference_seconds": 0.1
+    }
+  },
+  "recommended_split": {
+    "train": [
+      "Replica/room0",
+      "Replica/office0",
+      "TUM_RGBD/rgbd_dataset_freiburg1_desk"
+    ],
+    "validation": [
+      "Replica/room1",
+      "TUM_RGBD/rgbd_dataset_freiburg1_room"
+    ],
+    "test": [
+      "Replica/office1",
+      "TUM_RGBD/rgbd_dataset_freiburg2_360_kidnap",
+      "TUM_RGBD/rgbd_dataset_freiburg2_desk_with_person"
+    ]
+  },
+  "perturbation_repository": {
+    "path": "external/SLAM-under-Perturbation",
+    "commit": "1be0e52",
+    "commit_date": "2025-04-09",
+    "commit_title": "Update README.md",
+    "remote": "https://github.com/Xiaohao-Xu/SLAM-under-Perturbation.git"
+  }
+}

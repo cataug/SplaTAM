@@ -1,0 +1,29 @@
+SPLATGUARD PARTIAL STATISTICS
+Created: 2026-08-03T21:19:08.172943
+Folder: /home/tahiti/SplaTAM/splatguard_artifacts/partial_statistics_20260803_211904
+
+STATUS COUNTS
+baseline: complete = 26
+baseline: failed = 14
+baseline: running = 1
+final: failed = 14
+unlisted: complete = 1
+
+CSV files indexed: 27
+JSON files indexed: 80
+Numeric statistics: 1944
+
+MAIN OUTPUTS
+run_status.csv
+status_counts.csv
+completed_runs.csv
+partial_and_running_runs.csv
+failed_runs.csv
+key_metrics_per_run.csv
+key_metrics_long.csv
+numeric_statistics_per_run.csv
+numeric_statistics_pooled.csv
+json_metrics_all.csv
+merged_csv/
+runs/
+logs/

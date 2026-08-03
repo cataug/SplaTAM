@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-08-03T21:19:08.172943",
+  "snapshot_dir": "/home/tahiti/SplaTAM/splatguard_artifacts/partial_statistics_20260803_211904",
+  "manifest_files": [
+    "/home/tahiti/SplaTAM/splatguard_artifacts/experiment_manifest.csv",
+    "/home/tahiti/SplaTAM/splatguard_artifacts/final_experiment_manifest.csv"
+  ],
+  "runs_total": 56,
+  "status_counts": [
+    {
+      "stage": "baseline",
+      "status": "complete",
+      "runs": 26
+    },
+    {
+      "stage": "baseline",
+      "status": "failed",
+      "runs": 14
+    },
+    {
+      "stage": "baseline",
+      "status": "running",
+      "runs": 1
+    },
+    {
+      "stage": "final",
+      "status": "failed",
+      "runs": 14
+    },
+    {
+      "stage": "unlisted",
+      "status": "complete",
+      "runs": 1
+    }
+  ],
+  "csv_files": 27,
+  "json_files": 80,
+  "numeric_statistics": 1944,
+  "warnings": []
+}

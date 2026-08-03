@@ -1,0 +1,17 @@
+panel,run_id,output_dir,image_path,ate_rmse_cm,sequence,split,corruption,severity
+worst,baseline__replica__room1__validation__clean__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,947.9479596630808,room1,validation,clean,0.0
+worst,baseline__replica__room1__validation__depth_noise_s1__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,207.42986579170602,room1,validation,depth_noise,1.0
+worst,baseline__replica__office0__train__rgb_depth_desync_s2__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,100.44058616065496,office0,train,rgb_depth_desync,2.0
+worst,baseline__replica__room1__validation__rgb_depth_desync_s1__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,63.01485195311217,room1,validation,rgb_depth_desync,1.0
+worst,baseline__replica__room1__validation__depth_noise_s2__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,36.25252192046451,room1,validation,depth_noise,2.0
+worst,baseline__replica__room1__validation__motion_blur_s2__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,33.610047467095875,room1,validation,motion_blur,2.0
+best,baseline__replica__room0__train__motion_blur_s2__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,0.9991974488107701,room0,train,motion_blur,2.0
+best,baseline__replica__office1__test__motion_blur_s2__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,1.00824471143376,office1,test,motion_blur,2.0
+best,baseline__replica__office1__test__motion_blur_s3__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,1.05759132794417,office1,test,motion_blur,3.0
+best,baseline__replica__room0__train__clean__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,1.11137305772177,room0,train,clean,0.0
+best,baseline__replica__office1__test__clean__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,1.1269034207366,office1,test,clean,0.0
+best,baseline__replica__room0__train__motion_blur_s1__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,1.21470130744684,room0,train,motion_blur,1.0
+clean,baseline__replica__room0__train__clean__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,1.11137305772177,room0,train,clean,0.0
+clean,baseline__replica__office1__test__clean__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,1.1269034207366,office1,test,clean,0.0
+clean,baseline__replica__office0__train__clean__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,19.9278888810385,office0,train,clean,0.0
+clean,baseline__replica__room1__validation__clean__seed42__none,.,external/SLAM-under-Perturbation/benchmark/GO-SLAM/images/ETH3D-RGB-D.png,947.9479596630808,room1,validation,clean,0.0

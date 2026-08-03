@@ -1,0 +1,67 @@
+SPLATGUARD COMPLETE PIPELINE
+============================
+
+Target repository:
+  /home/tahiti/SplaTAM
+
+The bundle does not overwrite README.md or scripts/splatam.py.
+It creates scripts/splatguard_slam.py as an instrumented copy.
+
+1. Activate the same Python/Conda environment in which ordinary SplaTAM runs.
+2. Extract this bundle directly into /home/tahiti/SplaTAM.
+3. Run:
+
+   cd /home/tahiti/SplaTAM
+   bash install_splatguard.sh
+
+4. First CUDA integration smoke check (recommended):
+
+   python3 -m splatguard.cli smoke-gpu
+
+   This runs only 40 Replica frames and verifies that diagnostics are written.
+
+5. Build the full manifests:
+
+   python3 -m splatguard.cli build-baseline
+   python3 -m splatguard.cli status
+
+6. Full resumable run:
+
+   bash run_all_splatguard.sh
+
+   One-day budgeted run:
+
+   bash run_one_day_splatguard.sh
+
+   Override budgets without editing files:
+
+   SG_BASELINE_HOURS=17 SG_FINAL_HOURS=6 bash run_one_day_splatguard.sh
+
+7. Status:
+
+   python3 -m splatguard.cli status
+   python3 -m splatguard.cli status --final
+
+8. Retry only failed/pending runs:
+
+   python3 -m splatguard.cli run-baseline --retry-failed
+   python3 -m splatguard.cli run-final --retry-failed
+
+Outputs:
+  splatguard_artifacts/experiment_manifest.csv
+  splatguard_artifacts/final_experiment_manifest.csv
+  splatguard_artifacts/runs/baseline/*
+  splatguard_artifacts/runs/final/*
+  splatguard_artifacts/derived/all_frames_labeled.csv
+  splatguard_artifacts/derived/all_frames_scored.csv
+  splatguard_artifacts/models/tcn/
+  splatguard_artifacts/policies/pareto_front.csv
+  splatguard_artifacts/policies/nsga2_knee.json
+  splatguard_artifacts/reports/
+
+Implemented online actions:
+  accept
+  refine: additional camera-pose optimization iterations
+  freeze: suppress map update and optionally roll back to the pre-tracking pose
+
+No additional datasets are downloaded. Corruptions are generated on the fly.

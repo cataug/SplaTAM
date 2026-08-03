@@ -1,0 +1,12 @@
+split,corruption,runs,ate_rmse_cm
+test,clean,1,1.1269034207366
+test,depth_noise,1,2.8105533068491497
+test,motion_blur,3,1.1351565916724766
+train,clean,2,10.519630969380135
+train,depth_noise,4,6.56816427532765
+train,motion_blur,4,4.328515639848957
+train,rgb_depth_desync,4,31.295080175005722
+validation,clean,1,947.9479596630808
+validation,depth_noise,2,121.84119385608527
+validation,motion_blur,2,31.2844600448174
+validation,rgb_depth_desync,2,47.530231774289646

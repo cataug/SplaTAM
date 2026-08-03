@@ -1,0 +1,8 @@
+dataset,split,sequences,selected_sequences,rgb_frames,depth_frames,paired_frames,frames_with_pose
+Replica,extra,4,0,8000,8000,8000,8000
+Replica,test,1,1,2000,2000,2000,2000
+Replica,train,2,2,4000,4000,4000,4000
+Replica,validation,1,1,2000,2000,2000,2000
+TUM_RGBD,test,2,2,5498,5506,5488,5320
+TUM_RGBD,train,1,1,613,595,595,595
+TUM_RGBD,validation,1,1,1362,1360,1360,1360

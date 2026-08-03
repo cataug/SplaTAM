@@ -1,0 +1,39 @@
+from importlib.machinery import SourceFileLoader
+import copy
+
+_base = SourceFileLoader('sg_base_final__tum_rgbd__freiburg2_360_kidnap__real_test__clean__seed42__nsga2', r'/home/tahiti/SplaTAM/configs/tum/splatam.py').load_module()
+config = copy.deepcopy(_base.config)
+config['workdir'] = r'/home/tahiti/SplaTAM/splatguard_artifacts/runs/final'
+config['run_name'] = r'final__tum_rgbd__freiburg2_360_kidnap__real_test__clean__seed42__nsga2'
+config['seed'] = 42
+config['primary_device'] = 'cuda:0'
+config['use_wandb'] = False
+config['report_iter_progress'] = False
+config['report_global_progress_every'] = 100000
+config['eval_every'] = 100
+config['map_every'] = 2
+config['keyframe_every'] = 10
+config['mapping_window_size'] = 20
+config['save_checkpoints'] = False
+config['load_checkpoint'] = False
+config['scene_radius_depth_ratio'] = 2
+config['tracking']['num_iters'] = 30
+config['tracking']['use_depth_loss_thres'] = False
+config['tracking']['visualize_tracking_loss'] = False
+config['mapping']['num_iters'] = 10
+config['mapping']['pruning_dict']['stop_after'] = max(1, 10)
+config['mapping']['pruning_dict']['prune_every'] = max(1, 10)
+config['data']['basedir'] = r'/home/tahiti/SplaTAM/data/TUM_RGBD'
+config['data']['gradslam_data_cfg'] = r'/home/tahiti/SplaTAM/configs/data/TUM/freiburg2_xyz.yaml'
+config['data']['sequence'] = r'rgbd_dataset_freiburg2_360_kidnap'
+config['data']['desired_image_height'] = 480
+config['data']['desired_image_width'] = 640
+config['data']['tracking_image_height'] = 480
+config['data']['tracking_image_width'] = 640
+config['data']['densification_image_height'] = 240
+config['data']['densification_image_width'] = 320
+config['data']['start'] = 0
+config['data']['end'] = -1
+config['data']['stride'] = 1
+config['data']['num_frames'] = -1
+config['splatguard'] = {'enabled': True, 'mode': 'policy', 'dataset': 'TUM_RGBD', 'sequence': 'rgbd_dataset_freiburg2_360_kidnap', 'split': 'real_test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'final__tum_rgbd__freiburg2_360_kidnap__real_test__clean__seed42__nsga2', 'policy_name': 'nsga2', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/policies/nsga2_knee.json', 'device': 'cuda:0', 'window': 10}

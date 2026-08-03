@@ -1,0 +1,13 @@
+SPLATGUARD PAPER-READY PARTIAL RESULTS
+Source snapshot: /home/tahiti/SplaTAM/splatguard_artifacts/partial_statistics_20260803_211904
+Completed runs: 26
+Valid frames: 31000
+Sequences: office0, office1, room0, room1
+Mean ATE RMSE: 0.594773 m
+Median ATE RMSE: 0.085132 m
+Mean runtime/frame: 1.5091 s
+
+IMPORTANT:
+Only completed trajectory_summary.json records are included.
+Old FAILED.json markers are excluded.
+Running and partial runs are excluded.
