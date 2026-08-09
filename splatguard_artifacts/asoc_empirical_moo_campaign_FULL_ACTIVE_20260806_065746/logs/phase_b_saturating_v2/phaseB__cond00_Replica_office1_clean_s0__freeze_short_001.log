@@ -1,0 +1,220 @@
+
+========================================================================================================================
+RUN_ID=phaseB__cond00_Replica_office1_clean_s0__freeze_short_001
+GPU=0
+CONFIG=/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/configs/phase_b/phaseB__cond00_Replica_office1_clean_s0__freeze_short_001.py
+OUTPUT_DIR=/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__freeze_short_001
+CMD=/home/tahiti/SplaTAM/.conda_splatguard/bin/python scripts/splatguard_slam.py /home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/configs/phase_b/phaseB__cond00_Replica_office1_clean_s0__freeze_short_001.py
+========================================================================================================================
+System Paths:
+/home/tahiti/SplaTAM
+/home/tahiti/SplaTAM/scripts
+/home/tahiti/SplaTAM
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python310.zip
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/lib-dynload
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages
+Seed set to: 42 (type: <class 'int'>)
+Loaded Config:
+{'workdir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/runs/phase_b', 'run_name': 'phaseB__cond00_Replica_office1_clean_s0__freeze_short_001', 'seed': 42, 'primary_device': 'cuda:0', 'map_every': 2, 'keyframe_every': 10, 'mapping_window_size': 24, 'report_global_progress_every': 100000, 'eval_every': 100, 'scene_radius_depth_ratio': 3, 'mean_sq_dist_method': 'projective', 'gaussian_distribution': 'isotropic', 'report_iter_progress': False, 'load_checkpoint': False, 'checkpoint_time_idx': 0, 'save_checkpoints': False, 'checkpoint_interval': 100, 'use_wandb': False, 'wandb': {'entity': 'theairlab', 'project': 'SplaTAM', 'group': 'Replica', 'name': 'room0_0', 'save_qual': False, 'eval_save_qual': True}, 'data': {'basedir': '/home/tahiti/SplaTAM/data/Replica', 'gradslam_data_cfg': '/home/tahiti/SplaTAM/configs/data/replica.yaml', 'sequence': 'office1', 'desired_image_height': 680, 'desired_image_width': 1200, 'tracking_image_height': 680, 'tracking_image_width': 1200, 'densification_image_height': 340, 'densification_image_width': 600, 'start': 0, 'end': -1, 'stride': 1, 'num_frames': -1}, 'tracking': {'use_gt_poses': False, 'forward_prop': True, 'num_iters': 10, 'use_sil_for_loss': True, 'sil_thres': 0.99, 'use_l1': True, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0, 'rgb_colors': 0.0, 'unnorm_rotations': 0.0, 'logit_opacities': 0.0, 'log_scales': 0.0, 'cam_unnorm_rots': 0.0004, 'cam_trans': 0.002}, 'use_depth_loss_thres': False, 'visualize_tracking_loss': False}, 'mapping': {'num_iters': 10, 'add_new_gaussians': True, 'sil_thres': 0.5, 'use_l1': True, 'use_sil_for_loss': False, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0001, 'rgb_colors': 0.0025, 'unnorm_rotations': 0.001, 'logit_opacities': 0.05, 'log_scales': 0.001, 'cam_unnorm_rots': 0.0, 'cam_trans': 0.0}, 'prune_gaussians': True, 'pruning_dict': {'start_after': 0, 'remove_big_after': 0, 'stop_after': 10, 'prune_every': 10, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities': False, 'reset_opacities_every': 500}, 'use_gaussian_splatting_densification': False, 'densify_dict': {'start_after': 500, 'remove_big_after': 3000, 'stop_after': 5000, 'densify_every': 100, 'grad_thresh': 0.0002, 'num_to_split_into': 2, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities_every': 3000}}, 'viz': {'render_mode': 'color', 'offset_first_viz_cam': True, 'show_sil': False, 'visualize_cams': True, 'viz_w': 600, 'viz_h': 340, 'viz_near': 0.01, 'viz_far': 100.0, 'view_scale': 2, 'viz_fps': 5, 'enter_interactive_post_online': True}, 'splatguard': {'enabled': True, 'mode': 'policy', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__lhs_07', 'policy_name': 'freeze_short_001', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/policies/phaseB__cond00_Replica_office1_clean_s0__freeze_short_001.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.999, 'tau_freeze': 0.001, 'freeze_len': 1, 'n_extra': 0, 'extra_iters': 0, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__lhs_07'}, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__freeze_short_001', 'policy': 'asoc', 'policy_name': 'freeze_short_001', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/policies/phaseB__cond00_Replica_office1_clean_s0__freeze_short_001.json', 'tau_refine': 0.999, 'tau_freeze': 0.001, 'freeze_len': 1, 'n_extra': 0, 'extra_iters': 0, 'asoc': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__lhs_07', 'policy_name': 'lhs_07', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/policies/phaseB__cond00_Replica_office1_clean_s0__lhs_07.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.873723, 'tau_freeze': 0.653217, 'freeze_len': 3, 'n_extra': 2, 'extra_iters': 2, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__lhs_07'}, 'guard': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__lhs_07', 'policy_name': 'lhs_07', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/policies/phaseB__cond00_Replica_office1_clean_s0__lhs_07.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.873723, 'tau_freeze': 0.653217, 'freeze_len': 3, 'n_extra': 2, 'extra_iters': 2, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__lhs_07'}, 'splatguard_policy': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__lhs_07', 'policy_name': 'lhs_07', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/policies/phaseB__cond00_Replica_office1_clean_s0__lhs_07.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.873723, 'tau_freeze': 0.653217, 'freeze_len': 3, 'n_extra': 2, 'extra_iters': 2, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__lhs_07'}, 'experiment': {'seed': 42}}
+Loading Dataset ...
+  0%|          | 0/2000 [00:00<?, ?it/s]
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0][A
+Tracking Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  8.25it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0][ATracking Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  8.23it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0]
+
+Selected Keyframes at Frame 0: [0]
+
+Mapping Time Step: 0:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 0:  10%|█         | 1/10 [00:00<00:06,  1.38it/s][A
+Mapping Time Step: 0:  20%|██        | 2/10 [00:01<00:03,  2.17it/s][A
+Mapping Time Step: 0:  30%|███       | 3/10 [00:01<00:02,  2.92it/s][A
+Mapping Time Step: 0:  40%|████      | 4/10 [00:01<00:01,  3.59it/s][A
+Mapping Time Step: 0:  50%|█████     | 5/10 [00:01<00:01,  3.91it/s][A
+Mapping Time Step: 0:  60%|██████    | 6/10 [00:01<00:00,  4.05it/s][A
+Mapping Time Step: 0:  70%|███████   | 7/10 [00:02<00:00,  4.41it/s][A
+Mapping Time Step: 0:  80%|████████  | 8/10 [00:02<00:00,  4.30it/s][A
+Mapping Time Step: 0:  90%|█████████ | 9/10 [00:02<00:00,  4.71it/s][A
+Mapping Time Step: 0: 100%|██████████| 10/10 [00:02<00:00,  5.04it/s][AMapping Time Step: 0: 100%|██████████| 10/10 [00:02<00:00,  3.86it/s]
+
+Mapping Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+Mapping Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 0 | Frame 0 | PSNR: 38.76791 | Depth RMSE: 0.01216171 | L1=0.01216171][A
+Mapping Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  4.99it/s, Time-Step: 0 | Frame 0 | PSNR: 38.76791 | Depth RMSE: 0.01216171 | L1=0.01216171][AMapping Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  4.98it/s, Time-Step: 0 | Frame 0 | PSNR: 38.76791 | Depth RMSE: 0.01216171 | L1=0.01216171]
+  0%|          | 1/2000 [00:04<2:36:58,  4.71s/it]
+Tracking Time Step: 1:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 1:  10%|█         | 1/10 [00:00<00:05,  1.61it/s][A
+Tracking Time Step: 1:  20%|██        | 2/10 [00:01<00:04,  1.68it/s][A
+Tracking Time Step: 1:  30%|███       | 3/10 [00:01<00:04,  1.68it/s][A
+Tracking Time Step: 1:  40%|████      | 4/10 [00:02<00:03,  1.62it/s][A
+Tracking Time Step: 1:  50%|█████     | 5/10 [00:03<00:03,  1.64it/s][A
+Tracking Time Step: 1:  60%|██████    | 6/10 [00:03<00:02,  1.64it/s][A
+Tracking Time Step: 1:  70%|███████   | 7/10 [00:04<00:01,  1.61it/s][A
+Tracking Time Step: 1:  80%|████████  | 8/10 [00:04<00:01,  1.61it/s][A
+Tracking Time Step: 1:  90%|█████████ | 9/10 [00:05<00:00,  1.58it/s][A
+Tracking Time Step: 1: 100%|██████████| 10/10 [00:06<00:00,  1.60it/s][ATracking Time Step: 1: 100%|██████████| 10/10 [00:06<00:00,  1.62it/s]
+
+Selected Keyframes at Frame 1: [0, 1]
+
+Mapping Time Step: 1:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 1:  10%|█         | 1/10 [00:00<00:04,  2.23it/s][A
+Mapping Time Step: 1:  20%|██        | 2/10 [00:00<00:02,  3.94it/s][A
+Mapping Time Step: 1:  30%|███       | 3/10 [00:00<00:01,  3.87it/s][A
+Mapping Time Step: 1:  40%|████      | 4/10 [00:01<00:01,  3.64it/s][A
+Mapping Time Step: 1:  50%|█████     | 5/10 [00:01<00:01,  3.64it/s][A
+Mapping Time Step: 1:  60%|██████    | 6/10 [00:01<00:01,  3.62it/s][A
+Mapping Time Step: 1:  70%|███████   | 7/10 [00:01<00:00,  3.85it/s][A
+Mapping Time Step: 1:  80%|████████  | 8/10 [00:02<00:00,  3.61it/s][A
+Mapping Time Step: 1:  90%|█████████ | 9/10 [00:02<00:00,  3.69it/s][A
+Mapping Time Step: 1: 100%|██████████| 10/10 [00:02<00:00,  3.79it/s][AMapping Time Step: 1: 100%|██████████| 10/10 [00:02<00:00,  3.66it/s]
+  0%|          | 2/2000 [00:14<4:19:36,  7.80s/it]
+Tracking Time Step: 2:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 2:  10%|█         | 1/10 [00:00<00:07,  1.15it/s][A
+Tracking Time Step: 2:  20%|██        | 2/10 [00:01<00:06,  1.19it/s][A
+Tracking Time Step: 2:  30%|███       | 3/10 [00:02<00:05,  1.32it/s][A
+Tracking Time Step: 2:  40%|████      | 4/10 [00:03<00:04,  1.33it/s][A
+Tracking Time Step: 2:  50%|█████     | 5/10 [00:03<00:03,  1.37it/s][A
+Tracking Time Step: 2:  60%|██████    | 6/10 [00:04<00:03,  1.30it/s][A
+Tracking Time Step: 2:  70%|███████   | 7/10 [00:05<00:02,  1.30it/s][A
+Tracking Time Step: 2:  80%|████████  | 8/10 [00:06<00:01,  1.28it/s][A
+Tracking Time Step: 2:  90%|█████████ | 9/10 [00:07<00:00,  1.25it/s][A
+Tracking Time Step: 2: 100%|██████████| 10/10 [00:07<00:00,  1.29it/s][ATracking Time Step: 2: 100%|██████████| 10/10 [00:07<00:00,  1.29it/s]
+  0%|          | 3/2000 [00:23<4:30:45,  8.14s/it]
+Tracking Time Step: 3:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 3:  10%|█         | 1/10 [00:00<00:07,  1.26it/s][A
+Tracking Time Step: 3:  20%|██        | 2/10 [00:01<00:06,  1.15it/s][A
+Tracking Time Step: 3:  30%|███       | 3/10 [00:02<00:05,  1.19it/s][A
+Tracking Time Step: 3:  40%|████      | 4/10 [00:03<00:05,  1.19it/s][A
+Tracking Time Step: 3:  50%|█████     | 5/10 [00:04<00:04,  1.21it/s][A
+Tracking Time Step: 3:  60%|██████    | 6/10 [00:04<00:03,  1.21it/s][A
+Tracking Time Step: 3:  70%|███████   | 7/10 [00:05<00:02,  1.19it/s][A
+Tracking Time Step: 3:  80%|████████  | 8/10 [00:06<00:01,  1.17it/s][A
+Tracking Time Step: 3:  90%|█████████ | 9/10 [00:07<00:00,  1.12it/s][A
+Tracking Time Step: 3: 100%|██████████| 10/10 [00:08<00:00,  1.12it/s][ATracking Time Step: 3: 100%|██████████| 10/10 [00:08<00:00,  1.16it/s]
+
+Selected Keyframes at Frame 3: [0, 3]
+
+Mapping Time Step: 3:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 3:  10%|█         | 1/10 [00:00<00:05,  1.64it/s][A
+Mapping Time Step: 3:  20%|██        | 2/10 [00:00<00:02,  2.71it/s][A
+Mapping Time Step: 3:  30%|███       | 3/10 [00:01<00:02,  2.40it/s][A
+Mapping Time Step: 3:  40%|████      | 4/10 [00:01<00:02,  2.56it/s][A
+Mapping Time Step: 3:  50%|█████     | 5/10 [00:01<00:01,  2.62it/s][A
+Mapping Time Step: 3:  60%|██████    | 6/10 [00:02<00:01,  2.55it/s][A
+Mapping Time Step: 3:  70%|███████   | 7/10 [00:02<00:01,  2.68it/s][A
+Mapping Time Step: 3:  80%|████████  | 8/10 [00:03<00:00,  2.67it/s][A
+Mapping Time Step: 3:  90%|█████████ | 9/10 [00:03<00:00,  2.61it/s][A
+Mapping Time Step: 3: 100%|██████████| 10/10 [00:03<00:00,  2.73it/s][AMapping Time Step: 3: 100%|██████████| 10/10 [00:03<00:00,  2.60it/s]
+  0%|          | 4/2000 [00:37<5:48:49, 10.49s/it]
+Tracking Time Step: 4:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 4:  10%|█         | 1/10 [00:00<00:08,  1.01it/s][A
+Tracking Time Step: 4:  20%|██        | 2/10 [00:01<00:07,  1.01it/s][A
+Tracking Time Step: 4:  30%|███       | 3/10 [00:03<00:07,  1.09s/it][A
+Tracking Time Step: 4:  40%|████      | 4/10 [00:04<00:06,  1.04s/it][A
+Tracking Time Step: 4:  50%|█████     | 5/10 [00:05<00:05,  1.00s/it][A
+Tracking Time Step: 4:  60%|██████    | 6/10 [00:06<00:04,  1.02s/it][A
+Tracking Time Step: 4:  70%|███████   | 7/10 [00:07<00:02,  1.01it/s][A
+Tracking Time Step: 4:  80%|████████  | 8/10 [00:08<00:01,  1.02it/s][A
+Tracking Time Step: 4:  90%|█████████ | 9/10 [00:09<00:00,  1.01it/s][A
+Tracking Time Step: 4: 100%|██████████| 10/10 [00:09<00:00,  1.05it/s][ATracking Time Step: 4: 100%|██████████| 10/10 [00:09<00:00,  1.01it/s]
+  0%|          | 5/2000 [00:47<5:48:12, 10.47s/it]
+Tracking Time Step: 5:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 5:  10%|█         | 1/10 [00:01<00:09,  1.02s/it][A
+Tracking Time Step: 5:  20%|██        | 2/10 [00:02<00:08,  1.08s/it][A
+Tracking Time Step: 5:  30%|███       | 3/10 [00:03<00:07,  1.05s/it][A
+Tracking Time Step: 5:  40%|████      | 4/10 [00:03<00:05,  1.03it/s][A
+Tracking Time Step: 5:  50%|█████     | 5/10 [00:05<00:05,  1.00s/it][A
+Tracking Time Step: 5:  60%|██████    | 6/10 [00:06<00:04,  1.00s/it][A
+Tracking Time Step: 5:  70%|███████   | 7/10 [00:07<00:03,  1.05s/it][A
+Tracking Time Step: 5:  80%|████████  | 8/10 [00:08<00:02,  1.05s/it][A
+Tracking Time Step: 5:  90%|█████████ | 9/10 [00:08<00:00,  1.07it/s][A
+Tracking Time Step: 5: 100%|██████████| 10/10 [00:09<00:00,  1.12it/s][ATracking Time Step: 5: 100%|██████████| 10/10 [00:09<00:00,  1.03it/s]
+
+Selected Keyframes at Frame 5: [0, 5]
+
+Mapping Time Step: 5:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 5:  10%|█         | 1/10 [00:00<00:05,  1.51it/s][A
+Mapping Time Step: 5:  20%|██        | 2/10 [00:01<00:04,  1.84it/s][A
+Mapping Time Step: 5:  30%|███       | 3/10 [00:01<00:03,  1.82it/s][A
+Mapping Time Step: 5:  40%|████      | 4/10 [00:02<00:03,  1.87it/s][A
+Mapping Time Step: 5:  50%|█████     | 5/10 [00:02<00:02,  2.17it/s][A
+Mapping Time Step: 5:  60%|██████    | 6/10 [00:03<00:01,  2.11it/s][A
+Mapping Time Step: 5:  70%|███████   | 7/10 [00:03<00:01,  2.35it/s][A
+Mapping Time Step: 5:  80%|████████  | 8/10 [00:03<00:00,  2.35it/s][A
+Mapping Time Step: 5:  90%|█████████ | 9/10 [00:04<00:00,  2.37it/s][A
+Mapping Time Step: 5: 100%|██████████| 10/10 [00:04<00:00,  2.49it/s][AMapping Time Step: 5: 100%|██████████| 10/10 [00:04<00:00,  2.20it/s]
+  0%|          | 6/2000 [01:04<6:56:45, 12.54s/it]
+Tracking Time Step: 6:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 6:  10%|█         | 1/10 [00:01<00:10,  1.13s/it][A
+Tracking Time Step: 6:  20%|██        | 2/10 [00:02<00:09,  1.16s/it][A  0%|          | 6/2000 [01:08<6:17:24, 11.36s/it]
+Traceback (most recent call last):
+  File "/home/tahiti/SplaTAM/scripts/splatguard_slam.py", line 1128, in <module>
+    rgbd_slam(experiment.config)
+  File "/home/tahiti/SplaTAM/scripts/splatguard_slam.py", line 729, in rgbd_slam
+    loss.backward()
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/torch/_tensor.py", line 525, in backward
+    torch.autograd.backward(
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/torch/autograd/__init__.py", line 267, in backward
+    _engine_run_backward(
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/torch/autograd/graph.py", line 744, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 
+Tracking Time Step: 6:  20%|██        | 2/10 [00:03<00:14,  1.85s/it]
+
+========================================================================================================================
+RUN_ID=phaseB__cond00_Replica_office1_clean_s0__freeze_short_001
+GPU=0
+CONFIG=/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/configs/phase_b/phaseB__cond00_Replica_office1_clean_s0__freeze_short_001.py
+OUTPUT_DIR=/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__freeze_short_001
+CMD=/home/tahiti/SplaTAM/.conda_splatguard/bin/python scripts/splatguard_slam.py /home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/configs/phase_b/phaseB__cond00_Replica_office1_clean_s0__freeze_short_001.py
+========================================================================================================================
+System Paths:
+/home/tahiti/SplaTAM
+/home/tahiti/SplaTAM/scripts
+/home/tahiti/SplaTAM
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python310.zip
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/lib-dynload
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages
+Seed set to: 42 (type: <class 'int'>)
+Loaded Config:
+{'workdir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/runs/phase_b', 'run_name': 'phaseB__cond00_Replica_office1_clean_s0__freeze_short_001', 'seed': 42, 'primary_device': 'cuda:0', 'map_every': 2, 'keyframe_every': 10, 'mapping_window_size': 24, 'report_global_progress_every': 100000, 'eval_every': 100, 'scene_radius_depth_ratio': 3, 'mean_sq_dist_method': 'projective', 'gaussian_distribution': 'isotropic', 'report_iter_progress': False, 'load_checkpoint': False, 'checkpoint_time_idx': 0, 'save_checkpoints': False, 'checkpoint_interval': 100, 'use_wandb': False, 'wandb': {'entity': 'theairlab', 'project': 'SplaTAM', 'group': 'Replica', 'name': 'room0_0', 'save_qual': False, 'eval_save_qual': True}, 'data': {'basedir': '/home/tahiti/SplaTAM/data/Replica', 'gradslam_data_cfg': '/home/tahiti/SplaTAM/configs/data/replica.yaml', 'sequence': 'office1', 'desired_image_height': 680, 'desired_image_width': 1200, 'tracking_image_height': 680, 'tracking_image_width': 1200, 'densification_image_height': 340, 'densification_image_width': 600, 'start': 0, 'end': -1, 'stride': 1, 'num_frames': -1}, 'tracking': {'use_gt_poses': False, 'forward_prop': True, 'num_iters': 10, 'use_sil_for_loss': True, 'sil_thres': 0.99, 'use_l1': True, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0, 'rgb_colors': 0.0, 'unnorm_rotations': 0.0, 'logit_opacities': 0.0, 'log_scales': 0.0, 'cam_unnorm_rots': 0.0004, 'cam_trans': 0.002}, 'use_depth_loss_thres': False, 'visualize_tracking_loss': False}, 'mapping': {'num_iters': 10, 'add_new_gaussians': True, 'sil_thres': 0.5, 'use_l1': True, 'use_sil_for_loss': False, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0001, 'rgb_colors': 0.0025, 'unnorm_rotations': 0.001, 'logit_opacities': 0.05, 'log_scales': 0.001, 'cam_unnorm_rots': 0.0, 'cam_trans': 0.0}, 'prune_gaussians': True, 'pruning_dict': {'start_after': 0, 'remove_big_after': 0, 'stop_after': 10, 'prune_every': 10, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities': False, 'reset_opacities_every': 500}, 'use_gaussian_splatting_densification': False, 'densify_dict': {'start_after': 500, 'remove_big_after': 3000, 'stop_after': 5000, 'densify_every': 100, 'grad_thresh': 0.0002, 'num_to_split_into': 2, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities_every': 3000}}, 'viz': {'render_mode': 'color', 'offset_first_viz_cam': True, 'show_sil': False, 'visualize_cams': True, 'viz_w': 600, 'viz_h': 340, 'viz_near': 0.01, 'viz_far': 100.0, 'view_scale': 2, 'viz_fps': 5, 'enter_interactive_post_online': True}, 'splatguard': {'enabled': True, 'mode': 'policy', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__lhs_07', 'policy_name': 'freeze_short_001', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/policies/phaseB__cond00_Replica_office1_clean_s0__freeze_short_001.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.999, 'tau_freeze': 0.001, 'freeze_len': 1, 'n_extra': 0, 'extra_iters': 0, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__lhs_07'}, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__freeze_short_001', 'policy': 'asoc', 'policy_name': 'freeze_short_001', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/policies/phaseB__cond00_Replica_office1_clean_s0__freeze_short_001.json', 'tau_refine': 0.999, 'tau_freeze': 0.001, 'freeze_len': 1, 'n_extra': 0, 'extra_iters': 0, 'asoc': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__lhs_07', 'policy_name': 'lhs_07', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/policies/phaseB__cond00_Replica_office1_clean_s0__lhs_07.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.873723, 'tau_freeze': 0.653217, 'freeze_len': 3, 'n_extra': 2, 'extra_iters': 2, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__lhs_07'}, 'guard': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__lhs_07', 'policy_name': 'lhs_07', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/policies/phaseB__cond00_Replica_office1_clean_s0__lhs_07.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.873723, 'tau_freeze': 0.653217, 'freeze_len': 3, 'n_extra': 2, 'extra_iters': 2, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__lhs_07'}, 'splatguard_policy': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__lhs_07', 'policy_name': 'lhs_07', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/policies/phaseB__cond00_Replica_office1_clean_s0__lhs_07.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.873723, 'tau_freeze': 0.653217, 'freeze_len': 3, 'n_extra': 2, 'extra_iters': 2, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FULL_ACTIVE_20260806_065746/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__lhs_07'}, 'experiment': {'seed': 42}}
+Loading Dataset ...
+  0%|          | 0/2000 [00:00<?, ?it/s]
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0][A
+Tracking Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  2.90it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0][ATracking Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  2.90it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0]
+
+Selected Keyframes at Frame 0: [0]
+
+Mapping Time Step: 0:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 0:  10%|█         | 1/10 [00:01<00:09,  1.03s/it][A
+Mapping Time Step: 0:  20%|██        | 2/10 [00:01<00:05,  1.36it/s][A
+Mapping Time Step: 0:  30%|███       | 3/10 [00:01<00:03,  1.89it/s][A
+Mapping Time Step: 0:  40%|████      | 4/10 [00:02<00:02,  2.07it/s][A
+Mapping Time Step: 0:  50%|█████     | 5/10 [00:02<00:02,  2.15it/s][A
+Mapping Time Step: 0:  60%|██████    | 6/10 [00:03<00:01,  2.24it/s][A
+Mapping Time Step: 0:  70%|███████   | 7/10 [00:03<00:01,  2.31it/s][A
+Mapping Time Step: 0:  80%|████████  | 8/10 [00:03<00:00,  2.39it/s][A
+Mapping Time Step: 0:  90%|█████████ | 9/10 [00:04<00:00,  2.46it/s][A
+Mapping Time Step: 0: 100%|██████████| 10/10 [00:04<00:00,  2.43it/s][AMapping Time Step: 0: 100%|██████████| 10/10 [00:04<00:00,  2.13it/s]
+
+Mapping Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+Mapping Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 0 | Frame 0 | PSNR: 38.7679 | Depth RMSE: 0.01216171 | L1=0.01216171][A
+Mapping Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  3.33it/s, Time-Step: 0 | Frame 0 | PSNR: 38.7679 | Depth RMSE: 0.01216171 | L1=0.01216171][AMapping Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  3.33it/s, Time-Step: 0 | Frame 0 | PSNR: 38.7679 | Depth RMSE: 0.01216171 | L1=0.01216171]
+  0%|          | 1/2000 [00:07<4:23:14,  7.90s/it]
+Tracking Time Step: 1:   0%|          | 0/10 [00:00<?, ?it/s][A  0%|          | 1/2000 [00:09<5:01:06,  9.04s/it]
+Traceback (most recent call last):
+  File "/home/tahiti/SplaTAM/scripts/splatguard_slam.py", line 1128, in <module>
+    rgbd_slam(experiment.config)
+  File "/home/tahiti/SplaTAM/scripts/splatguard_slam.py", line 729, in rgbd_slam
+    loss.backward()
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/torch/_tensor.py", line 525, in backward
+    torch.autograd.backward(
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/torch/autograd/__init__.py", line 267, in backward
+    _engine_run_backward(
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/torch/autograd/graph.py", line 744, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 38.00 MiB. GPU 
+Tracking Time Step: 1:   0%|          | 0/10 [00:01<?, ?it/s]
+
+[DONE] status=oom_requeue rc=1 elapsed_sec=39.715 note=oom_retry_1_of_3

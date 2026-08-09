@@ -1,0 +1,54 @@
+{
+  "status": "proxy_rebuilt_from_existing_candidates",
+  "old_output": "/home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011",
+  "new_output": "/home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011_PROXY_REBUILT_20260805_203927",
+  "note": "Rebuilt Pareto/MCDA using proxy objectives because original surrogate means collapsed to constants.",
+  "n_candidates": 5463,
+  "n_feasible_candidates": 5437,
+  "n_global_pareto": 86,
+  "n_mcda_selected": 6,
+  "objective_columns": [
+    "FSR_metric",
+    "SELERR_metric",
+    "INT_metric",
+    "COST_metric"
+  ],
+  "objective_variance": {
+    "FSR_metric": {
+      "unique": 2414,
+      "min": 0.0,
+      "max": 1.0,
+      "std": 0.24444577321309197
+    },
+    "SELERR_metric": {
+      "unique": 2414,
+      "min": 0.0,
+      "max": 1.0,
+      "std": 0.24444577321309197
+    },
+    "INT_metric": {
+      "unique": 2421,
+      "min": 0.04768795698462654,
+      "max": 0.9317752884878402,
+      "std": 0.17150942569794886
+    },
+    "COST_metric": {
+      "unique": 2283,
+      "min": 0.0031017716216889092,
+      "max": 0.9767422601828746,
+      "std": 0.19128445457604518
+    },
+    "metric_sum": {
+      "unique": 2421,
+      "min": 0.31629163656235615,
+      "max": 3.541786499840263,
+      "std": 0.52866262457342
+    },
+    "domain_distance": {
+      "unique": 2414,
+      "min": 0.0047176478561885,
+      "max": 0.4502835391783674,
+      "std": 0.10891669882163052
+    }
+  }
+}

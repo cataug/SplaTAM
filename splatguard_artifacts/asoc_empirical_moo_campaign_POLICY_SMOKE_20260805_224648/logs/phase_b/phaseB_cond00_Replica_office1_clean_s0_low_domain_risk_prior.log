@@ -1,0 +1,1869 @@
+====================================================================================================
+RUN_ID=phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior
+GPU=0
+OUT=/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_POLICY_SMOKE_20260805_224648/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior
+CMD=/home/tahiti/SplaTAM/.conda_splatguard/bin/python scripts/splatguard_slam.py /home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_POLICY_SMOKE_20260805_224648/configs/phase_b/phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior.py
+====================================================================================================
+System Paths:
+/home/tahiti/SplaTAM
+/home/tahiti/SplaTAM/scripts
+/home/tahiti/SplaTAM
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python310.zip
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/lib-dynload
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages
+Seed set to: 42 (type: <class 'int'>)
+Loaded Config:
+{'workdir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_POLICY_SMOKE_20260805_224648/runs/phase_b', 'run_name': 'phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior', 'seed': 42, 'primary_device': 'cuda:0', 'map_every': 2, 'keyframe_every': 10, 'mapping_window_size': 24, 'report_global_progress_every': 10, 'eval_every': 20, 'scene_radius_depth_ratio': 3, 'mean_sq_dist_method': 'projective', 'gaussian_distribution': 'isotropic', 'report_iter_progress': False, 'load_checkpoint': False, 'checkpoint_time_idx': 0, 'save_checkpoints': False, 'checkpoint_interval': 100, 'use_wandb': False, 'wandb': {'entity': 'theairlab', 'project': 'SplaTAM', 'group': 'Replica', 'name': 'room0_0', 'save_qual': False, 'eval_save_qual': True}, 'data': {'basedir': '/home/tahiti/SplaTAM/data/Replica', 'gradslam_data_cfg': '/home/tahiti/SplaTAM/configs/data/replica.yaml', 'sequence': 'office1', 'desired_image_height': 680, 'desired_image_width': 1200, 'tracking_image_height': 680, 'tracking_image_width': 1200, 'densification_image_height': 340, 'densification_image_width': 600, 'start': 0, 'end': 80, 'stride': 1, 'num_frames': 80}, 'tracking': {'use_gt_poses': False, 'forward_prop': True, 'num_iters': 10, 'use_sil_for_loss': True, 'sil_thres': 0.99, 'use_l1': True, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0, 'rgb_colors': 0.0, 'unnorm_rotations': 0.0, 'logit_opacities': 0.0, 'log_scales': 0.0, 'cam_unnorm_rots': 0.0004, 'cam_trans': 0.002}, 'use_depth_loss_thres': False, 'visualize_tracking_loss': False}, 'mapping': {'num_iters': 10, 'add_new_gaussians': True, 'sil_thres': 0.5, 'use_l1': True, 'use_sil_for_loss': False, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0001, 'rgb_colors': 0.0025, 'unnorm_rotations': 0.001, 'logit_opacities': 0.05, 'log_scales': 0.001, 'cam_unnorm_rots': 0.0, 'cam_trans': 0.0}, 'prune_gaussians': True, 'pruning_dict': {'start_after': 0, 'remove_big_after': 0, 'stop_after': 10, 'prune_every': 10, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities': False, 'reset_opacities_every': 500}, 'use_gaussian_splatting_densification': False, 'densify_dict': {'start_after': 500, 'remove_big_after': 3000, 'stop_after': 5000, 'densify_every': 100, 'grad_thresh': 0.0002, 'num_to_split_into': 2, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities_every': 3000}}, 'viz': {'render_mode': 'color', 'offset_first_viz_cam': True, 'show_sil': False, 'visualize_cams': True, 'viz_w': 600, 'viz_h': 340, 'viz_near': 0.01, 'viz_far': 100.0, 'view_scale': 2, 'viz_fps': 5, 'enter_interactive_post_online': True}, 'splatguard': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior', 'policy_name': 'low_domain_risk_prior', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_POLICY_SMOKE_20260805_224648/policies/phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.535, 'tau_freeze': 0.57, 'freeze_len': 15, 'n_extra': 8, 'extra_iters': 8, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_POLICY_SMOKE_20260805_224648/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior'}, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior', 'policy': 'asoc', 'policy_name': 'low_domain_risk_prior', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_POLICY_SMOKE_20260805_224648/policies/phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior.json', 'tau_refine': 0.535, 'tau_freeze': 0.57, 'freeze_len': 15, 'n_extra': 8, 'extra_iters': 8, 'asoc': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior', 'policy_name': 'low_domain_risk_prior', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_POLICY_SMOKE_20260805_224648/policies/phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.535, 'tau_freeze': 0.57, 'freeze_len': 15, 'n_extra': 8, 'extra_iters': 8, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_POLICY_SMOKE_20260805_224648/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior'}, 'guard': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior', 'policy_name': 'low_domain_risk_prior', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_POLICY_SMOKE_20260805_224648/policies/phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.535, 'tau_freeze': 0.57, 'freeze_len': 15, 'n_extra': 8, 'extra_iters': 8, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_POLICY_SMOKE_20260805_224648/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior'}, 'splatguard_policy': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior', 'policy_name': 'low_domain_risk_prior', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_POLICY_SMOKE_20260805_224648/policies/phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.535, 'tau_freeze': 0.57, 'freeze_len': 15, 'n_extra': 8, 'extra_iters': 8, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_POLICY_SMOKE_20260805_224648/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior'}, 'experiment': {'seed': 42}}
+Loading Dataset ...
+
+  0%|          | 0/80 [00:00<?, ?it/s]
+
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0][A
+Tracking Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00, 18.84it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0]
+
+Selected Keyframes at Frame 0: [0]
+
+
+Mapping Time Step: 0:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 0:  10%|█         | 1/10 [00:00<00:01,  5.10it/s][A
+
+Mapping Time Step: 0:  20%|██        | 2/10 [00:00<00:01,  7.11it/s][A
+
+Mapping Time Step: 0:  50%|█████     | 5/10 [00:00<00:00, 15.06it/s][A
+
+Mapping Time Step: 0:  80%|████████  | 8/10 [00:00<00:00, 17.53it/s][A
+Mapping Time Step: 0: 100%|██████████| 10/10 [00:00<00:00, 15.53it/s]
+
+
+Mapping Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 0 | Frame 0 | PSNR: 38.76791 | Depth RMSE: 0.01216171 | L1=0.01216171][A
+Mapping Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00, 32.43it/s, Time-Step: 0 | Frame 0 | PSNR: 38.76791 | Depth RMSE: 0.01216171 | L1=0.01216171]
+
+  1%|▏         | 1/80 [00:01<02:13,  1.69s/it]
+
+Tracking Time Step: 1:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 1:  10%|█         | 1/10 [00:00<00:00,  9.31it/s][A
+
+Tracking Time Step: 1:  30%|███       | 3/10 [00:00<00:00, 11.31it/s][A
+
+Tracking Time Step: 1:  50%|█████     | 5/10 [00:00<00:00, 12.13it/s][A
+
+Tracking Time Step: 1:  70%|███████   | 7/10 [00:00<00:00, 12.76it/s][A
+
+Tracking Time Step: 1:  90%|█████████ | 9/10 [00:00<00:00, 13.49it/s][A
+Tracking Time Step: 1: 100%|██████████| 10/10 [00:00<00:00, 12.97it/s]
+
+Selected Keyframes at Frame 1: [0, 1]
+
+
+Mapping Time Step: 1:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 1:  20%|██        | 2/10 [00:00<00:00, 19.82it/s][A
+
+Mapping Time Step: 1:  50%|█████     | 5/10 [00:00<00:00, 21.64it/s][A
+
+Mapping Time Step: 1:  80%|████████  | 8/10 [00:00<00:00, 21.28it/s][A
+Mapping Time Step: 1: 100%|██████████| 10/10 [00:00<00:00, 21.19it/s]
+
+  2%|▎         | 2/80 [00:03<01:59,  1.53s/it]
+
+Tracking Time Step: 2:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 2:  20%|██        | 2/10 [00:00<00:00, 13.91it/s][A
+
+Tracking Time Step: 2:  40%|████      | 4/10 [00:00<00:00, 13.62it/s][A
+
+Tracking Time Step: 2:  60%|██████    | 6/10 [00:00<00:00, 14.13it/s][A
+
+Tracking Time Step: 2:  80%|████████  | 8/10 [00:00<00:00, 14.41it/s][A
+
+Tracking Time Step: 2: 100%|██████████| 10/10 [00:00<00:00, 14.56it/s][A
+Tracking Time Step: 2: 100%|██████████| 10/10 [00:00<00:00, 14.33it/s]
+
+  4%|▍         | 3/80 [00:03<01:30,  1.18s/it]
+
+Tracking Time Step: 3:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 3:  20%|██        | 2/10 [00:00<00:00, 14.49it/s][A
+
+Tracking Time Step: 3:  40%|████      | 4/10 [00:00<00:00, 14.80it/s][A
+
+Tracking Time Step: 3:  60%|██████    | 6/10 [00:00<00:00, 14.90it/s][A
+
+Tracking Time Step: 3:  80%|████████  | 8/10 [00:00<00:00, 14.94it/s][A
+
+Tracking Time Step: 3: 100%|██████████| 10/10 [00:00<00:00, 14.92it/s][A
+Tracking Time Step: 3: 100%|██████████| 10/10 [00:00<00:00, 14.87it/s]
+
+Selected Keyframes at Frame 3: [0, 3]
+
+
+Mapping Time Step: 3:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 3:  30%|███       | 3/10 [00:00<00:00, 22.22it/s][A
+
+Mapping Time Step: 3:  60%|██████    | 6/10 [00:00<00:00, 21.51it/s][A
+
+Mapping Time Step: 3:  90%|█████████ | 9/10 [00:00<00:00, 21.27it/s][A
+Mapping Time Step: 3: 100%|██████████| 10/10 [00:00<00:00, 21.82it/s]
+
+  5%|▌         | 4/80 [00:05<01:33,  1.23s/it]
+
+Tracking Time Step: 4:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 4:  20%|██        | 2/10 [00:00<00:00, 13.73it/s][A
+
+Tracking Time Step: 4:  40%|████      | 4/10 [00:00<00:00, 13.40it/s][A
+
+Tracking Time Step: 4:  60%|██████    | 6/10 [00:00<00:00, 14.10it/s][A
+
+Tracking Time Step: 4:  80%|████████  | 8/10 [00:00<00:00, 14.34it/s][A
+
+Tracking Time Step: 4: 100%|██████████| 10/10 [00:00<00:00, 14.26it/s][A
+Tracking Time Step: 4: 100%|██████████| 10/10 [00:00<00:00, 14.11it/s]
+
+  6%|▋         | 5/80 [00:05<01:20,  1.07s/it]
+
+Tracking Time Step: 5:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 5:  20%|██        | 2/10 [00:00<00:00, 13.44it/s][A
+
+Tracking Time Step: 5:  40%|████      | 4/10 [00:00<00:00, 14.43it/s][A
+
+Tracking Time Step: 5:  60%|██████    | 6/10 [00:00<00:00, 14.67it/s][A
+
+Tracking Time Step: 5:  80%|████████  | 8/10 [00:00<00:00, 14.69it/s][A
+
+Tracking Time Step: 5: 100%|██████████| 10/10 [00:00<00:00, 14.38it/s][A
+Tracking Time Step: 5: 100%|██████████| 10/10 [00:00<00:00, 14.40it/s]
+
+Selected Keyframes at Frame 5: [0, 5]
+
+
+Mapping Time Step: 5:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 5:  30%|███       | 3/10 [00:00<00:00, 21.25it/s][A
+
+Mapping Time Step: 5:  60%|██████    | 6/10 [00:00<00:00, 21.92it/s][A
+
+Mapping Time Step: 5:  90%|█████████ | 9/10 [00:00<00:00, 21.59it/s][A
+Mapping Time Step: 5: 100%|██████████| 10/10 [00:00<00:00, 21.32it/s]
+
+  8%|▊         | 6/80 [00:07<01:25,  1.16s/it]
+
+Tracking Time Step: 6:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 6:  20%|██        | 2/10 [00:00<00:00, 13.26it/s][A
+
+Tracking Time Step: 6:  40%|████      | 4/10 [00:00<00:00, 12.77it/s][A
+
+Tracking Time Step: 6:  60%|██████    | 6/10 [00:00<00:00, 13.48it/s][A
+
+Tracking Time Step: 6:  80%|████████  | 8/10 [00:00<00:00, 13.99it/s][A
+
+Tracking Time Step: 6: 100%|██████████| 10/10 [00:00<00:00, 14.29it/s][A
+Tracking Time Step: 6: 100%|██████████| 10/10 [00:00<00:00, 13.90it/s]
+
+  9%|▉         | 7/80 [00:08<01:15,  1.04s/it]
+
+Tracking Time Step: 7:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 7:  20%|██        | 2/10 [00:00<00:00, 13.01it/s][A
+
+Tracking Time Step: 7:  40%|████      | 4/10 [00:00<00:00, 12.44it/s][A
+
+Tracking Time Step: 7:  60%|██████    | 6/10 [00:00<00:00, 12.47it/s][A
+
+Tracking Time Step: 7:  80%|████████  | 8/10 [00:00<00:00, 12.53it/s][A
+
+Tracking Time Step: 7: 100%|██████████| 10/10 [00:00<00:00, 13.02it/s][A
+Tracking Time Step: 7: 100%|██████████| 10/10 [00:00<00:00, 12.80it/s]
+
+Selected Keyframes at Frame 7: [0, 7]
+
+
+Mapping Time Step: 7:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 7:  30%|███       | 3/10 [00:00<00:00, 21.12it/s][A
+
+Mapping Time Step: 7:  60%|██████    | 6/10 [00:00<00:00, 21.52it/s][A
+
+Mapping Time Step: 7:  90%|█████████ | 9/10 [00:00<00:00, 21.56it/s][A
+Mapping Time Step: 7: 100%|██████████| 10/10 [00:00<00:00, 21.14it/s]
+
+ 10%|█         | 8/80 [00:09<01:24,  1.17s/it]
+
+Tracking Time Step: 8:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 8:  20%|██        | 2/10 [00:00<00:00, 12.46it/s][A
+
+Tracking Time Step: 8:  40%|████      | 4/10 [00:00<00:00, 12.43it/s][A
+
+Tracking Time Step: 8:  60%|██████    | 6/10 [00:00<00:00, 12.27it/s][A
+
+Tracking Time Step: 8:  80%|████████  | 8/10 [00:00<00:00, 12.34it/s][A
+
+Tracking Time Step: 8: 100%|██████████| 10/10 [00:00<00:00, 12.21it/s][A
+Tracking Time Step: 8: 100%|██████████| 10/10 [00:00<00:00, 12.27it/s]
+
+ 11%|█▏        | 9/80 [00:10<01:16,  1.08s/it]
+
+Tracking Time Step: 9:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 9:  20%|██        | 2/10 [00:00<00:00, 13.31it/s][A
+
+Tracking Time Step: 9:  40%|████      | 4/10 [00:00<00:00, 12.54it/s][A
+
+Tracking Time Step: 9:  60%|██████    | 6/10 [00:00<00:00, 12.58it/s][A
+
+Tracking Time Step: 9:  80%|████████  | 8/10 [00:00<00:00, 12.56it/s][A
+
+Tracking Time Step: 9: 100%|██████████| 10/10 [00:00<00:00, 12.37it/s][A
+Tracking Time Step: 9: 100%|██████████| 10/10 [00:00<00:00, 12.49it/s]
+
+
+Tracking Result Time Step: 9:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 9:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 9 | Rel Pose Error: 0.004188626 | Pose Error: 0.009607113 | ATE RMSE=0.008843][A
+Tracking Result Time Step: 9: 100%|██████████| 1/1 [00:00<00:00, 14.45it/s, Time-Step: 9 | Rel Pose Error: 0.004188626 | Pose Error: 0.009607113 | ATE RMSE=0.008843]
+
+Selected Keyframes at Frame 9: [0, 9]
+
+
+Mapping Time Step: 9:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 9:  30%|███       | 3/10 [00:00<00:00, 21.91it/s][A
+
+Mapping Time Step: 9:  60%|██████    | 6/10 [00:00<00:00, 20.64it/s][A
+
+Mapping Time Step: 9:  90%|█████████ | 9/10 [00:00<00:00, 20.81it/s][A
+Mapping Time Step: 9: 100%|██████████| 10/10 [00:00<00:00, 20.99it/s]
+
+
+Mapping Result Time Step: 9:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 9:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 9 | Frame 9 | PSNR: 37.76543 | Depth RMSE: 0.004054525 | L1=0.004054525][A
+Mapping Result Time Step: 9: 100%|██████████| 1/1 [00:00<00:00, 26.69it/s, Time-Step: 9 | Frame 9 | PSNR: 37.76543 | Depth RMSE: 0.004054525 | L1=0.004054525]
+
+ 12%|█▎        | 10/80 [00:11<01:25,  1.22s/it]
+
+Tracking Time Step: 10:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 10:  20%|██        | 2/10 [00:00<00:00, 12.35it/s][A
+
+Tracking Time Step: 10:  40%|████      | 4/10 [00:00<00:00, 12.23it/s][A
+
+Tracking Time Step: 10:  60%|██████    | 6/10 [00:00<00:00, 12.27it/s][A
+
+Tracking Time Step: 10:  80%|████████  | 8/10 [00:00<00:00, 12.36it/s][A
+
+Tracking Time Step: 10: 100%|██████████| 10/10 [00:00<00:00, 12.28it/s][A
+Tracking Time Step: 10: 100%|██████████| 10/10 [00:00<00:00, 12.28it/s]
+
+ 14%|█▍        | 11/80 [00:12<01:17,  1.12s/it]
+
+Tracking Time Step: 11:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 11:  20%|██        | 2/10 [00:00<00:00, 14.38it/s][A
+
+Tracking Time Step: 11:  40%|████      | 4/10 [00:00<00:00, 13.80it/s][A
+
+Tracking Time Step: 11:  60%|██████    | 6/10 [00:00<00:00, 13.11it/s][A
+
+Tracking Time Step: 11:  80%|████████  | 8/10 [00:00<00:00, 13.27it/s][A
+
+Tracking Time Step: 11: 100%|██████████| 10/10 [00:00<00:00, 12.92it/s][A
+Tracking Time Step: 11: 100%|██████████| 10/10 [00:00<00:00, 13.15it/s]
+
+Selected Keyframes at Frame 11: [0, 9, 11]
+
+
+Mapping Time Step: 11:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 11:  30%|███       | 3/10 [00:00<00:00, 21.13it/s][A
+
+Mapping Time Step: 11:  60%|██████    | 6/10 [00:00<00:00, 20.88it/s][A
+
+Mapping Time Step: 11:  90%|█████████ | 9/10 [00:00<00:00, 21.17it/s][A
+Mapping Time Step: 11: 100%|██████████| 10/10 [00:00<00:00, 20.96it/s]
+
+ 15%|█▌        | 12/80 [00:14<01:22,  1.21s/it]
+
+Tracking Time Step: 12:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 12:  20%|██        | 2/10 [00:00<00:00, 12.51it/s][A
+
+Tracking Time Step: 12:  40%|████      | 4/10 [00:00<00:00, 12.78it/s][A
+
+Tracking Time Step: 12:  60%|██████    | 6/10 [00:00<00:00, 13.19it/s][A
+
+Tracking Time Step: 12:  80%|████████  | 8/10 [00:00<00:00, 13.28it/s][A
+
+Tracking Time Step: 12: 100%|██████████| 10/10 [00:00<00:00, 13.91it/s][A
+Tracking Time Step: 12: 100%|██████████| 10/10 [00:00<00:00, 13.49it/s]
+
+ 16%|█▋        | 13/80 [00:15<01:13,  1.09s/it]
+
+Tracking Time Step: 13:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 13:  20%|██        | 2/10 [00:00<00:00, 13.07it/s][A
+
+Tracking Time Step: 13:  40%|████      | 4/10 [00:00<00:00, 12.93it/s][A
+
+Tracking Time Step: 13:  60%|██████    | 6/10 [00:00<00:00, 13.02it/s][A
+
+Tracking Time Step: 13:  80%|████████  | 8/10 [00:00<00:00, 13.07it/s][A
+
+Tracking Time Step: 13: 100%|██████████| 10/10 [00:00<00:00, 13.43it/s][A
+Tracking Time Step: 13: 100%|██████████| 10/10 [00:00<00:00, 13.24it/s]
+
+Selected Keyframes at Frame 13: [0, 9, 13]
+
+
+Mapping Time Step: 13:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 13:  30%|███       | 3/10 [00:00<00:00, 21.32it/s][A
+
+Mapping Time Step: 13:  60%|██████    | 6/10 [00:00<00:00, 20.74it/s][A
+
+Mapping Time Step: 13:  90%|█████████ | 9/10 [00:00<00:00, 21.27it/s][A
+Mapping Time Step: 13: 100%|██████████| 10/10 [00:00<00:00, 20.96it/s]
+
+ 18%|█▊        | 14/80 [00:16<01:18,  1.19s/it]
+
+Tracking Time Step: 14:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 14:  20%|██        | 2/10 [00:00<00:00, 13.25it/s][A
+
+Tracking Time Step: 14:  40%|████      | 4/10 [00:00<00:00, 12.99it/s][A
+
+Tracking Time Step: 14:  60%|██████    | 6/10 [00:00<00:00, 13.32it/s][A
+
+Tracking Time Step: 14:  80%|████████  | 8/10 [00:00<00:00, 12.96it/s][A
+
+Tracking Time Step: 14: 100%|██████████| 10/10 [00:00<00:00, 13.07it/s][A
+Tracking Time Step: 14: 100%|██████████| 10/10 [00:00<00:00, 13.08it/s]
+
+ 19%|█▉        | 15/80 [00:17<01:10,  1.09s/it]
+
+Tracking Time Step: 15:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 15:  20%|██        | 2/10 [00:00<00:00, 12.65it/s][A
+
+Tracking Time Step: 15:  40%|████      | 4/10 [00:00<00:00, 13.14it/s][A
+
+Tracking Time Step: 15:  60%|██████    | 6/10 [00:00<00:00, 13.05it/s][A
+
+Tracking Time Step: 15:  80%|████████  | 8/10 [00:00<00:00, 13.17it/s][A
+
+Tracking Time Step: 15: 100%|██████████| 10/10 [00:00<00:00, 12.89it/s][A
+Tracking Time Step: 15: 100%|██████████| 10/10 [00:00<00:00, 12.96it/s]
+
+Selected Keyframes at Frame 15: [0, 9, 15]
+
+
+Mapping Time Step: 15:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 15:  30%|███       | 3/10 [00:00<00:00, 21.42it/s][A
+
+Mapping Time Step: 15:  60%|██████    | 6/10 [00:00<00:00, 20.79it/s][A
+
+Mapping Time Step: 15:  90%|█████████ | 9/10 [00:00<00:00, 21.31it/s][A
+Mapping Time Step: 15: 100%|██████████| 10/10 [00:00<00:00, 21.00it/s]
+
+ 20%|██        | 16/80 [00:18<01:16,  1.19s/it]
+
+Tracking Time Step: 16:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 16:  20%|██        | 2/10 [00:00<00:00, 13.91it/s][A
+
+Tracking Time Step: 16:  40%|████      | 4/10 [00:00<00:00, 13.55it/s][A
+
+Tracking Time Step: 16:  60%|██████    | 6/10 [00:00<00:00, 13.40it/s][A
+
+Tracking Time Step: 16:  80%|████████  | 8/10 [00:00<00:00, 13.27it/s][A
+
+Tracking Time Step: 16: 100%|██████████| 10/10 [00:00<00:00, 13.26it/s][A
+Tracking Time Step: 16: 100%|██████████| 10/10 [00:00<00:00, 13.34it/s]
+
+ 21%|██▏       | 17/80 [00:19<01:08,  1.08s/it]
+
+Tracking Time Step: 17:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 17:  20%|██        | 2/10 [00:00<00:00, 13.26it/s][A
+
+Tracking Time Step: 17:  40%|████      | 4/10 [00:00<00:00, 12.70it/s][A
+
+Tracking Time Step: 17:  60%|██████    | 6/10 [00:00<00:00, 13.02it/s][A
+
+Tracking Time Step: 17:  80%|████████  | 8/10 [00:00<00:00, 12.89it/s][A
+
+Tracking Time Step: 17: 100%|██████████| 10/10 [00:00<00:00, 12.98it/s][A
+Tracking Time Step: 17: 100%|██████████| 10/10 [00:00<00:00, 12.95it/s]
+
+Selected Keyframes at Frame 17: [0, 9, 17]
+
+
+Mapping Time Step: 17:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 17:  30%|███       | 3/10 [00:00<00:00, 21.53it/s][A
+
+Mapping Time Step: 17:  60%|██████    | 6/10 [00:00<00:00, 21.19it/s][A
+
+Mapping Time Step: 17:  90%|█████████ | 9/10 [00:00<00:00, 20.89it/s][A
+Mapping Time Step: 17: 100%|██████████| 10/10 [00:00<00:00, 21.31it/s]
+
+ 22%|██▎       | 18/80 [00:21<01:13,  1.19s/it]
+
+Tracking Time Step: 18:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 18:  20%|██        | 2/10 [00:00<00:00, 13.09it/s][A
+
+Tracking Time Step: 18:  40%|████      | 4/10 [00:00<00:00, 13.00it/s][A
+
+Tracking Time Step: 18:  60%|██████    | 6/10 [00:00<00:00, 13.42it/s][A
+
+Tracking Time Step: 18:  80%|████████  | 8/10 [00:00<00:00, 13.24it/s][A
+
+Tracking Time Step: 18: 100%|██████████| 10/10 [00:00<00:00, 13.60it/s][A
+Tracking Time Step: 18: 100%|██████████| 10/10 [00:00<00:00, 13.42it/s]
+
+ 24%|██▍       | 19/80 [00:21<01:05,  1.08s/it]
+
+Tracking Time Step: 19:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 19:  20%|██        | 2/10 [00:00<00:00, 14.09it/s][A
+
+Tracking Time Step: 19:  40%|████      | 4/10 [00:00<00:00, 13.27it/s][A
+
+Tracking Time Step: 19:  60%|██████    | 6/10 [00:00<00:00, 13.47it/s][A
+
+Tracking Time Step: 19:  80%|████████  | 8/10 [00:00<00:00, 13.97it/s][A
+
+Tracking Time Step: 19: 100%|██████████| 10/10 [00:00<00:00, 13.86it/s][A
+Tracking Time Step: 19: 100%|██████████| 10/10 [00:00<00:00, 13.77it/s]
+
+
+Tracking Result Time Step: 19:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 19:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 19 | Rel Pose Error: 0.001944127 | Pose Error: 0.0118907 | ATE RMSE=0.008007][A
+Tracking Result Time Step: 19: 100%|██████████| 1/1 [00:00<00:00, 11.69it/s, Time-Step: 19 | Rel Pose Error: 0.001944127 | Pose Error: 0.0118907 | ATE RMSE=0.008007]
+
+Selected Keyframes at Frame 19: [0, 9, 19]
+
+
+Mapping Time Step: 19:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 19:  30%|███       | 3/10 [00:00<00:00, 22.37it/s][A
+
+Mapping Time Step: 19:  60%|██████    | 6/10 [00:00<00:00, 22.52it/s][A
+
+Mapping Time Step: 19:  90%|█████████ | 9/10 [00:00<00:00, 21.86it/s][A
+Mapping Time Step: 19: 100%|██████████| 10/10 [00:00<00:00, 21.76it/s]
+
+
+Mapping Result Time Step: 19:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 19:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 19 | Frame 19 | PSNR: 38.87783 | Depth RMSE: 0.004096163 | L1=0.004096163][A
+Mapping Result Time Step: 19: 100%|██████████| 1/1 [00:00<00:00, 34.93it/s, Time-Step: 19 | Frame 19 | PSNR: 38.87783 | Depth RMSE: 0.004096163 | L1=0.004096163]
+
+ 25%|██▌       | 20/80 [00:23<01:12,  1.20s/it]
+
+Tracking Time Step: 20:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 20:  20%|██        | 2/10 [00:00<00:00, 12.31it/s][A
+
+Tracking Time Step: 20:  40%|████      | 4/10 [00:00<00:00, 12.80it/s][A
+
+Tracking Time Step: 20:  60%|██████    | 6/10 [00:00<00:00, 12.62it/s][A
+
+Tracking Time Step: 20:  80%|████████  | 8/10 [00:00<00:00, 12.58it/s][A
+
+Tracking Time Step: 20: 100%|██████████| 10/10 [00:00<00:00, 12.87it/s][A
+Tracking Time Step: 20: 100%|██████████| 10/10 [00:00<00:00, 12.74it/s]
+
+ 26%|██▋       | 21/80 [00:24<01:04,  1.10s/it]
+
+Tracking Time Step: 21:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 21:  20%|██        | 2/10 [00:00<00:00, 13.37it/s][A
+
+Tracking Time Step: 21:  40%|████      | 4/10 [00:00<00:00, 12.70it/s][A
+
+Tracking Time Step: 21:  60%|██████    | 6/10 [00:00<00:00, 12.63it/s][A
+
+Tracking Time Step: 21:  80%|████████  | 8/10 [00:00<00:00, 12.63it/s][A
+
+Tracking Time Step: 21: 100%|██████████| 10/10 [00:00<00:00, 12.74it/s][A
+Tracking Time Step: 21: 100%|██████████| 10/10 [00:00<00:00, 12.74it/s]
+
+Selected Keyframes at Frame 21: [9, 0, 19, 21]
+
+
+Mapping Time Step: 21:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 21:  30%|███       | 3/10 [00:00<00:00, 23.21it/s][A
+
+Mapping Time Step: 21:  60%|██████    | 6/10 [00:00<00:00, 22.31it/s][A
+
+Mapping Time Step: 21:  90%|█████████ | 9/10 [00:00<00:00, 21.34it/s][A
+Mapping Time Step: 21: 100%|██████████| 10/10 [00:00<00:00, 21.48it/s]
+
+ 28%|██▊       | 22/80 [00:25<01:09,  1.20s/it]
+
+Tracking Time Step: 22:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 22:  20%|██        | 2/10 [00:00<00:00, 13.22it/s][A
+
+Tracking Time Step: 22:  40%|████      | 4/10 [00:00<00:00, 12.93it/s][A
+
+Tracking Time Step: 22:  60%|██████    | 6/10 [00:00<00:00, 12.90it/s][A
+
+Tracking Time Step: 22:  80%|████████  | 8/10 [00:00<00:00, 13.12it/s][A
+
+Tracking Time Step: 22: 100%|██████████| 10/10 [00:00<00:00, 12.99it/s][A
+Tracking Time Step: 22: 100%|██████████| 10/10 [00:00<00:00, 13.00it/s]
+
+ 29%|██▉       | 23/80 [00:26<01:02,  1.09s/it]
+
+Tracking Time Step: 23:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 23:  20%|██        | 2/10 [00:00<00:00, 13.74it/s][A
+
+Tracking Time Step: 23:  40%|████      | 4/10 [00:00<00:00, 12.68it/s][A
+
+Tracking Time Step: 23:  60%|██████    | 6/10 [00:00<00:00, 12.66it/s][A
+
+Tracking Time Step: 23:  80%|████████  | 8/10 [00:00<00:00, 12.64it/s][A
+
+Tracking Time Step: 23: 100%|██████████| 10/10 [00:00<00:00, 12.41it/s][A
+Tracking Time Step: 23: 100%|██████████| 10/10 [00:00<00:00, 12.57it/s]
+
+Selected Keyframes at Frame 23: [0, 9, 19, 23]
+
+
+Mapping Time Step: 23:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 23:  30%|███       | 3/10 [00:00<00:00, 22.17it/s][A
+
+Mapping Time Step: 23:  60%|██████    | 6/10 [00:00<00:00, 21.18it/s][A
+
+Mapping Time Step: 23:  90%|█████████ | 9/10 [00:00<00:00, 21.49it/s][A
+Mapping Time Step: 23: 100%|██████████| 10/10 [00:00<00:00, 21.31it/s]
+
+ 30%|███       | 24/80 [00:27<01:07,  1.20s/it]
+
+Tracking Time Step: 24:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 24:  20%|██        | 2/10 [00:00<00:00, 13.03it/s][A
+
+Tracking Time Step: 24:  40%|████      | 4/10 [00:00<00:00, 13.18it/s][A
+
+Tracking Time Step: 24:  60%|██████    | 6/10 [00:00<00:00, 13.22it/s][A
+
+Tracking Time Step: 24:  80%|████████  | 8/10 [00:00<00:00, 12.95it/s][A
+
+Tracking Time Step: 24: 100%|██████████| 10/10 [00:00<00:00, 13.11it/s][A
+Tracking Time Step: 24: 100%|██████████| 10/10 [00:00<00:00, 13.10it/s]
+
+ 31%|███▏      | 25/80 [00:28<01:00,  1.09s/it]
+
+Tracking Time Step: 25:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 25:  20%|██        | 2/10 [00:00<00:00, 12.50it/s][A
+
+Tracking Time Step: 25:  40%|████      | 4/10 [00:00<00:00, 13.00it/s][A
+
+Tracking Time Step: 25:  60%|██████    | 6/10 [00:00<00:00, 12.82it/s][A
+
+Tracking Time Step: 25:  80%|████████  | 8/10 [00:00<00:00, 13.05it/s][A
+
+Tracking Time Step: 25: 100%|██████████| 10/10 [00:00<00:00, 12.88it/s][A
+Tracking Time Step: 25: 100%|██████████| 10/10 [00:00<00:00, 12.88it/s]
+
+Selected Keyframes at Frame 25: [9, 0, 19, 25]
+
+
+Mapping Time Step: 25:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 25:  30%|███       | 3/10 [00:00<00:00, 21.89it/s][A
+
+Mapping Time Step: 25:  60%|██████    | 6/10 [00:00<00:00, 21.18it/s][A
+
+Mapping Time Step: 25:  90%|█████████ | 9/10 [00:00<00:00, 21.66it/s][A
+Mapping Time Step: 25: 100%|██████████| 10/10 [00:00<00:00, 21.32it/s]
+
+ 32%|███▎      | 26/80 [00:30<01:04,  1.20s/it]
+
+Tracking Time Step: 26:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 26:  20%|██        | 2/10 [00:00<00:00, 13.55it/s][A
+
+Tracking Time Step: 26:  40%|████      | 4/10 [00:00<00:00, 13.36it/s][A
+
+Tracking Time Step: 26:  60%|██████    | 6/10 [00:00<00:00, 14.14it/s][A
+
+Tracking Time Step: 26:  80%|████████  | 8/10 [00:00<00:00, 14.02it/s][A
+
+Tracking Time Step: 26: 100%|██████████| 10/10 [00:00<00:00, 13.81it/s][A
+Tracking Time Step: 26: 100%|██████████| 10/10 [00:00<00:00, 13.81it/s]
+
+ 34%|███▍      | 27/80 [00:31<00:57,  1.08s/it]
+
+Tracking Time Step: 27:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 27:  20%|██        | 2/10 [00:00<00:00, 12.78it/s][A
+
+Tracking Time Step: 27:  40%|████      | 4/10 [00:00<00:00, 12.61it/s][A
+
+Tracking Time Step: 27:  60%|██████    | 6/10 [00:00<00:00, 13.36it/s][A
+
+Tracking Time Step: 27:  80%|████████  | 8/10 [00:00<00:00, 13.84it/s][A
+
+Tracking Time Step: 27: 100%|██████████| 10/10 [00:00<00:00, 14.27it/s][A
+Tracking Time Step: 27: 100%|██████████| 10/10 [00:00<00:00, 13.79it/s]
+
+Selected Keyframes at Frame 27: [0, 9, 19, 27]
+
+
+Mapping Time Step: 27:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 27:  30%|███       | 3/10 [00:00<00:00, 22.93it/s][A
+
+Mapping Time Step: 27:  60%|██████    | 6/10 [00:00<00:00, 21.50it/s][A
+
+Mapping Time Step: 27:  90%|█████████ | 9/10 [00:00<00:00, 21.36it/s][A
+Mapping Time Step: 27: 100%|██████████| 10/10 [00:00<00:00, 21.83it/s]
+
+ 35%|███▌      | 28/80 [00:32<01:00,  1.17s/it]
+
+Tracking Time Step: 28:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 28:  20%|██        | 2/10 [00:00<00:00, 12.96it/s][A
+
+Tracking Time Step: 28:  40%|████      | 4/10 [00:00<00:00, 13.82it/s][A
+
+Tracking Time Step: 28:  60%|██████    | 6/10 [00:00<00:00, 14.25it/s][A
+
+Tracking Time Step: 28:  80%|████████  | 8/10 [00:00<00:00, 14.28it/s][A
+
+Tracking Time Step: 28: 100%|██████████| 10/10 [00:00<00:00, 13.61it/s][A
+Tracking Time Step: 28: 100%|██████████| 10/10 [00:00<00:00, 13.76it/s]
+
+ 36%|███▋      | 29/80 [00:33<00:54,  1.06s/it]
+
+Tracking Time Step: 29:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 29:  20%|██        | 2/10 [00:00<00:00, 13.42it/s][A
+
+Tracking Time Step: 29:  40%|████      | 4/10 [00:00<00:00, 12.82it/s][A
+
+Tracking Time Step: 29:  60%|██████    | 6/10 [00:00<00:00, 13.14it/s][A
+
+Tracking Time Step: 29:  80%|████████  | 8/10 [00:00<00:00, 12.70it/s][A
+
+Tracking Time Step: 29: 100%|██████████| 10/10 [00:00<00:00, 12.71it/s][A
+Tracking Time Step: 29: 100%|██████████| 10/10 [00:00<00:00, 12.81it/s]
+
+
+Tracking Result Time Step: 29:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 29:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 29 | Rel Pose Error: 0.0008326813 | Pose Error: 0.01462355 | ATE RMSE=0.007206][A
+
+Tracking Result Time Step: 29: 100%|██████████| 1/1 [00:00<00:00,  8.96it/s, Time-Step: 29 | Rel Pose Error: 0.0008326813 | Pose Error: 0.01462355 | ATE RMSE=0.007206][A
+Tracking Result Time Step: 29: 100%|██████████| 1/1 [00:00<00:00,  8.93it/s, Time-Step: 29 | Rel Pose Error: 0.0008326813 | Pose Error: 0.01462355 | ATE RMSE=0.007206]
+
+Selected Keyframes at Frame 29: [9, 0, 19, 29]
+
+
+Mapping Time Step: 29:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 29:  30%|███       | 3/10 [00:00<00:00, 21.49it/s][A
+
+Mapping Time Step: 29:  60%|██████    | 6/10 [00:00<00:00, 21.32it/s][A
+
+Mapping Time Step: 29:  90%|█████████ | 9/10 [00:00<00:00, 20.92it/s][A
+Mapping Time Step: 29: 100%|██████████| 10/10 [00:00<00:00, 21.40it/s]
+
+
+Mapping Result Time Step: 29:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 29:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 29 | Frame 29 | PSNR: 39.01586 | Depth RMSE: 0.00411564 | L1=0.00411564][A
+Mapping Result Time Step: 29: 100%|██████████| 1/1 [00:00<00:00, 27.35it/s, Time-Step: 29 | Frame 29 | PSNR: 39.01586 | Depth RMSE: 0.00411564 | L1=0.00411564]
+
+ 38%|███▊      | 30/80 [00:34<01:00,  1.22s/it]
+
+Tracking Time Step: 30:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 30:  20%|██        | 2/10 [00:00<00:00, 12.55it/s][A
+
+Tracking Time Step: 30:  40%|████      | 4/10 [00:00<00:00, 12.55it/s][A
+
+Tracking Time Step: 30:  60%|██████    | 6/10 [00:00<00:00, 12.75it/s][A
+
+Tracking Time Step: 30:  80%|████████  | 8/10 [00:00<00:00, 13.18it/s][A
+
+Tracking Time Step: 30: 100%|██████████| 10/10 [00:00<00:00, 12.88it/s][A
+Tracking Time Step: 30: 100%|██████████| 10/10 [00:00<00:00, 12.84it/s]
+
+ 39%|███▉      | 31/80 [00:35<00:54,  1.11s/it]
+
+Tracking Time Step: 31:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 31:  20%|██        | 2/10 [00:00<00:00, 13.54it/s][A
+
+Tracking Time Step: 31:  40%|████      | 4/10 [00:00<00:00, 12.81it/s][A
+
+Tracking Time Step: 31:  60%|██████    | 6/10 [00:00<00:00, 13.13it/s][A
+
+Tracking Time Step: 31:  80%|████████  | 8/10 [00:00<00:00, 12.90it/s][A
+
+Tracking Time Step: 31: 100%|██████████| 10/10 [00:00<00:00, 13.05it/s][A
+Tracking Time Step: 31: 100%|██████████| 10/10 [00:00<00:00, 13.03it/s]
+
+Selected Keyframes at Frame 31: [0, 19, 9, 29, 31]
+
+
+Mapping Time Step: 31:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 31:  30%|███       | 3/10 [00:00<00:00, 22.18it/s][A
+
+Mapping Time Step: 31:  60%|██████    | 6/10 [00:00<00:00, 21.21it/s][A
+
+Mapping Time Step: 31:  90%|█████████ | 9/10 [00:00<00:00, 21.20it/s][A
+Mapping Time Step: 31: 100%|██████████| 10/10 [00:00<00:00, 21.70it/s]
+
+ 40%|████      | 32/80 [00:37<00:57,  1.20s/it]
+
+Tracking Time Step: 32:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 32:  20%|██        | 2/10 [00:00<00:00, 12.58it/s][A
+
+Tracking Time Step: 32:  40%|████      | 4/10 [00:00<00:00, 12.76it/s][A
+
+Tracking Time Step: 32:  60%|██████    | 6/10 [00:00<00:00, 12.57it/s][A
+
+Tracking Time Step: 32:  80%|████████  | 8/10 [00:00<00:00, 12.71it/s][A
+
+Tracking Time Step: 32: 100%|██████████| 10/10 [00:00<00:00, 12.81it/s][A
+Tracking Time Step: 32: 100%|██████████| 10/10 [00:00<00:00, 12.74it/s]
+
+ 41%|████▏     | 33/80 [00:37<00:51,  1.10s/it]
+
+Tracking Time Step: 33:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 33:  20%|██        | 2/10 [00:00<00:00, 13.14it/s][A
+
+Tracking Time Step: 33:  40%|████      | 4/10 [00:00<00:00, 12.77it/s][A
+
+Tracking Time Step: 33:  60%|██████    | 6/10 [00:00<00:00, 13.03it/s][A
+
+Tracking Time Step: 33:  80%|████████  | 8/10 [00:00<00:00, 12.60it/s][A
+
+Tracking Time Step: 33: 100%|██████████| 10/10 [00:00<00:00, 12.65it/s][A
+Tracking Time Step: 33: 100%|██████████| 10/10 [00:00<00:00, 12.73it/s]
+
+Selected Keyframes at Frame 33: [9, 19, 0, 29, 33]
+
+
+Mapping Time Step: 33:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 33:  30%|███       | 3/10 [00:00<00:00, 21.56it/s][A
+
+Mapping Time Step: 33:  60%|██████    | 6/10 [00:00<00:00, 21.95it/s][A
+
+Mapping Time Step: 33:  90%|█████████ | 9/10 [00:00<00:00, 21.78it/s][A
+Mapping Time Step: 33: 100%|██████████| 10/10 [00:00<00:00, 21.56it/s]
+
+ 42%|████▎     | 34/80 [00:39<00:55,  1.20s/it]
+
+Tracking Time Step: 34:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 34:  20%|██        | 2/10 [00:00<00:00, 13.44it/s][A
+
+Tracking Time Step: 34:  40%|████      | 4/10 [00:00<00:00, 12.87it/s][A
+
+Tracking Time Step: 34:  60%|██████    | 6/10 [00:00<00:00, 12.73it/s][A
+
+Tracking Time Step: 34:  80%|████████  | 8/10 [00:00<00:00, 12.45it/s][A
+
+Tracking Time Step: 34: 100%|██████████| 10/10 [00:00<00:00, 12.68it/s][A
+Tracking Time Step: 34: 100%|██████████| 10/10 [00:00<00:00, 12.71it/s]
+
+ 44%|████▍     | 35/80 [00:40<00:49,  1.10s/it]
+
+Tracking Time Step: 35:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 35:  20%|██        | 2/10 [00:00<00:00, 13.01it/s][A
+
+Tracking Time Step: 35:  40%|████      | 4/10 [00:00<00:00, 13.14it/s][A
+
+Tracking Time Step: 35:  60%|██████    | 6/10 [00:00<00:00, 13.20it/s][A
+
+Tracking Time Step: 35:  80%|████████  | 8/10 [00:00<00:00, 13.36it/s][A
+
+Tracking Time Step: 35: 100%|██████████| 10/10 [00:00<00:00, 13.17it/s][A
+Tracking Time Step: 35: 100%|██████████| 10/10 [00:00<00:00, 13.18it/s]
+
+Selected Keyframes at Frame 35: [9, 19, 0, 29, 35]
+
+
+Mapping Time Step: 35:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 35:  30%|███       | 3/10 [00:00<00:00, 21.44it/s][A
+
+Mapping Time Step: 35:  60%|██████    | 6/10 [00:00<00:00, 21.00it/s][A
+
+Mapping Time Step: 35:  90%|█████████ | 9/10 [00:00<00:00, 21.43it/s][A
+Mapping Time Step: 35: 100%|██████████| 10/10 [00:00<00:00, 21.16it/s]
+
+ 45%|████▌     | 36/80 [00:41<00:52,  1.20s/it]
+
+Tracking Time Step: 36:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 36:  20%|██        | 2/10 [00:00<00:00, 13.71it/s][A
+
+Tracking Time Step: 36:  40%|████      | 4/10 [00:00<00:00, 12.88it/s][A
+
+Tracking Time Step: 36:  60%|██████    | 6/10 [00:00<00:00, 13.15it/s][A
+
+Tracking Time Step: 36:  80%|████████  | 8/10 [00:00<00:00, 12.69it/s][A
+
+Tracking Time Step: 36: 100%|██████████| 10/10 [00:00<00:00, 12.64it/s][A
+Tracking Time Step: 36: 100%|██████████| 10/10 [00:00<00:00, 12.79it/s]
+
+ 46%|████▋     | 37/80 [00:42<00:47,  1.10s/it]
+
+Tracking Time Step: 37:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 37:  20%|██        | 2/10 [00:00<00:00, 13.54it/s][A
+
+Tracking Time Step: 37:  40%|████      | 4/10 [00:00<00:00, 12.95it/s][A
+
+Tracking Time Step: 37:  60%|██████    | 6/10 [00:00<00:00, 12.75it/s][A
+
+Tracking Time Step: 37:  80%|████████  | 8/10 [00:00<00:00, 12.47it/s][A
+
+Tracking Time Step: 37: 100%|██████████| 10/10 [00:00<00:00, 12.57it/s][A
+Tracking Time Step: 37: 100%|██████████| 10/10 [00:00<00:00, 12.67it/s]
+
+Selected Keyframes at Frame 37: [0, 9, 19, 29, 37]
+
+
+Mapping Time Step: 37:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 37:  30%|███       | 3/10 [00:00<00:00, 24.05it/s][A
+
+Mapping Time Step: 37:  60%|██████    | 6/10 [00:00<00:00, 22.56it/s][A
+
+Mapping Time Step: 37:  90%|█████████ | 9/10 [00:00<00:00, 21.42it/s][A
+Mapping Time Step: 37: 100%|██████████| 10/10 [00:00<00:00, 21.60it/s]
+
+ 48%|████▊     | 38/80 [00:44<00:50,  1.20s/it]
+
+Tracking Time Step: 38:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 38:  20%|██        | 2/10 [00:00<00:00, 12.60it/s][A
+
+Tracking Time Step: 38:  40%|████      | 4/10 [00:00<00:00, 12.24it/s][A
+
+Tracking Time Step: 38:  60%|██████    | 6/10 [00:00<00:00, 12.67it/s][A
+
+Tracking Time Step: 38:  80%|████████  | 8/10 [00:00<00:00, 12.68it/s][A
+
+Tracking Time Step: 38: 100%|██████████| 10/10 [00:00<00:00, 12.67it/s][A
+Tracking Time Step: 38: 100%|██████████| 10/10 [00:00<00:00, 12.62it/s]
+
+ 49%|████▉     | 39/80 [00:44<00:45,  1.10s/it]
+
+Tracking Time Step: 39:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 39:  20%|██        | 2/10 [00:00<00:00, 13.11it/s][A
+
+Tracking Time Step: 39:  40%|████      | 4/10 [00:00<00:00, 12.47it/s][A
+
+Tracking Time Step: 39:  60%|██████    | 6/10 [00:00<00:00, 12.63it/s][A
+
+Tracking Time Step: 39:  80%|████████  | 8/10 [00:00<00:00, 12.58it/s][A
+
+Tracking Time Step: 39: 100%|██████████| 10/10 [00:00<00:00, 12.56it/s][A
+Tracking Time Step: 39: 100%|██████████| 10/10 [00:00<00:00, 12.59it/s]
+
+
+Tracking Result Time Step: 39:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 39:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 39 | Rel Pose Error: 0.0003802717 | Pose Error: 0.01533844 | ATE RMSE=0.006897][A
+
+Tracking Result Time Step: 39: 100%|██████████| 1/1 [00:00<00:00,  6.51it/s, Time-Step: 39 | Rel Pose Error: 0.0003802717 | Pose Error: 0.01533844 | ATE RMSE=0.006897][A
+Tracking Result Time Step: 39: 100%|██████████| 1/1 [00:00<00:00,  6.50it/s, Time-Step: 39 | Rel Pose Error: 0.0003802717 | Pose Error: 0.01533844 | ATE RMSE=0.006897]
+
+Selected Keyframes at Frame 39: [9, 0, 19, 29, 39]
+
+
+Mapping Time Step: 39:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 39:  30%|███       | 3/10 [00:00<00:00, 22.09it/s][A
+
+Mapping Time Step: 39:  60%|██████    | 6/10 [00:00<00:00, 21.22it/s][A
+
+Mapping Time Step: 39:  90%|█████████ | 9/10 [00:00<00:00, 21.57it/s][A
+Mapping Time Step: 39: 100%|██████████| 10/10 [00:00<00:00, 21.36it/s]
+
+
+Mapping Result Time Step: 39:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 39:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 39 | Frame 39 | PSNR: 38.1843 | Depth RMSE: 0.004706608 | L1=0.004706608][A
+Mapping Result Time Step: 39: 100%|██████████| 1/1 [00:00<00:00, 32.48it/s, Time-Step: 39 | Frame 39 | PSNR: 38.1843 | Depth RMSE: 0.004706608 | L1=0.004706608]
+
+ 50%|█████     | 40/80 [00:46<00:50,  1.26s/it]
+
+Tracking Time Step: 40:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 40:  20%|██        | 2/10 [00:00<00:00, 12.09it/s][A
+
+Tracking Time Step: 40:  40%|████      | 4/10 [00:00<00:00, 12.48it/s][A
+
+Tracking Time Step: 40:  60%|██████    | 6/10 [00:00<00:00, 12.50it/s][A
+
+Tracking Time Step: 40:  80%|████████  | 8/10 [00:00<00:00, 12.68it/s][A
+
+Tracking Time Step: 40: 100%|██████████| 10/10 [00:00<00:00, 12.67it/s][A
+Tracking Time Step: 40: 100%|██████████| 10/10 [00:00<00:00, 12.59it/s]
+
+ 51%|█████▏    | 41/80 [00:47<00:44,  1.15s/it]
+
+Tracking Time Step: 41:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 41:  20%|██        | 2/10 [00:00<00:00, 12.63it/s][A
+
+Tracking Time Step: 41:  40%|████      | 4/10 [00:00<00:00, 12.69it/s][A
+
+Tracking Time Step: 41:  60%|██████    | 6/10 [00:00<00:00, 12.66it/s][A
+
+Tracking Time Step: 41:  80%|████████  | 8/10 [00:00<00:00, 12.42it/s][A
+
+Tracking Time Step: 41: 100%|██████████| 10/10 [00:00<00:00, 12.49it/s][A
+Tracking Time Step: 41: 100%|██████████| 10/10 [00:00<00:00, 12.53it/s]
+
+Selected Keyframes at Frame 41: [9, 0, 19, 29, 39, 41]
+
+
+Mapping Time Step: 41:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 41:  30%|███       | 3/10 [00:00<00:00, 21.48it/s][A
+
+Mapping Time Step: 41:  60%|██████    | 6/10 [00:00<00:00, 20.97it/s][A
+
+Mapping Time Step: 41:  90%|█████████ | 9/10 [00:00<00:00, 21.51it/s][A
+Mapping Time Step: 41: 100%|██████████| 10/10 [00:00<00:00, 21.24it/s]
+
+ 52%|█████▎    | 42/80 [00:48<00:47,  1.24s/it]
+
+Tracking Time Step: 42:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 42:  20%|██        | 2/10 [00:00<00:00, 12.32it/s][A
+
+Tracking Time Step: 42:  40%|████      | 4/10 [00:00<00:00, 12.48it/s][A
+
+Tracking Time Step: 42:  60%|██████    | 6/10 [00:00<00:00, 12.28it/s][A
+
+Tracking Time Step: 42:  80%|████████  | 8/10 [00:00<00:00, 12.44it/s][A
+
+Tracking Time Step: 42: 100%|██████████| 10/10 [00:00<00:00, 12.51it/s][A
+Tracking Time Step: 42: 100%|██████████| 10/10 [00:00<00:00, 12.45it/s]
+
+ 54%|█████▍    | 43/80 [00:49<00:41,  1.13s/it]
+
+Tracking Time Step: 43:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 43:  20%|██        | 2/10 [00:00<00:00, 13.07it/s][A
+
+Tracking Time Step: 43:  40%|████      | 4/10 [00:00<00:00, 13.08it/s][A
+
+Tracking Time Step: 43:  60%|██████    | 6/10 [00:00<00:00, 12.59it/s][A
+
+Tracking Time Step: 43:  80%|████████  | 8/10 [00:00<00:00, 12.64it/s][A
+
+Tracking Time Step: 43: 100%|██████████| 10/10 [00:00<00:00, 12.84it/s][A
+Tracking Time Step: 43: 100%|██████████| 10/10 [00:00<00:00, 12.81it/s]
+
+Selected Keyframes at Frame 43: [0, 9, 19, 29, 39, 43]
+
+
+Mapping Time Step: 43:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 43:  30%|███       | 3/10 [00:00<00:00, 22.75it/s][A
+
+Mapping Time Step: 43:  60%|██████    | 6/10 [00:00<00:00, 21.39it/s][A
+
+Mapping Time Step: 43:  90%|█████████ | 9/10 [00:00<00:00, 21.63it/s][A
+Mapping Time Step: 43: 100%|██████████| 10/10 [00:00<00:00, 21.45it/s]
+
+ 55%|█████▌    | 44/80 [00:51<00:44,  1.22s/it]
+
+Tracking Time Step: 44:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 44:  20%|██        | 2/10 [00:00<00:00, 13.96it/s][A
+
+Tracking Time Step: 44:  40%|████      | 4/10 [00:00<00:00, 13.00it/s][A
+
+Tracking Time Step: 44:  60%|██████    | 6/10 [00:00<00:00, 13.22it/s][A
+
+Tracking Time Step: 44:  80%|████████  | 8/10 [00:00<00:00, 13.66it/s][A
+
+Tracking Time Step: 44: 100%|██████████| 10/10 [00:00<00:00, 13.13it/s][A
+Tracking Time Step: 44: 100%|██████████| 10/10 [00:00<00:00, 13.24it/s]
+
+ 56%|█████▋    | 45/80 [00:51<00:38,  1.11s/it]
+
+Tracking Time Step: 45:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 45:  20%|██        | 2/10 [00:00<00:00, 13.28it/s][A
+
+Tracking Time Step: 45:  40%|████      | 4/10 [00:00<00:00, 13.39it/s][A
+
+Tracking Time Step: 45:  60%|██████    | 6/10 [00:00<00:00, 13.57it/s][A
+
+Tracking Time Step: 45:  80%|████████  | 8/10 [00:00<00:00, 13.59it/s][A
+
+Tracking Time Step: 45: 100%|██████████| 10/10 [00:00<00:00, 13.20it/s][A
+Tracking Time Step: 45: 100%|██████████| 10/10 [00:00<00:00, 13.32it/s]
+
+Selected Keyframes at Frame 45: [29, 9, 0, 19, 39, 45]
+
+
+Mapping Time Step: 45:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 45:  30%|███       | 3/10 [00:00<00:00, 25.05it/s][A
+
+Mapping Time Step: 45:  60%|██████    | 6/10 [00:00<00:00, 22.65it/s][A
+
+Mapping Time Step: 45:  90%|█████████ | 9/10 [00:00<00:00, 22.04it/s][A
+Mapping Time Step: 45: 100%|██████████| 10/10 [00:00<00:00, 22.47it/s]
+
+ 57%|█████▊    | 46/80 [00:53<00:40,  1.19s/it]
+
+Tracking Time Step: 46:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 46:  20%|██        | 2/10 [00:00<00:00, 12.23it/s][A
+
+Tracking Time Step: 46:  40%|████      | 4/10 [00:00<00:00, 12.51it/s][A
+
+Tracking Time Step: 46:  60%|██████    | 6/10 [00:00<00:00, 12.58it/s][A
+
+Tracking Time Step: 46:  80%|████████  | 8/10 [00:00<00:00, 12.84it/s][A
+
+Tracking Time Step: 46: 100%|██████████| 10/10 [00:00<00:00, 12.89it/s][A
+Tracking Time Step: 46: 100%|██████████| 10/10 [00:00<00:00, 12.76it/s]
+
+ 59%|█████▉    | 47/80 [00:54<00:35,  1.09s/it]
+
+Tracking Time Step: 47:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 47:  20%|██        | 2/10 [00:00<00:00, 13.35it/s][A
+
+Tracking Time Step: 47:  40%|████      | 4/10 [00:00<00:00, 12.63it/s][A
+
+Tracking Time Step: 47:  60%|██████    | 6/10 [00:00<00:00, 13.23it/s][A
+
+Tracking Time Step: 47:  80%|████████  | 8/10 [00:00<00:00, 13.11it/s][A
+
+Tracking Time Step: 47: 100%|██████████| 10/10 [00:00<00:00, 13.21it/s][A
+Tracking Time Step: 47: 100%|██████████| 10/10 [00:00<00:00, 13.13it/s]
+
+Selected Keyframes at Frame 47: [29, 9, 19, 0, 39, 47]
+
+
+Mapping Time Step: 47:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 47:  30%|███       | 3/10 [00:00<00:00, 22.15it/s][A
+
+Mapping Time Step: 47:  60%|██████    | 6/10 [00:00<00:00, 21.36it/s][A
+
+Mapping Time Step: 47:  90%|█████████ | 9/10 [00:00<00:00, 21.29it/s][A
+Mapping Time Step: 47: 100%|██████████| 10/10 [00:00<00:00, 21.78it/s]
+
+ 60%|██████    | 48/80 [00:55<00:38,  1.19s/it]
+
+Tracking Time Step: 48:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 48:  20%|██        | 2/10 [00:00<00:00, 13.13it/s][A
+
+Tracking Time Step: 48:  40%|████      | 4/10 [00:00<00:00, 13.13it/s][A
+
+Tracking Time Step: 48:  60%|██████    | 6/10 [00:00<00:00, 12.97it/s][A
+
+Tracking Time Step: 48:  80%|████████  | 8/10 [00:00<00:00, 12.81it/s][A
+
+Tracking Time Step: 48: 100%|██████████| 10/10 [00:00<00:00, 12.67it/s][A
+Tracking Time Step: 48: 100%|██████████| 10/10 [00:00<00:00, 12.80it/s]
+
+ 61%|██████▏   | 49/80 [00:56<00:33,  1.09s/it]
+
+Tracking Time Step: 49:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 49:  20%|██        | 2/10 [00:00<00:00, 13.16it/s][A
+
+Tracking Time Step: 49:  40%|████      | 4/10 [00:00<00:00, 12.48it/s][A
+
+Tracking Time Step: 49:  60%|██████    | 6/10 [00:00<00:00, 12.67it/s][A
+
+Tracking Time Step: 49:  80%|████████  | 8/10 [00:00<00:00, 12.59it/s][A
+
+Tracking Time Step: 49: 100%|██████████| 10/10 [00:00<00:00, 12.42it/s][A
+Tracking Time Step: 49: 100%|██████████| 10/10 [00:00<00:00, 12.52it/s]
+
+
+Tracking Result Time Step: 49:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 49:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 49 | Rel Pose Error: 0.001526043 | Pose Error: 0.01364316 | ATE RMSE=0.006574][A
+
+Tracking Result Time Step: 49: 100%|██████████| 1/1 [00:00<00:00,  5.16it/s, Time-Step: 49 | Rel Pose Error: 0.001526043 | Pose Error: 0.01364316 | ATE RMSE=0.006574][A
+Tracking Result Time Step: 49: 100%|██████████| 1/1 [00:00<00:00,  5.15it/s, Time-Step: 49 | Rel Pose Error: 0.001526043 | Pose Error: 0.01364316 | ATE RMSE=0.006574]
+
+Selected Keyframes at Frame 49: [29, 19, 0, 9, 39, 49]
+
+
+Mapping Time Step: 49:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 49:  30%|███       | 3/10 [00:00<00:00, 22.50it/s][A
+
+Mapping Time Step: 49:  60%|██████    | 6/10 [00:00<00:00, 21.64it/s][A
+
+Mapping Time Step: 49:  90%|█████████ | 9/10 [00:00<00:00, 21.94it/s][A
+Mapping Time Step: 49: 100%|██████████| 10/10 [00:00<00:00, 21.72it/s]
+
+
+Mapping Result Time Step: 49:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 49:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 49 | Frame 49 | PSNR: 37.05408 | Depth RMSE: 0.004857363 | L1=0.004857363][A
+Mapping Result Time Step: 49: 100%|██████████| 1/1 [00:00<00:00, 41.14it/s, Time-Step: 49 | Frame 49 | PSNR: 37.05408 | Depth RMSE: 0.004857363 | L1=0.004857363]
+
+ 62%|██████▎   | 50/80 [00:58<00:37,  1.26s/it]
+
+Tracking Time Step: 50:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 50:  20%|██        | 2/10 [00:00<00:00, 12.01it/s][A
+
+Tracking Time Step: 50:  40%|████      | 4/10 [00:00<00:00, 12.64it/s][A
+
+Tracking Time Step: 50:  60%|██████    | 6/10 [00:00<00:00, 12.57it/s][A
+
+Tracking Time Step: 50:  80%|████████  | 8/10 [00:00<00:00, 12.63it/s][A
+
+Tracking Time Step: 50: 100%|██████████| 10/10 [00:00<00:00, 12.77it/s][A
+Tracking Time Step: 50: 100%|██████████| 10/10 [00:00<00:00, 12.65it/s]
+
+ 64%|██████▍   | 51/80 [00:59<00:33,  1.15s/it]
+
+Tracking Time Step: 51:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 51:  20%|██        | 2/10 [00:00<00:00, 12.38it/s][A
+
+Tracking Time Step: 51:  40%|████      | 4/10 [00:00<00:00, 12.46it/s][A
+
+Tracking Time Step: 51:  60%|██████    | 6/10 [00:00<00:00, 12.54it/s][A
+
+Tracking Time Step: 51:  80%|████████  | 8/10 [00:00<00:00, 12.35it/s][A
+
+Tracking Time Step: 51: 100%|██████████| 10/10 [00:00<00:00, 12.44it/s][A
+Tracking Time Step: 51: 100%|██████████| 10/10 [00:00<00:00, 12.43it/s]
+
+Selected Keyframes at Frame 51: [0, 39, 29, 19, 9, 49, 51]
+
+
+Mapping Time Step: 51:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 51:  30%|███       | 3/10 [00:00<00:00, 21.71it/s][A
+
+Mapping Time Step: 51:  60%|██████    | 6/10 [00:00<00:00, 22.26it/s][A
+
+Mapping Time Step: 51:  90%|█████████ | 9/10 [00:00<00:00, 21.95it/s][A
+Mapping Time Step: 51: 100%|██████████| 10/10 [00:00<00:00, 21.65it/s]
+
+ 65%|██████▌   | 52/80 [01:00<00:34,  1.24s/it]
+
+Tracking Time Step: 52:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 52:  20%|██        | 2/10 [00:00<00:00, 13.62it/s][A
+
+Tracking Time Step: 52:  40%|████      | 4/10 [00:00<00:00, 13.51it/s][A
+
+Tracking Time Step: 52:  60%|██████    | 6/10 [00:00<00:00, 12.91it/s][A
+
+Tracking Time Step: 52:  80%|████████  | 8/10 [00:00<00:00, 12.80it/s][A
+
+Tracking Time Step: 52: 100%|██████████| 10/10 [00:00<00:00, 12.74it/s][A
+Tracking Time Step: 52: 100%|██████████| 10/10 [00:00<00:00, 12.89it/s]
+
+ 66%|██████▋   | 53/80 [01:01<00:30,  1.13s/it]
+
+Tracking Time Step: 53:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 53:  20%|██        | 2/10 [00:00<00:00, 12.29it/s][A
+
+Tracking Time Step: 53:  40%|████      | 4/10 [00:00<00:00, 12.68it/s][A
+
+Tracking Time Step: 53:  60%|██████    | 6/10 [00:00<00:00, 12.67it/s][A
+
+Tracking Time Step: 53:  80%|████████  | 8/10 [00:00<00:00, 12.90it/s][A
+
+Tracking Time Step: 53: 100%|██████████| 10/10 [00:00<00:00, 12.81it/s][A
+Tracking Time Step: 53: 100%|██████████| 10/10 [00:00<00:00, 12.75it/s]
+
+Selected Keyframes at Frame 53: [29, 0, 39, 9, 19, 49, 53]
+
+
+Mapping Time Step: 53:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 53:  30%|███       | 3/10 [00:00<00:00, 23.24it/s][A
+
+Mapping Time Step: 53:  60%|██████    | 6/10 [00:00<00:00, 22.17it/s][A
+
+Mapping Time Step: 53:  90%|█████████ | 9/10 [00:00<00:00, 21.49it/s][A
+Mapping Time Step: 53: 100%|██████████| 10/10 [00:00<00:00, 21.55it/s]
+
+ 68%|██████▊   | 54/80 [01:02<00:31,  1.22s/it]
+
+Tracking Time Step: 54:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 54:  20%|██        | 2/10 [00:00<00:00, 12.51it/s][A
+
+Tracking Time Step: 54:  40%|████      | 4/10 [00:00<00:00, 12.26it/s][A
+
+Tracking Time Step: 54:  60%|██████    | 6/10 [00:00<00:00, 12.41it/s][A
+
+Tracking Time Step: 54:  80%|████████  | 8/10 [00:00<00:00, 12.45it/s][A
+
+Tracking Time Step: 54: 100%|██████████| 10/10 [00:00<00:00, 12.32it/s][A
+Tracking Time Step: 54: 100%|██████████| 10/10 [00:00<00:00, 12.35it/s]
+
+ 69%|██████▉   | 55/80 [01:03<00:28,  1.12s/it]
+
+Tracking Time Step: 55:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 55:  20%|██        | 2/10 [00:00<00:00, 13.69it/s][A
+
+Tracking Time Step: 55:  40%|████      | 4/10 [00:00<00:00, 12.70it/s][A
+
+Tracking Time Step: 55:  60%|██████    | 6/10 [00:00<00:00, 12.61it/s][A
+
+Tracking Time Step: 55:  80%|████████  | 8/10 [00:00<00:00, 12.61it/s][A
+
+Tracking Time Step: 55: 100%|██████████| 10/10 [00:00<00:00, 12.41it/s][A
+Tracking Time Step: 55: 100%|██████████| 10/10 [00:00<00:00, 12.56it/s]
+
+Selected Keyframes at Frame 55: [19, 29, 39, 0, 9, 49, 55]
+
+
+Mapping Time Step: 55:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 55:  30%|███       | 3/10 [00:00<00:00, 21.77it/s][A
+
+Mapping Time Step: 55:  60%|██████    | 6/10 [00:00<00:00, 21.48it/s][A
+
+Mapping Time Step: 55:  90%|█████████ | 9/10 [00:00<00:00, 20.98it/s][A
+Mapping Time Step: 55: 100%|██████████| 10/10 [00:00<00:00, 21.42it/s]
+
+ 70%|███████   | 56/80 [01:05<00:29,  1.22s/it]
+
+Tracking Time Step: 56:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 56:  20%|██        | 2/10 [00:00<00:00, 12.44it/s][A
+
+Tracking Time Step: 56:  40%|████      | 4/10 [00:00<00:00, 12.54it/s][A
+
+Tracking Time Step: 56:  60%|██████    | 6/10 [00:00<00:00, 12.77it/s][A
+
+Tracking Time Step: 56:  80%|████████  | 8/10 [00:00<00:00, 12.68it/s][A
+
+Tracking Time Step: 56: 100%|██████████| 10/10 [00:00<00:00, 12.83it/s][A
+Tracking Time Step: 56: 100%|██████████| 10/10 [00:00<00:00, 12.74it/s]
+
+ 71%|███████▏  | 57/80 [01:06<00:25,  1.12s/it]
+
+Tracking Time Step: 57:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 57:  20%|██        | 2/10 [00:00<00:00, 12.59it/s][A
+
+Tracking Time Step: 57:  40%|████      | 4/10 [00:00<00:00, 13.04it/s][A
+
+Tracking Time Step: 57:  60%|██████    | 6/10 [00:00<00:00, 12.60it/s][A
+
+Tracking Time Step: 57:  80%|████████  | 8/10 [00:00<00:00, 12.61it/s][A
+
+Tracking Time Step: 57: 100%|██████████| 10/10 [00:00<00:00, 12.60it/s][A
+Tracking Time Step: 57: 100%|██████████| 10/10 [00:00<00:00, 12.64it/s]
+
+Selected Keyframes at Frame 57: [39, 29, 0, 9, 19, 49, 57]
+
+
+Mapping Time Step: 57:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 57:  30%|███       | 3/10 [00:00<00:00, 23.95it/s][A
+
+Mapping Time Step: 57:  60%|██████    | 6/10 [00:00<00:00, 22.41it/s][A
+
+Mapping Time Step: 57:  90%|█████████ | 9/10 [00:00<00:00, 21.48it/s][A
+Mapping Time Step: 57: 100%|██████████| 10/10 [00:00<00:00, 21.77it/s]
+
+ 72%|███████▎  | 58/80 [01:07<00:26,  1.22s/it]
+
+Tracking Time Step: 58:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 58:  20%|██        | 2/10 [00:00<00:00, 12.29it/s][A
+
+Tracking Time Step: 58:  40%|████      | 4/10 [00:00<00:00, 12.15it/s][A
+
+Tracking Time Step: 58:  60%|██████    | 6/10 [00:00<00:00, 12.66it/s][A
+
+Tracking Time Step: 58:  80%|████████  | 8/10 [00:00<00:00, 12.61it/s][A
+
+Tracking Time Step: 58: 100%|██████████| 10/10 [00:00<00:00, 12.68it/s][A
+Tracking Time Step: 58: 100%|██████████| 10/10 [00:00<00:00, 12.58it/s]
+
+ 74%|███████▍  | 59/80 [01:08<00:23,  1.12s/it]
+
+Tracking Time Step: 59:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 59:  20%|██        | 2/10 [00:00<00:00, 12.96it/s][A
+
+Tracking Time Step: 59:  40%|████      | 4/10 [00:00<00:00, 12.43it/s][A
+
+Tracking Time Step: 59:  60%|██████    | 6/10 [00:00<00:00, 12.49it/s][A
+
+Tracking Time Step: 59:  80%|████████  | 8/10 [00:00<00:00, 12.54it/s][A
+
+Tracking Time Step: 59: 100%|██████████| 10/10 [00:00<00:00, 12.38it/s][A
+Tracking Time Step: 59: 100%|██████████| 10/10 [00:00<00:00, 12.45it/s]
+
+
+Tracking Result Time Step: 59:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 59:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 59 | Rel Pose Error: 0.001794246 | Pose Error: 0.01336127 | ATE RMSE=0.006531][A
+
+Tracking Result Time Step: 59: 100%|██████████| 1/1 [00:00<00:00,  4.51it/s, Time-Step: 59 | Rel Pose Error: 0.001794246 | Pose Error: 0.01336127 | ATE RMSE=0.006531][A
+Tracking Result Time Step: 59: 100%|██████████| 1/1 [00:00<00:00,  4.51it/s, Time-Step: 59 | Rel Pose Error: 0.001794246 | Pose Error: 0.01336127 | ATE RMSE=0.006531]
+
+Selected Keyframes at Frame 59: [29, 9, 0, 19, 39, 49, 59]
+
+
+Mapping Time Step: 59:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 59:  30%|███       | 3/10 [00:00<00:00, 23.96it/s][A
+
+Mapping Time Step: 59:  60%|██████    | 6/10 [00:00<00:00, 22.62it/s][A
+
+Mapping Time Step: 59:  90%|█████████ | 9/10 [00:00<00:00, 21.47it/s][A
+Mapping Time Step: 59: 100%|██████████| 10/10 [00:00<00:00, 21.67it/s]
+
+
+Mapping Result Time Step: 59:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 59:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 59 | Frame 59 | PSNR: 36.20864 | Depth RMSE: 0.005411063 | L1=0.005411063][A
+Mapping Result Time Step: 59: 100%|██████████| 1/1 [00:00<00:00, 35.69it/s, Time-Step: 59 | Frame 59 | PSNR: 36.20864 | Depth RMSE: 0.005411063 | L1=0.005411063]
+
+ 75%|███████▌  | 60/80 [01:10<00:25,  1.29s/it]
+
+Tracking Time Step: 60:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 60:  20%|██        | 2/10 [00:00<00:00, 13.08it/s][A
+
+Tracking Time Step: 60:  40%|████      | 4/10 [00:00<00:00, 12.86it/s][A
+
+Tracking Time Step: 60:  60%|██████    | 6/10 [00:00<00:00, 12.75it/s][A
+
+Tracking Time Step: 60:  80%|████████  | 8/10 [00:00<00:00, 12.70it/s][A
+
+Tracking Time Step: 60: 100%|██████████| 10/10 [00:00<00:00, 12.66it/s][A
+Tracking Time Step: 60: 100%|██████████| 10/10 [00:00<00:00, 12.72it/s]
+
+ 76%|███████▋  | 61/80 [01:10<00:22,  1.16s/it]
+
+Tracking Time Step: 61:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 61:  20%|██        | 2/10 [00:00<00:00, 12.93it/s][A
+
+Tracking Time Step: 61:  40%|████      | 4/10 [00:00<00:00, 13.24it/s][A
+
+Tracking Time Step: 61:  60%|██████    | 6/10 [00:00<00:00, 12.96it/s][A
+
+Tracking Time Step: 61:  80%|████████  | 8/10 [00:00<00:00, 12.59it/s][A
+
+Tracking Time Step: 61: 100%|██████████| 10/10 [00:00<00:00, 12.58it/s][A
+Tracking Time Step: 61: 100%|██████████| 10/10 [00:00<00:00, 12.71it/s]
+
+Selected Keyframes at Frame 61: [29, 0, 9, 39, 49, 19, 59, 61]
+
+
+Mapping Time Step: 61:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 61:  30%|███       | 3/10 [00:00<00:00, 21.70it/s][A
+
+Mapping Time Step: 61:  60%|██████    | 6/10 [00:00<00:00, 21.06it/s][A
+
+Mapping Time Step: 61:  90%|█████████ | 9/10 [00:00<00:00, 21.50it/s][A
+Mapping Time Step: 61: 100%|██████████| 10/10 [00:00<00:00, 21.28it/s]
+
+ 78%|███████▊  | 62/80 [01:12<00:22,  1.25s/it]
+
+Tracking Time Step: 62:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 62:  20%|██        | 2/10 [00:00<00:00, 13.69it/s][A
+
+Tracking Time Step: 62:  40%|████      | 4/10 [00:00<00:00, 12.91it/s][A
+
+Tracking Time Step: 62:  60%|██████    | 6/10 [00:00<00:00, 13.22it/s][A
+
+Tracking Time Step: 62:  80%|████████  | 8/10 [00:00<00:00, 12.76it/s][A
+
+Tracking Time Step: 62: 100%|██████████| 10/10 [00:00<00:00, 12.75it/s][A
+Tracking Time Step: 62: 100%|██████████| 10/10 [00:00<00:00, 12.87it/s]
+
+ 79%|███████▉  | 63/80 [01:13<00:19,  1.13s/it]
+
+Tracking Time Step: 63:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 63:  20%|██        | 2/10 [00:00<00:00, 13.14it/s][A
+
+Tracking Time Step: 63:  40%|████      | 4/10 [00:00<00:00, 12.80it/s][A
+
+Tracking Time Step: 63:  60%|██████    | 6/10 [00:00<00:00, 13.12it/s][A
+
+Tracking Time Step: 63:  80%|████████  | 8/10 [00:00<00:00, 12.82it/s][A
+
+Tracking Time Step: 63: 100%|██████████| 10/10 [00:00<00:00, 12.63it/s][A
+Tracking Time Step: 63: 100%|██████████| 10/10 [00:00<00:00, 12.76it/s]
+
+Selected Keyframes at Frame 63: [0, 49, 39, 9, 29, 19, 59, 63]
+
+
+Mapping Time Step: 63:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 63:  30%|███       | 3/10 [00:00<00:00, 21.75it/s][A
+
+Mapping Time Step: 63:  60%|██████    | 6/10 [00:00<00:00, 21.08it/s][A
+
+Mapping Time Step: 63:  90%|█████████ | 9/10 [00:00<00:00, 21.39it/s][A
+Mapping Time Step: 63: 100%|██████████| 10/10 [00:00<00:00, 21.31it/s]
+
+ 80%|████████  | 64/80 [01:14<00:19,  1.23s/it]
+
+Tracking Time Step: 64:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 64:  20%|██        | 2/10 [00:00<00:00, 12.77it/s][A
+
+Tracking Time Step: 64:  40%|████      | 4/10 [00:00<00:00, 12.64it/s][A
+
+Tracking Time Step: 64:  60%|██████    | 6/10 [00:00<00:00, 12.39it/s][A
+
+Tracking Time Step: 64:  80%|████████  | 8/10 [00:00<00:00, 12.48it/s][A
+
+Tracking Time Step: 64: 100%|██████████| 10/10 [00:00<00:00, 12.53it/s][A
+Tracking Time Step: 64: 100%|██████████| 10/10 [00:00<00:00, 12.53it/s]
+
+ 81%|████████▏ | 65/80 [01:15<00:16,  1.13s/it]
+
+Tracking Time Step: 65:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 65:  20%|██        | 2/10 [00:00<00:00, 13.42it/s][A
+
+Tracking Time Step: 65:  40%|████      | 4/10 [00:00<00:00, 13.76it/s][A
+
+Tracking Time Step: 65:  60%|██████    | 6/10 [00:00<00:00, 13.70it/s][A
+
+Tracking Time Step: 65:  80%|████████  | 8/10 [00:00<00:00, 13.04it/s][A
+
+Tracking Time Step: 65: 100%|██████████| 10/10 [00:00<00:00, 12.86it/s][A
+Tracking Time Step: 65: 100%|██████████| 10/10 [00:00<00:00, 13.11it/s]
+
+Selected Keyframes at Frame 65: [0, 19, 9, 49, 39, 29, 59, 65]
+
+
+Mapping Time Step: 65:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 65:  30%|███       | 3/10 [00:00<00:00, 21.61it/s][A
+
+Mapping Time Step: 65:  60%|██████    | 6/10 [00:00<00:00, 21.28it/s][A
+
+Mapping Time Step: 65:  90%|█████████ | 9/10 [00:00<00:00, 21.50it/s][A
+Mapping Time Step: 65: 100%|██████████| 10/10 [00:00<00:00, 21.28it/s]
+
+ 82%|████████▎ | 66/80 [01:17<00:17,  1.22s/it]
+
+Tracking Time Step: 66:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 66:  20%|██        | 2/10 [00:00<00:00, 12.34it/s][A
+
+Tracking Time Step: 66:  40%|████      | 4/10 [00:00<00:00, 12.75it/s][A
+
+Tracking Time Step: 66:  60%|██████    | 6/10 [00:00<00:00, 12.64it/s][A
+
+Tracking Time Step: 66:  80%|████████  | 8/10 [00:00<00:00, 12.84it/s][A
+
+Tracking Time Step: 66: 100%|██████████| 10/10 [00:00<00:00, 12.52it/s][A
+Tracking Time Step: 66: 100%|██████████| 10/10 [00:00<00:00, 12.59it/s]
+
+ 84%|████████▍ | 67/80 [01:17<00:14,  1.11s/it]
+
+Tracking Time Step: 67:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 67:  20%|██        | 2/10 [00:00<00:00, 12.84it/s][A
+
+Tracking Time Step: 67:  40%|████      | 4/10 [00:00<00:00, 12.70it/s][A
+
+Tracking Time Step: 67:  60%|██████    | 6/10 [00:00<00:00, 12.85it/s][A
+
+Tracking Time Step: 67:  80%|████████  | 8/10 [00:00<00:00, 12.78it/s][A
+
+Tracking Time Step: 67: 100%|██████████| 10/10 [00:00<00:00, 12.65it/s][A
+Tracking Time Step: 67: 100%|██████████| 10/10 [00:00<00:00, 12.71it/s]
+
+Selected Keyframes at Frame 67: [0, 39, 9, 19, 49, 29, 59, 67]
+
+
+Mapping Time Step: 67:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 67:  30%|███       | 3/10 [00:00<00:00, 21.61it/s][A
+
+Mapping Time Step: 67:  60%|██████    | 6/10 [00:00<00:00, 21.44it/s][A
+
+Mapping Time Step: 67:  90%|█████████ | 9/10 [00:00<00:00, 21.13it/s][A
+Mapping Time Step: 67: 100%|██████████| 10/10 [00:00<00:00, 21.62it/s]
+
+ 85%|████████▌ | 68/80 [01:19<00:14,  1.21s/it]
+
+Tracking Time Step: 68:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 68:  20%|██        | 2/10 [00:00<00:00, 12.88it/s][A
+
+Tracking Time Step: 68:  40%|████      | 4/10 [00:00<00:00, 12.71it/s][A
+
+Tracking Time Step: 68:  60%|██████    | 6/10 [00:00<00:00, 12.42it/s][A
+
+Tracking Time Step: 68:  80%|████████  | 8/10 [00:00<00:00, 12.55it/s][A
+
+Tracking Time Step: 68: 100%|██████████| 10/10 [00:00<00:00, 12.56it/s][A
+Tracking Time Step: 68: 100%|██████████| 10/10 [00:00<00:00, 12.57it/s]
+
+ 86%|████████▋ | 69/80 [01:20<00:12,  1.11s/it]
+
+Tracking Time Step: 69:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 69:  20%|██        | 2/10 [00:00<00:00, 12.89it/s][A
+
+Tracking Time Step: 69:  40%|████      | 4/10 [00:00<00:00, 13.24it/s][A
+
+Tracking Time Step: 69:  60%|██████    | 6/10 [00:00<00:00, 12.87it/s][A
+
+Tracking Time Step: 69:  80%|████████  | 8/10 [00:00<00:00, 13.13it/s][A
+
+Tracking Time Step: 69: 100%|██████████| 10/10 [00:00<00:00, 12.85it/s][A
+Tracking Time Step: 69: 100%|██████████| 10/10 [00:00<00:00, 12.93it/s]
+
+
+Tracking Result Time Step: 69:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 69:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 69 | Rel Pose Error: 0.001539295 | Pose Error: 0.0139609 | ATE RMSE=0.006377][A
+
+Tracking Result Time Step: 69: 100%|██████████| 1/1 [00:00<00:00,  3.96it/s, Time-Step: 69 | Rel Pose Error: 0.001539295 | Pose Error: 0.0139609 | ATE RMSE=0.006377][A
+Tracking Result Time Step: 69: 100%|██████████| 1/1 [00:00<00:00,  3.96it/s, Time-Step: 69 | Rel Pose Error: 0.001539295 | Pose Error: 0.0139609 | ATE RMSE=0.006377]
+
+Selected Keyframes at Frame 69: [29, 19, 0, 39, 49, 9, 59, 69]
+
+
+Mapping Time Step: 69:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 69:  30%|███       | 3/10 [00:00<00:00, 22.01it/s][A
+
+Mapping Time Step: 69:  60%|██████    | 6/10 [00:00<00:00, 20.82it/s][A
+
+Mapping Time Step: 69:  90%|█████████ | 9/10 [00:00<00:00, 21.03it/s][A
+Mapping Time Step: 69: 100%|██████████| 10/10 [00:00<00:00, 21.45it/s]
+
+
+Mapping Result Time Step: 69:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 69:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 69 | Frame 69 | PSNR: 36.3989 | Depth RMSE: 0.005290038 | L1=0.005290038][A
+Mapping Result Time Step: 69: 100%|██████████| 1/1 [00:00<00:00, 26.06it/s, Time-Step: 69 | Frame 69 | PSNR: 36.3989 | Depth RMSE: 0.005290038 | L1=0.005290038]
+
+ 88%|████████▊ | 70/80 [01:21<00:12,  1.29s/it]
+
+Tracking Time Step: 70:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 70:  20%|██        | 2/10 [00:00<00:00, 13.61it/s][A
+
+Tracking Time Step: 70:  40%|████      | 4/10 [00:00<00:00, 13.68it/s][A
+
+Tracking Time Step: 70:  60%|██████    | 6/10 [00:00<00:00, 13.87it/s][A
+
+Tracking Time Step: 70:  80%|████████  | 8/10 [00:00<00:00, 13.49it/s][A
+
+Tracking Time Step: 70: 100%|██████████| 10/10 [00:00<00:00, 13.47it/s][A
+Tracking Time Step: 70: 100%|██████████| 10/10 [00:00<00:00, 13.55it/s]
+
+ 89%|████████▉ | 71/80 [01:22<00:10,  1.15s/it]
+
+Tracking Time Step: 71:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 71:  20%|██        | 2/10 [00:00<00:00, 12.64it/s][A
+
+Tracking Time Step: 71:  40%|████      | 4/10 [00:00<00:00, 13.34it/s][A
+
+Tracking Time Step: 71:  60%|██████    | 6/10 [00:00<00:00, 12.75it/s][A
+
+Tracking Time Step: 71:  80%|████████  | 8/10 [00:00<00:00, 12.73it/s][A
+
+Tracking Time Step: 71: 100%|██████████| 10/10 [00:00<00:00, 12.91it/s][A
+Tracking Time Step: 71: 100%|██████████| 10/10 [00:00<00:00, 12.88it/s]
+
+Selected Keyframes at Frame 71: [19, 29, 0, 9, 59, 49, 39, 69, 71]
+
+
+Mapping Time Step: 71:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 71:  30%|███       | 3/10 [00:00<00:00, 21.68it/s][A
+
+Mapping Time Step: 71:  60%|██████    | 6/10 [00:00<00:00, 21.48it/s][A
+
+Mapping Time Step: 71:  90%|█████████ | 9/10 [00:00<00:00, 21.18it/s][A
+Mapping Time Step: 71: 100%|██████████| 10/10 [00:00<00:00, 21.75it/s]
+
+ 90%|█████████ | 72/80 [01:24<00:09,  1.24s/it]
+
+Tracking Time Step: 72:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 72:  20%|██        | 2/10 [00:00<00:00, 12.88it/s][A
+
+Tracking Time Step: 72:  40%|████      | 4/10 [00:00<00:00, 12.76it/s][A
+
+Tracking Time Step: 72:  60%|██████    | 6/10 [00:00<00:00, 12.44it/s][A
+
+Tracking Time Step: 72:  80%|████████  | 8/10 [00:00<00:00, 12.56it/s][A
+
+Tracking Time Step: 72: 100%|██████████| 10/10 [00:00<00:00, 12.51it/s][A
+Tracking Time Step: 72: 100%|██████████| 10/10 [00:00<00:00, 12.55it/s]
+
+ 91%|█████████▏| 73/80 [01:25<00:07,  1.13s/it]
+
+Tracking Time Step: 73:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 73:  20%|██        | 2/10 [00:00<00:00, 12.41it/s][A
+
+Tracking Time Step: 73:  40%|████      | 4/10 [00:00<00:00, 12.91it/s][A
+
+Tracking Time Step: 73:  60%|██████    | 6/10 [00:00<00:00, 12.59it/s][A
+
+Tracking Time Step: 73:  80%|████████  | 8/10 [00:00<00:00, 12.62it/s][A
+
+Tracking Time Step: 73: 100%|██████████| 10/10 [00:00<00:00, 12.84it/s][A
+Tracking Time Step: 73: 100%|██████████| 10/10 [00:00<00:00, 12.75it/s]
+
+Selected Keyframes at Frame 73: [29, 9, 19, 49, 39, 0, 59, 69, 73]
+
+
+Mapping Time Step: 73:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 73:  30%|███       | 3/10 [00:00<00:00, 22.23it/s][A
+
+Mapping Time Step: 73:  60%|██████    | 6/10 [00:00<00:00, 21.00it/s][A
+
+Mapping Time Step: 73:  90%|█████████ | 9/10 [00:00<00:00, 21.16it/s][A
+Mapping Time Step: 73: 100%|██████████| 10/10 [00:00<00:00, 21.36it/s]
+
+ 92%|█████████▎| 74/80 [01:26<00:07,  1.22s/it]
+
+Tracking Time Step: 74:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 74:  20%|██        | 2/10 [00:00<00:00, 13.40it/s][A
+
+Tracking Time Step: 74:  40%|████      | 4/10 [00:00<00:00, 12.94it/s][A
+
+Tracking Time Step: 74:  60%|██████    | 6/10 [00:00<00:00, 12.55it/s][A
+
+Tracking Time Step: 74:  80%|████████  | 8/10 [00:00<00:00, 12.54it/s][A
+
+Tracking Time Step: 74: 100%|██████████| 10/10 [00:00<00:00, 12.56it/s][A
+Tracking Time Step: 74: 100%|██████████| 10/10 [00:00<00:00, 12.63it/s]
+
+ 94%|█████████▍| 75/80 [01:27<00:05,  1.12s/it]
+
+Tracking Time Step: 75:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 75:  20%|██        | 2/10 [00:00<00:00, 12.59it/s][A
+
+Tracking Time Step: 75:  40%|████      | 4/10 [00:00<00:00, 13.15it/s][A
+
+Tracking Time Step: 75:  60%|██████    | 6/10 [00:00<00:00, 13.04it/s][A
+
+Tracking Time Step: 75:  80%|████████  | 8/10 [00:00<00:00, 12.88it/s][A
+
+Tracking Time Step: 75: 100%|██████████| 10/10 [00:00<00:00, 12.66it/s][A
+Tracking Time Step: 75: 100%|██████████| 10/10 [00:00<00:00, 12.78it/s]
+
+Selected Keyframes at Frame 75: [49, 59, 29, 39, 9, 0, 19, 69, 75]
+
+
+Mapping Time Step: 75:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 75:  30%|███       | 3/10 [00:00<00:00, 22.09it/s][A
+
+Mapping Time Step: 75:  60%|██████    | 6/10 [00:00<00:00, 20.93it/s][A
+
+Mapping Time Step: 75:  90%|█████████ | 9/10 [00:00<00:00, 21.07it/s][A
+Mapping Time Step: 75: 100%|██████████| 10/10 [00:00<00:00, 21.24it/s]
+
+ 95%|█████████▌| 76/80 [01:28<00:04,  1.22s/it]
+
+Tracking Time Step: 76:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 76:  20%|██        | 2/10 [00:00<00:00, 12.74it/s][A
+
+Tracking Time Step: 76:  40%|████      | 4/10 [00:00<00:00, 13.03it/s][A
+
+Tracking Time Step: 76:  60%|██████    | 6/10 [00:00<00:00, 12.67it/s][A
+
+Tracking Time Step: 76:  80%|████████  | 8/10 [00:00<00:00, 12.72it/s][A
+
+Tracking Time Step: 76: 100%|██████████| 10/10 [00:00<00:00, 12.68it/s][A
+Tracking Time Step: 76: 100%|██████████| 10/10 [00:00<00:00, 12.72it/s]
+
+ 96%|█████████▋| 77/80 [01:29<00:03,  1.11s/it]
+
+Tracking Time Step: 77:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 77:  20%|██        | 2/10 [00:00<00:00, 11.92it/s][A
+
+Tracking Time Step: 77:  40%|████      | 4/10 [00:00<00:00, 12.53it/s][A
+
+Tracking Time Step: 77:  60%|██████    | 6/10 [00:00<00:00, 12.60it/s][A
+
+Tracking Time Step: 77:  80%|████████  | 8/10 [00:00<00:00, 12.41it/s][A
+
+Tracking Time Step: 77: 100%|██████████| 10/10 [00:00<00:00, 12.50it/s][A
+Tracking Time Step: 77: 100%|██████████| 10/10 [00:00<00:00, 12.46it/s]
+
+Selected Keyframes at Frame 77: [0, 9, 59, 29, 39, 19, 49, 69, 77]
+
+
+Mapping Time Step: 77:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 77:  30%|███       | 3/10 [00:00<00:00, 22.27it/s][A
+
+Mapping Time Step: 77:  60%|██████    | 6/10 [00:00<00:00, 21.51it/s][A
+
+Mapping Time Step: 77:  90%|█████████ | 9/10 [00:00<00:00, 21.71it/s][A
+Mapping Time Step: 77: 100%|██████████| 10/10 [00:00<00:00, 21.54it/s]
+
+ 98%|█████████▊| 78/80 [01:31<00:02,  1.22s/it]
+
+Tracking Time Step: 78:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 78:  20%|██        | 2/10 [00:00<00:00, 13.31it/s][A
+
+Tracking Time Step: 78:  40%|████      | 4/10 [00:00<00:00, 12.84it/s][A
+
+Tracking Time Step: 78:  60%|██████    | 6/10 [00:00<00:00, 12.75it/s][A
+
+Tracking Time Step: 78:  80%|████████  | 8/10 [00:00<00:00, 12.73it/s][A
+
+Tracking Time Step: 78: 100%|██████████| 10/10 [00:00<00:00, 12.87it/s][A
+Tracking Time Step: 78: 100%|██████████| 10/10 [00:00<00:00, 12.85it/s]
+
+ 99%|█████████▉| 79/80 [01:32<00:01,  1.11s/it]
+
+Tracking Time Step: 79:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 79:  20%|██        | 2/10 [00:00<00:00, 13.20it/s][A
+
+Tracking Time Step: 79:  40%|████      | 4/10 [00:00<00:00, 12.91it/s][A
+
+Tracking Time Step: 79:  60%|██████    | 6/10 [00:00<00:00, 13.35it/s][A
+
+Tracking Time Step: 79:  80%|████████  | 8/10 [00:00<00:00, 13.36it/s][A
+
+Tracking Time Step: 79: 100%|██████████| 10/10 [00:00<00:00, 13.35it/s][A
+Tracking Time Step: 79: 100%|██████████| 10/10 [00:00<00:00, 13.29it/s]
+
+
+Tracking Result Time Step: 79:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 79:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 79 | Rel Pose Error: 0.002192264 | Pose Error: 0.0128562 | ATE RMSE=0.006002][A
+
+Tracking Result Time Step: 79: 100%|██████████| 1/1 [00:00<00:00,  3.52it/s, Time-Step: 79 | Rel Pose Error: 0.002192264 | Pose Error: 0.0128562 | ATE RMSE=0.006002][A
+Tracking Result Time Step: 79: 100%|██████████| 1/1 [00:00<00:00,  3.52it/s, Time-Step: 79 | Rel Pose Error: 0.002192264 | Pose Error: 0.0128562 | ATE RMSE=0.006002]
+
+Selected Keyframes at Frame 79: [49, 69, 29, 19, 0, 59, 39, 9, 78, 79]
+
+
+Mapping Time Step: 79:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 79:  30%|███       | 3/10 [00:00<00:00, 22.31it/s][A
+
+Mapping Time Step: 79:  60%|██████    | 6/10 [00:00<00:00, 21.02it/s][A
+
+Mapping Time Step: 79:  90%|█████████ | 9/10 [00:00<00:00, 21.21it/s][A
+Mapping Time Step: 79: 100%|██████████| 10/10 [00:00<00:00, 21.36it/s]
+
+
+Mapping Result Time Step: 79:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 79:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 79 | Frame 79 | PSNR: 37.66583 | Depth RMSE: 0.005277752 | L1=0.005277752][A
+Mapping Result Time Step: 79: 100%|██████████| 1/1 [00:00<00:00, 27.61it/s, Time-Step: 79 | Frame 79 | PSNR: 37.66583 | Depth RMSE: 0.005277752 | L1=0.005277752]
+
+100%|██████████| 80/80 [01:33<00:00,  1.29s/it]
+100%|██████████| 80/80 [01:33<00:00,  1.17s/it]
+
+Average Tracking/Iteration Time: 77.32234091698369 ms
+Average Tracking/Frame Time: 0.7797232240438461 s
+Average Mapping/Iteration Time: 47.04292053129615 ms
+Average Mapping/Frame Time: 0.47111221639121453 s
+Evaluating Final Parameters ...
+
+  0%|          | 0/80 [00:00<?, ?it/s]
+  1%|▏         | 1/80 [00:03<04:34,  3.48s/it]
+  5%|▌         | 4/80 [00:03<00:52,  1.44it/s]
+  9%|▉         | 7/80 [00:03<00:25,  2.90it/s]
+ 12%|█▎        | 10/80 [00:03<00:14,  4.68it/s]
+ 16%|█▋        | 13/80 [00:03<00:09,  6.77it/s]
+ 20%|██        | 16/80 [00:04<00:07,  9.06it/s]
+ 24%|██▍       | 19/80 [00:04<00:05, 11.42it/s]
+ 28%|██▊       | 22/80 [00:05<00:13,  4.19it/s]
+ 31%|███▏      | 25/80 [00:06<00:09,  5.71it/s]
+ 35%|███▌      | 28/80 [00:06<00:06,  7.49it/s]
+ 39%|███▉      | 31/80 [00:06<00:05,  9.51it/s]
+ 42%|████▎     | 34/80 [00:06<00:03, 11.66it/s]
+ 46%|████▋     | 37/80 [00:06<00:03, 13.80it/s]
+ 50%|█████     | 40/80 [00:08<00:08,  4.50it/s]
+ 52%|█████▎    | 42/80 [00:08<00:06,  5.44it/s]
+ 56%|█████▋    | 45/80 [00:08<00:04,  7.25it/s]
+ 60%|██████    | 48/80 [00:08<00:03,  9.31it/s]
+ 64%|██████▍   | 51/80 [00:08<00:02, 11.55it/s]
+ 68%|██████▊   | 54/80 [00:08<00:01, 13.76it/s]
+ 71%|███████▏  | 57/80 [00:08<00:01, 15.90it/s]
+ 75%|███████▌  | 60/80 [00:10<00:04,  4.72it/s]
+ 79%|███████▉  | 63/80 [00:10<00:02,  6.28it/s]
+ 82%|████████▎ | 66/80 [00:10<00:01,  8.09it/s]
+ 86%|████████▋ | 69/80 [00:10<00:01, 10.13it/s]
+ 90%|█████████ | 72/80 [00:11<00:00, 12.26it/s]
+ 94%|█████████▍| 75/80 [00:11<00:00, 14.34it/s]
+ 98%|█████████▊| 78/80 [00:11<00:00, 16.24it/s]
+100%|██████████| 80/80 [00:12<00:00,  6.28it/s]
+Final Average ATE RMSE: 0.60 cm
+Average PSNR: 39.36
+Average Depth RMSE: 0.29 cm
+Average Depth L1: 0.29 cm
+Average MS-SSIM: 0.993
+Average LPIPS: 0.064
+Saving parameters to: /home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_POLICY_SMOKE_20260805_224648/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__low_domain_risk_prior
+
+====================================================================================================
+RETURN_CODE=0
+ELAPSED_SEC=111.493
+====================================================================================================

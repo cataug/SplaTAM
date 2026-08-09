@@ -1,0 +1,14 @@
+{
+  "type": "nsga2_knee",
+  "tau_refine": 0.7010813227292477,
+  "tau_freeze": 0.7310813227292478,
+  "freeze_len": 17,
+  "n_extra": 21,
+  "rollback_pose": true,
+  "validation_objectives": {
+    "false_safe_rate": 0.0,
+    "selective_error": 1.419672579148938,
+    "intervention_rate": 0.002,
+    "compute_cost": 0.0005
+  }
+}

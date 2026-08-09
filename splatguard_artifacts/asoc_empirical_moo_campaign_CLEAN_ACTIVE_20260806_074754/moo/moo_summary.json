@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "training_rows": 216,
+  "candidate_policies": 12000,
+  "all_moo_candidates": 36000,
+  "global_pareto": 107,
+  "selected_for_validation": 3,
+  "target_columns": [
+    "FSR_target",
+    "SELERR_target",
+    "INT_target",
+    "COST_target"
+  ],
+  "feature_num": [
+    "tau_refine",
+    "tau_freeze",
+    "freeze_len",
+    "n_extra",
+    "severity",
+    "baseline_ate_rmse_m",
+    "baseline_runtime_s"
+  ],
+  "feature_cat": [
+    "dataset",
+    "sequence",
+    "split",
+    "corruption"
+  ]
+}

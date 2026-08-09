@@ -1,0 +1,7 @@
+{
+  "tau_refine": 0.419006,
+  "tau_freeze": 0.470356,
+  "freeze_len": 5,
+  "n_extra": 16,
+  "rollback_pose": true
+}

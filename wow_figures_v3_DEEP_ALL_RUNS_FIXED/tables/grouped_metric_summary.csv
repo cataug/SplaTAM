@@ -1,0 +1,4 @@
+campaign,phase,validation_role,design_type,policy_name,ate_rmse_m,ate_gain_m,rel_ate,mean_frame_runtime_s,runtime_delta_s,intervention_rate,refine_rate,freeze_rate,frames,accept_count,refine_count,freeze_count,FSR_target,SELERR_target,INT_target,COST_target
+clean-active,D2,accept_control,control,accept_control_mid,1.3940896385705333,-0.8382281651385621,2.4606372983604516,10.338023276656731,8.68790260356272,0.0019375,0.0,0.0019375,447.875,445.9375,0.0,1.9375,,,,
+clean-active,D2,active_freeze,active_freeze,freeze_short_zero,0.8990609437244131,-0.25387963591096624,22.736209460184483,7.4894069802478365,5.84756489735112,1.0,0.0,1.0,900.9411764705883,0.0,0.0,900.9411764705883,,,,
+clean-active,D2,active_refine,active_refine,medium_refine_zero,1.1483215101284887,-0.5625505881397205,1.804795862154621,11.295809903503415,9.632617366620783,1.0,1.0,0.0,1065.8666666666666,0.0,1065.8666666666666,0.0,,,,

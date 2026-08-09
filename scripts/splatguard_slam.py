@@ -653,7 +653,13 @@ def rgbd_slam(config: dict):
                 depth = depth.permute(2, 0, 1)
                 curr_keyframe = {'id': time_idx, 'est_w2c': curr_w2c, 'color': color, 'depth': depth}
                 # Add to keyframe list
-                keyframe_list.append(curr_keyframe)
+                if bool(torch.any(depth > 0).item()):
+                    keyframe_list.append(curr_keyframe)
+                else:
+                    print(
+                        f"[SplatGuard] Skipping keyframe insertion "
+                        f"at frame {time_idx}: no valid depth."
+                    )
     else:
         checkpoint_time_idx = 0
     
@@ -858,17 +864,55 @@ def rgbd_slam(config: dict):
                 curr_w2c[:3, 3] = curr_cam_tran
                 # Select Keyframes for Mapping
                 num_keyframes = config['mapping_window_size']-2
-                selected_keyframes = keyframe_selection_overlap(depth, curr_w2c, intrinsics, keyframe_list[:-1], num_keyframes)
-                selected_time_idx = [keyframe_list[frame_idx]['id'] for frame_idx in selected_keyframes]
-                if len(keyframe_list) > 0:
-                    # Add last keyframe to the selected keyframes
-                    selected_time_idx.append(keyframe_list[-1]['id'])
-                    selected_keyframes.append(len(keyframe_list)-1)
-                # Add current frame to the selected keyframes
-                selected_time_idx.append(time_idx)
-                selected_keyframes.append(-1)
-                # Print the selected keyframes
-                print(f"\nSelected Keyframes at Frame {time_idx}: {selected_time_idx}")
+                has_valid_depth = bool(torch.any(depth > 0).item())
+
+                if has_valid_depth:
+                    selected_keyframes = keyframe_selection_overlap(
+                        depth,
+                        curr_w2c,
+                        intrinsics,
+                        keyframe_list[:-1],
+                        num_keyframes,
+                    )
+                    selected_time_idx = [
+                        keyframe_list[frame_idx]['id']
+                        for frame_idx in selected_keyframes
+                    ]
+
+                    if len(keyframe_list) > 0:
+                        selected_time_idx.append(keyframe_list[-1]['id'])
+                        selected_keyframes.append(len(keyframe_list)-1)
+
+                    selected_time_idx.append(time_idx)
+                    selected_keyframes.append(-1)
+                else:
+                    # Map only from earlier keyframes with valid depth.
+                    valid_history = [
+                        frame_idx
+                        for frame_idx, keyframe in enumerate(keyframe_list)
+                        if bool(torch.any(keyframe['depth'] > 0).item())
+                    ]
+                    selected_keyframes = valid_history[-max(1, num_keyframes + 1):]
+                    selected_time_idx = [
+                        keyframe_list[frame_idx]['id']
+                        for frame_idx in selected_keyframes
+                    ]
+                    print(
+                        f"[SplatGuard] No valid depth at frame {time_idx}; "
+                        "using previous valid-depth keyframes only."
+                    )
+
+                if len(selected_keyframes) == 0:
+                    num_iters_mapping = 0
+                    print(
+                        f"[SplatGuard] No valid mapping frames at {time_idx}; "
+                        "mapping is skipped."
+                    )
+
+                print(
+                    f"\nSelected Keyframes at Frame {time_idx}: "
+                    f"{selected_time_idx}"
+                )
 
             # Reset Optimizer & Learning Rates for Full Map Optimization
             optimizer = initialize_optimizer(params, config['mapping']['lrs'], tracking=False) 
@@ -973,7 +1017,13 @@ def rgbd_slam(config: dict):
                 # Initialize Keyframe Info
                 curr_keyframe = {'id': time_idx, 'est_w2c': curr_w2c, 'color': color, 'depth': depth}
                 # Add to keyframe list
-                keyframe_list.append(curr_keyframe)
+                if bool(torch.any(depth > 0).item()):
+                    keyframe_list.append(curr_keyframe)
+                else:
+                    print(
+                        f"[SplatGuard] Skipping keyframe insertion "
+                        f"at frame {time_idx}: no valid depth."
+                    )
                 keyframe_time_indices.append(time_idx)
         
         # Checkpoint every iteration

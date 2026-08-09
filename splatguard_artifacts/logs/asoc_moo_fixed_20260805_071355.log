@@ -1,0 +1,102 @@
+[MOO] NSGA-II__nominal__seed42
+[MOO] NSGA-II__nominal__seed43
+[MOO] NSGA-II__nominal__seed44
+[MOO] NSGA-II__nominal__seed45
+[MOO] NSGA-II__nominal__seed46
+[MOO] NSGA-III__nominal__seed42
+[MOO] NSGA-III__nominal__seed43
+[MOO] NSGA-III__nominal__seed44
+[MOO] NSGA-III__nominal__seed45
+[MOO] NSGA-III__nominal__seed46
+[MOO] MOEA-D__nominal__seed42
+[FAILED] MOEA-D__nominal__seed42: AssertionError: This implementation of MOEAD does not support any constraints.
+[MOO] MOEA-D__nominal__seed43
+[FAILED] MOEA-D__nominal__seed43: AssertionError: This implementation of MOEAD does not support any constraints.
+[MOO] MOEA-D__nominal__seed44
+[FAILED] MOEA-D__nominal__seed44: AssertionError: This implementation of MOEAD does not support any constraints.
+[MOO] MOEA-D__nominal__seed45
+[FAILED] MOEA-D__nominal__seed45: AssertionError: This implementation of MOEAD does not support any constraints.
+[MOO] MOEA-D__nominal__seed46
+[FAILED] MOEA-D__nominal__seed46: AssertionError: This implementation of MOEAD does not support any constraints.
+[MOO] RVEA__nominal__seed42
+[MOO] RVEA__nominal__seed43
+[MOO] RVEA__nominal__seed44
+[MOO] RVEA__nominal__seed45
+[MOO] RVEA__nominal__seed46
+[MOO] AGE-MOEA2__nominal__seed42
+[MOO] AGE-MOEA2__nominal__seed43
+[MOO] AGE-MOEA2__nominal__seed44
+[MOO] AGE-MOEA2__nominal__seed45
+[MOO] AGE-MOEA2__nominal__seed46
+[MOO] NSGA-II__moderate__seed42
+[MOO] NSGA-II__moderate__seed43
+[MOO] NSGA-II__moderate__seed44
+[MOO] NSGA-II__moderate__seed45
+[MOO] NSGA-II__moderate__seed46
+[MOO] NSGA-III__moderate__seed42
+[MOO] NSGA-III__moderate__seed43
+[MOO] NSGA-III__moderate__seed44
+[MOO] NSGA-III__moderate__seed45
+[MOO] NSGA-III__moderate__seed46
+[MOO] MOEA-D__moderate__seed42
+[FAILED] MOEA-D__moderate__seed42: AssertionError: This implementation of MOEAD does not support any constraints.
+[MOO] MOEA-D__moderate__seed43
+[FAILED] MOEA-D__moderate__seed43: AssertionError: This implementation of MOEAD does not support any constraints.
+[MOO] MOEA-D__moderate__seed44
+[FAILED] MOEA-D__moderate__seed44: AssertionError: This implementation of MOEAD does not support any constraints.
+[MOO] MOEA-D__moderate__seed45
+[FAILED] MOEA-D__moderate__seed45: AssertionError: This implementation of MOEAD does not support any constraints.
+[MOO] MOEA-D__moderate__seed46
+[FAILED] MOEA-D__moderate__seed46: AssertionError: This implementation of MOEAD does not support any constraints.
+[MOO] RVEA__moderate__seed42
+[MOO] RVEA__moderate__seed43
+[MOO] RVEA__moderate__seed44
+[MOO] RVEA__moderate__seed45
+[MOO] RVEA__moderate__seed46
+[MOO] AGE-MOEA2__moderate__seed42
+[MOO] AGE-MOEA2__moderate__seed43
+[MOO] AGE-MOEA2__moderate__seed44
+[MOO] AGE-MOEA2__moderate__seed45
+[MOO] AGE-MOEA2__moderate__seed46
+[MOO] NSGA-II__conservative__seed42
+[MOO] NSGA-II__conservative__seed43
+[MOO] NSGA-II__conservative__seed44
+[MOO] NSGA-II__conservative__seed45
+[MOO] NSGA-II__conservative__seed46
+[MOO] NSGA-III__conservative__seed42
+[MOO] NSGA-III__conservative__seed43
+[MOO] NSGA-III__conservative__seed44
+[MOO] NSGA-III__conservative__seed45
+[MOO] NSGA-III__conservative__seed46
+[MOO] MOEA-D__conservative__seed42
+[FAILED] MOEA-D__conservative__seed42: AssertionError: This implementation of MOEAD does not support any constraints.
+[MOO] MOEA-D__conservative__seed43
+[FAILED] MOEA-D__conservative__seed43: AssertionError: This implementation of MOEAD does not support any constraints.
+[MOO] MOEA-D__conservative__seed44
+[FAILED] MOEA-D__conservative__seed44: AssertionError: This implementation of MOEAD does not support any constraints.
+[MOO] MOEA-D__conservative__seed45
+[FAILED] MOEA-D__conservative__seed45: AssertionError: This implementation of MOEAD does not support any constraints.
+[MOO] MOEA-D__conservative__seed46
+[FAILED] MOEA-D__conservative__seed46: AssertionError: This implementation of MOEAD does not support any constraints.
+[MOO] RVEA__conservative__seed42
+[MOO] RVEA__conservative__seed43
+[MOO] RVEA__conservative__seed44
+[MOO] RVEA__conservative__seed45
+[MOO] RVEA__conservative__seed46
+[MOO] AGE-MOEA2__conservative__seed42
+[MOO] AGE-MOEA2__conservative__seed43
+[MOO] AGE-MOEA2__conservative__seed44
+[MOO] AGE-MOEA2__conservative__seed45
+[MOO] AGE-MOEA2__conservative__seed46
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/sklearn/base.py:1365: ConvergenceWarning: Number of distinct clusters (1) found smaller than n_clusters (10). Possibly due to duplicate points in X.
+  return fit_method(estimator, *args, **kwargs)
+Traceback (most recent call last):
+  File "/home/tahiti/SplaTAM/scripts/asoc_robust_moo.py", line 4202, in <module>
+    main()
+  File "/home/tahiti/SplaTAM/scripts/asoc_robust_moo.py", line 2936, in main
+    np.argmin(
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/numpy/core/fromnumeric.py", line 1325, in argmin
+    return _wrapfunc(a, 'argmin', axis=axis, out=out, **kwds)
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/numpy/core/fromnumeric.py", line 59, in _wrapfunc
+    return bound(*args, **kwds)
+ValueError: attempt to get argmin of an empty sequence

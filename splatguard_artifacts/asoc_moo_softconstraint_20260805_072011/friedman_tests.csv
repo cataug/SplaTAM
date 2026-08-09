@@ -1,0 +1,13 @@
+robustness,metric,statistic,p_value,seeds,algorithms
+conservative,hypervolume,,,5,5
+conservative,igd_plus,,,5,5
+conservative,epsilon_plus,,,5,5
+conservative,spacing,,,5,5
+moderate,hypervolume,,,5,5
+moderate,igd_plus,,,5,5
+moderate,epsilon_plus,,,5,5
+moderate,spacing,,,5,5
+nominal,hypervolume,,,5,5
+nominal,igd_plus,,,5,5
+nominal,epsilon_plus,,,5,5
+nominal,spacing,,,5,5

@@ -1,0 +1,1672 @@
+
+========================================================================================================================
+RUN_ID=phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43
+GPU=0
+CONFIG=/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/configs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.py
+OUTPUT_DIR=/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43
+CMD=/home/tahiti/SplaTAM/.conda_splatguard/bin/python scripts/splatguard_slam.py /home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/configs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.py
+========================================================================================================================
+System Paths:
+/home/tahiti/SplaTAM
+/home/tahiti/SplaTAM/scripts
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python310.zip
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/lib-dynload
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages
+Seed set to: 43 (type: <class 'int'>)
+Loaded Config:
+{'workdir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d', 'run_name': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'seed': 43, 'primary_device': 'cuda:0', 'map_every': 2, 'keyframe_every': 10, 'mapping_window_size': 24, 'report_global_progress_every': 100000, 'eval_every': 100, 'scene_radius_depth_ratio': 3, 'mean_sq_dist_method': 'projective', 'gaussian_distribution': 'isotropic', 'report_iter_progress': False, 'load_checkpoint': False, 'checkpoint_time_idx': 0, 'save_checkpoints': False, 'checkpoint_interval': 100, 'use_wandb': False, 'wandb': {'entity': 'theairlab', 'project': 'SplaTAM', 'group': 'Replica', 'name': 'room0_0', 'save_qual': False, 'eval_save_qual': True}, 'data': {'basedir': '/home/tahiti/SplaTAM/data/Replica', 'gradslam_data_cfg': '/home/tahiti/SplaTAM/configs/data/replica.yaml', 'sequence': 'room0', 'desired_image_height': 680, 'desired_image_width': 1200, 'tracking_image_height': 680, 'tracking_image_width': 1200, 'densification_image_height': 340, 'densification_image_width': 600, 'start': 0, 'end': -1, 'stride': 2, 'num_frames': -1}, 'tracking': {'use_gt_poses': False, 'forward_prop': True, 'num_iters': 10, 'use_sil_for_loss': True, 'sil_thres': 0.99, 'use_l1': True, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0, 'rgb_colors': 0.0, 'unnorm_rotations': 0.0, 'logit_opacities': 0.0, 'log_scales': 0.0, 'cam_unnorm_rots': 0.0004, 'cam_trans': 0.002}, 'use_depth_loss_thres': False, 'visualize_tracking_loss': False}, 'mapping': {'num_iters': 10, 'add_new_gaussians': True, 'sil_thres': 0.5, 'use_l1': True, 'use_sil_for_loss': False, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0001, 'rgb_colors': 0.0025, 'unnorm_rotations': 0.001, 'logit_opacities': 0.05, 'log_scales': 0.001, 'cam_unnorm_rots': 0.0, 'cam_trans': 0.0}, 'prune_gaussians': True, 'pruning_dict': {'start_after': 0, 'remove_big_after': 0, 'stop_after': 10, 'prune_every': 10, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities': False, 'reset_opacities_every': 500}, 'use_gaussian_splatting_densification': False, 'densify_dict': {'start_after': 500, 'remove_big_after': 3000, 'stop_after': 5000, 'densify_every': 100, 'grad_thresh': 0.0002, 'num_to_split_into': 2, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities_every': 3000}}, 'viz': {'render_mode': 'color', 'offset_first_viz_cam': True, 'show_sil': False, 'visualize_cams': True, 'viz_w': 600, 'viz_h': 340, 'viz_near': 0.01, 'viz_far': 100.0, 'view_scale': 2, 'viz_fps': 5, 'enter_interactive_post_online': True}, 'splatguard': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy': 'asoc', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'asoc': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'guard': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'splatguard_policy': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'experiment': {'seed': 43}}
+Loading Dataset ...
+  0%|          | 0/1000 [00:00<?, ?it/s]
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0][A
+Tracking Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  5.09it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0][ATracking Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  5.08it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0]
+
+Selected Keyframes at Frame 0: [0]
+
+Mapping Time Step: 0:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 0:  10%|█         | 1/10 [00:01<00:11,  1.24s/it][A
+Mapping Time Step: 0:  20%|██        | 2/10 [00:01<00:06,  1.15it/s][A
+Mapping Time Step: 0:  30%|███       | 3/10 [00:02<00:03,  1.75it/s][A
+Mapping Time Step: 0:  40%|████      | 4/10 [00:02<00:02,  2.20it/s][A
+Mapping Time Step: 0:  50%|█████     | 5/10 [00:02<00:01,  2.51it/s][A
+Mapping Time Step: 0:  60%|██████    | 6/10 [00:02<00:01,  2.72it/s][A
+Mapping Time Step: 0:  70%|███████   | 7/10 [00:03<00:01,  2.76it/s][A
+Mapping Time Step: 0:  80%|████████  | 8/10 [00:03<00:00,  2.86it/s][A
+Mapping Time Step: 0:  90%|█████████ | 9/10 [00:03<00:00,  2.85it/s][A
+Mapping Time Step: 0: 100%|██████████| 10/10 [00:04<00:00,  3.04it/s][AMapping Time Step: 0: 100%|██████████| 10/10 [00:04<00:00,  2.35it/s]
+
+Mapping Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+Mapping Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 0 | Frame 0 | PSNR: 29.85994 | Depth RMSE: 0.06496312 | L1=0.06496312][A
+Mapping Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  4.71it/s, Time-Step: 0 | Frame 0 | PSNR: 29.85994 | Depth RMSE: 0.06496312 | L1=0.06496312][AMapping Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  4.71it/s, Time-Step: 0 | Frame 0 | PSNR: 29.85994 | Depth RMSE: 0.06496312 | L1=0.06496312]
+  0%|          | 1/1000 [00:07<2:10:05,  7.81s/it]
+Tracking Time Step: 1:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 1:  10%|█         | 1/10 [00:00<00:08,  1.08it/s][A
+Tracking Time Step: 1:  20%|██        | 2/10 [00:01<00:06,  1.16it/s][A
+Tracking Time Step: 1:  30%|███       | 3/10 [00:02<00:05,  1.20it/s][A
+Tracking Time Step: 1:  40%|████      | 4/10 [00:03<00:04,  1.26it/s][A
+Tracking Time Step: 1:  50%|█████     | 5/10 [00:03<00:03,  1.31it/s][A
+Tracking Time Step: 1:  60%|██████    | 6/10 [00:04<00:02,  1.40it/s][A
+Tracking Time Step: 1:  70%|███████   | 7/10 [00:05<00:02,  1.42it/s][A
+Tracking Time Step: 1:  80%|████████  | 8/10 [00:06<00:01,  1.35it/s][A
+Tracking Time Step: 1:  90%|█████████ | 9/10 [00:07<00:00,  1.19it/s][A
+Tracking Time Step: 1: 100%|██████████| 10/10 [00:07<00:00,  1.21it/s][ATracking Time Step: 1: 100%|██████████| 10/10 [00:07<00:00,  1.26it/s]
+
+Selected Keyframes at Frame 1: [0, 1]
+
+Mapping Time Step: 1:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 1:  10%|█         | 1/10 [00:00<00:05,  1.56it/s][A
+Mapping Time Step: 1:  20%|██        | 2/10 [00:01<00:06,  1.20it/s][A
+Mapping Time Step: 1:  30%|███       | 3/10 [00:02<00:04,  1.44it/s][A
+Mapping Time Step: 1:  40%|████      | 4/10 [00:02<00:03,  1.82it/s][A
+Mapping Time Step: 1:  50%|█████     | 5/10 [00:02<00:02,  1.91it/s][A
+Mapping Time Step: 1:  60%|██████    | 6/10 [00:03<00:01,  2.12it/s][A
+Mapping Time Step: 1:  70%|███████   | 7/10 [00:03<00:01,  2.33it/s][A
+Mapping Time Step: 1:  80%|████████  | 8/10 [00:04<00:00,  2.42it/s][A
+Mapping Time Step: 1:  90%|█████████ | 9/10 [00:04<00:00,  2.62it/s][A
+Mapping Time Step: 1: 100%|██████████| 10/10 [00:04<00:00,  2.61it/s][AMapping Time Step: 1: 100%|██████████| 10/10 [00:04<00:00,  2.11it/s]
+  0%|          | 2/1000 [00:21<3:11:34, 11.52s/it]
+Tracking Time Step: 2:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 2:  10%|█         | 1/10 [00:01<00:11,  1.27s/it][A
+Tracking Time Step: 2:  20%|██        | 2/10 [00:02<00:08,  1.02s/it][A
+Tracking Time Step: 2:  30%|███       | 3/10 [00:02<00:06,  1.15it/s][A
+Tracking Time Step: 2:  40%|████      | 4/10 [00:03<00:05,  1.17it/s][A
+Tracking Time Step: 2:  50%|█████     | 5/10 [00:04<00:04,  1.24it/s][A
+Tracking Time Step: 2:  60%|██████    | 6/10 [00:05<00:03,  1.31it/s][A
+Tracking Time Step: 2:  70%|███████   | 7/10 [00:05<00:02,  1.22it/s][A
+Tracking Time Step: 2:  80%|████████  | 8/10 [00:07<00:01,  1.10it/s][A
+Tracking Time Step: 2:  90%|█████████ | 9/10 [00:07<00:00,  1.20it/s][A
+Tracking Time Step: 2: 100%|██████████| 10/10 [00:08<00:00,  1.17it/s][ATracking Time Step: 2: 100%|██████████| 10/10 [00:08<00:00,  1.16it/s]
+  0%|          | 3/1000 [00:31<2:55:09, 10.54s/it]
+Tracking Time Step: 3:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 3:  10%|█         | 1/10 [00:00<00:07,  1.15it/s][A
+Tracking Time Step: 3:  20%|██        | 2/10 [00:01<00:07,  1.03it/s][A
+Tracking Time Step: 3:  30%|███       | 3/10 [00:03<00:07,  1.11s/it][A
+Tracking Time Step: 3:  40%|████      | 4/10 [00:04<00:06,  1.09s/it][A
+Tracking Time Step: 3:  50%|█████     | 5/10 [00:04<00:04,  1.05it/s][A
+Tracking Time Step: 3:  60%|██████    | 6/10 [00:06<00:03,  1.01it/s][A
+Tracking Time Step: 3:  70%|███████   | 7/10 [00:07<00:03,  1.10s/it][A
+Tracking Time Step: 3:  80%|████████  | 8/10 [00:08<00:02,  1.07s/it][A
+Tracking Time Step: 3:  90%|█████████ | 9/10 [00:09<00:00,  1.05it/s][A
+Tracking Time Step: 3: 100%|██████████| 10/10 [00:09<00:00,  1.09it/s][ATracking Time Step: 3: 100%|██████████| 10/10 [00:09<00:00,  1.01it/s]
+
+Selected Keyframes at Frame 3: [0, 3]
+
+Mapping Time Step: 3:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 3:  10%|█         | 1/10 [00:00<00:08,  1.09it/s][A
+Mapping Time Step: 3:  20%|██        | 2/10 [00:01<00:05,  1.45it/s][A
+Mapping Time Step: 3:  30%|███       | 3/10 [00:01<00:04,  1.67it/s][A
+Mapping Time Step: 3:  40%|████      | 4/10 [00:02<00:03,  1.71it/s][A
+Mapping Time Step: 3:  50%|█████     | 5/10 [00:02<00:02,  1.89it/s][A
+Mapping Time Step: 3:  60%|██████    | 6/10 [00:03<00:01,  2.07it/s][A
+Mapping Time Step: 3:  70%|███████   | 7/10 [00:03<00:01,  1.98it/s][A
+Mapping Time Step: 3:  80%|████████  | 8/10 [00:04<00:00,  2.09it/s][A
+Mapping Time Step: 3:  90%|█████████ | 9/10 [00:04<00:00,  2.25it/s][A
+Mapping Time Step: 3: 100%|██████████| 10/10 [00:05<00:00,  2.00it/s][AMapping Time Step: 3: 100%|██████████| 10/10 [00:05<00:00,  1.89it/s]
+  0%|          | 4/1000 [00:48<3:35:44, 13.00s/it]
+Tracking Time Step: 4:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 4:  10%|█         | 1/10 [00:01<00:09,  1.11s/it][A
+Tracking Time Step: 4:  20%|██        | 2/10 [00:02<00:08,  1.09s/it][A
+Tracking Time Step: 4:  30%|███       | 3/10 [00:03<00:07,  1.10s/it][A
+Tracking Time Step: 4:  40%|████      | 4/10 [00:04<00:06,  1.09s/it][A
+Tracking Time Step: 4:  50%|█████     | 5/10 [00:05<00:04,  1.04it/s][A
+Tracking Time Step: 4:  60%|██████    | 6/10 [00:06<00:04,  1.07s/it][A
+Tracking Time Step: 4:  70%|███████   | 7/10 [00:07<00:03,  1.03s/it][A
+Tracking Time Step: 4:  80%|████████  | 8/10 [00:08<00:02,  1.03s/it][A
+Tracking Time Step: 4:  90%|█████████ | 9/10 [00:09<00:01,  1.00s/it][A
+Tracking Time Step: 4: 100%|██████████| 10/10 [00:10<00:00,  1.09it/s][ATracking Time Step: 4: 100%|██████████| 10/10 [00:10<00:00,  1.00s/it]
+  0%|          | 5/1000 [00:58<3:22:31, 12.21s/it]
+Tracking Time Step: 5:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 5:  10%|█         | 1/10 [00:01<00:12,  1.34s/it][A
+Tracking Time Step: 5:  20%|██        | 2/10 [00:03<00:13,  1.65s/it][A
+Tracking Time Step: 5:  30%|███       | 3/10 [00:04<00:09,  1.33s/it][A
+Tracking Time Step: 5:  40%|████      | 4/10 [00:04<00:06,  1.14s/it][A
+Tracking Time Step: 5:  50%|█████     | 5/10 [00:05<00:04,  1.13it/s][A
+Tracking Time Step: 5:  60%|██████    | 6/10 [00:06<00:04,  1.01s/it][A
+Tracking Time Step: 5:  70%|███████   | 7/10 [00:07<00:03,  1.00s/it][A
+Tracking Time Step: 5:  80%|████████  | 8/10 [00:08<00:01,  1.02it/s][A
+Tracking Time Step: 5:  90%|█████████ | 9/10 [00:09<00:00,  1.04it/s][A
+Tracking Time Step: 5: 100%|██████████| 10/10 [00:10<00:00,  1.09it/s][ATracking Time Step: 5: 100%|██████████| 10/10 [00:10<00:00,  1.04s/it]
+
+Selected Keyframes at Frame 5: [0, 5]
+
+Mapping Time Step: 5:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 5:  10%|█         | 1/10 [00:01<00:11,  1.28s/it][A
+Mapping Time Step: 5:  20%|██        | 2/10 [00:02<00:09,  1.13s/it][A
+Mapping Time Step: 5:  30%|███       | 3/10 [00:02<00:05,  1.29it/s][A
+Mapping Time Step: 5:  40%|████      | 4/10 [00:03<00:03,  1.52it/s][A
+Mapping Time Step: 5:  50%|█████     | 5/10 [00:03<00:03,  1.61it/s][A
+Mapping Time Step: 5:  60%|██████    | 6/10 [00:04<00:02,  1.71it/s][A
+Mapping Time Step: 5:  70%|███████   | 7/10 [00:04<00:01,  1.69it/s][A
+Mapping Time Step: 5:  80%|████████  | 8/10 [00:05<00:01,  1.72it/s][A
+Mapping Time Step: 5:  90%|█████████ | 9/10 [00:05<00:00,  1.74it/s][A
+Mapping Time Step: 5: 100%|██████████| 10/10 [00:06<00:00,  1.77it/s][AMapping Time Step: 5: 100%|██████████| 10/10 [00:06<00:00,  1.54it/s]
+  1%|          | 6/1000 [01:18<4:02:43, 14.65s/it]
+Tracking Time Step: 6:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 6:  10%|█         | 1/10 [00:01<00:09,  1.10s/it][A
+Tracking Time Step: 6:  20%|██        | 2/10 [00:01<00:07,  1.03it/s][A
+Tracking Time Step: 6:  30%|███       | 3/10 [00:03<00:07,  1.01s/it][A
+Tracking Time Step: 6:  40%|████      | 4/10 [00:04<00:06,  1.00s/it][A
+Tracking Time Step: 6:  50%|█████     | 5/10 [00:04<00:04,  1.08it/s][A
+Tracking Time Step: 6:  60%|██████    | 6/10 [00:05<00:03,  1.04it/s][A
+Tracking Time Step: 6:  70%|███████   | 7/10 [00:06<00:02,  1.08it/s][A
+Tracking Time Step: 6:  80%|████████  | 8/10 [00:07<00:01,  1.04it/s][A
+Tracking Time Step: 6:  90%|█████████ | 9/10 [00:08<00:01,  1.02s/it][A
+Tracking Time Step: 6: 100%|██████████| 10/10 [00:10<00:00,  1.07s/it][ATracking Time Step: 6: 100%|██████████| 10/10 [00:10<00:00,  1.01s/it]
+  1%|          | 7/1000 [01:28<3:40:44, 13.34s/it]
+Tracking Time Step: 7:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 7:  10%|█         | 1/10 [00:00<00:05,  1.63it/s][A
+Tracking Time Step: 7:  20%|██        | 2/10 [00:01<00:06,  1.16it/s][A
+Tracking Time Step: 7:  30%|███       | 3/10 [00:02<00:06,  1.09it/s][A
+Tracking Time Step: 7:  40%|████      | 4/10 [00:03<00:05,  1.01it/s][A
+Tracking Time Step: 7:  50%|█████     | 5/10 [00:04<00:04,  1.02it/s][A
+Tracking Time Step: 7:  60%|██████    | 6/10 [00:05<00:03,  1.06it/s][A
+Tracking Time Step: 7:  70%|███████   | 7/10 [00:06<00:02,  1.02it/s][A
+Tracking Time Step: 7:  80%|████████  | 8/10 [00:07<00:02,  1.03s/it][A
+Tracking Time Step: 7:  90%|█████████ | 9/10 [00:09<00:01,  1.10s/it][A
+Tracking Time Step: 7: 100%|██████████| 10/10 [00:09<00:00,  1.06s/it][ATracking Time Step: 7: 100%|██████████| 10/10 [00:09<00:00,  1.00it/s]
+
+Selected Keyframes at Frame 7: [0, 7]
+
+Mapping Time Step: 7:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 7:  10%|█         | 1/10 [00:00<00:05,  1.64it/s][A
+Mapping Time Step: 7:  20%|██        | 2/10 [00:00<00:03,  2.43it/s][A
+Mapping Time Step: 7:  30%|███       | 3/10 [00:01<00:03,  2.28it/s][A
+Mapping Time Step: 7:  40%|████      | 4/10 [00:01<00:03,  1.97it/s][A
+Mapping Time Step: 7:  50%|█████     | 5/10 [00:02<00:02,  2.06it/s][A
+Mapping Time Step: 7:  60%|██████    | 6/10 [00:02<00:01,  2.03it/s][A
+Mapping Time Step: 7:  70%|███████   | 7/10 [00:03<00:01,  1.97it/s][A
+Mapping Time Step: 7:  80%|████████  | 8/10 [00:03<00:00,  2.06it/s][A
+Mapping Time Step: 7:  90%|█████████ | 9/10 [00:04<00:00,  2.08it/s][A
+Mapping Time Step: 7: 100%|██████████| 10/10 [00:04<00:00,  1.95it/s][AMapping Time Step: 7: 100%|██████████| 10/10 [00:04<00:00,  2.02it/s]
+  1%|          | 8/1000 [01:45<3:57:40, 14.38s/it]
+Tracking Time Step: 8:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 8:  10%|█         | 1/10 [00:00<00:08,  1.03it/s][A
+Tracking Time Step: 8:  20%|██        | 2/10 [00:02<00:08,  1.02s/it][A
+Tracking Time Step: 8:  30%|███       | 3/10 [00:03<00:07,  1.07s/it][A
+Tracking Time Step: 8:  40%|████      | 4/10 [00:04<00:06,  1.09s/it][A
+Tracking Time Step: 8:  50%|█████     | 5/10 [00:05<00:05,  1.02s/it][A
+Tracking Time Step: 8:  60%|██████    | 6/10 [00:06<00:03,  1.01it/s][A
+Tracking Time Step: 8:  70%|███████   | 7/10 [00:07<00:03,  1.04s/it][A
+Tracking Time Step: 8:  80%|████████  | 8/10 [00:08<00:02,  1.06s/it][A
+Tracking Time Step: 8:  90%|█████████ | 9/10 [00:09<00:01,  1.08s/it][A
+Tracking Time Step: 8: 100%|██████████| 10/10 [00:10<00:00,  1.06s/it][ATracking Time Step: 8: 100%|██████████| 10/10 [00:10<00:00,  1.05s/it]
+  1%|          | 9/1000 [01:57<3:42:40, 13.48s/it]
+Tracking Time Step: 9:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 9:  10%|█         | 1/10 [00:01<00:14,  1.57s/it][A
+Tracking Time Step: 9:  20%|██        | 2/10 [00:02<00:10,  1.31s/it][A
+Tracking Time Step: 9:  30%|███       | 3/10 [00:03<00:08,  1.18s/it][A
+Tracking Time Step: 9:  40%|████      | 4/10 [00:04<00:06,  1.10s/it][A
+Tracking Time Step: 9:  50%|█████     | 5/10 [00:05<00:05,  1.13s/it][A
+Tracking Time Step: 9:  60%|██████    | 6/10 [00:06<00:04,  1.11s/it][A
+Tracking Time Step: 9:  70%|███████   | 7/10 [00:07<00:03,  1.07s/it][A
+Tracking Time Step: 9:  80%|████████  | 8/10 [00:08<00:02,  1.02s/it][A
+Tracking Time Step: 9:  90%|█████████ | 9/10 [00:09<00:01,  1.01s/it][A
+Tracking Time Step: 9: 100%|██████████| 10/10 [00:10<00:00,  1.08it/s][ATracking Time Step: 9: 100%|██████████| 10/10 [00:10<00:00,  1.06s/it]
+
+Selected Keyframes at Frame 9: [0, 9]
+
+Mapping Time Step: 9:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 9:  10%|█         | 1/10 [00:00<00:05,  1.62it/s][A
+Mapping Time Step: 9:  20%|██        | 2/10 [00:01<00:04,  1.74it/s][A
+Mapping Time Step: 9:  30%|███       | 3/10 [00:01<00:03,  1.79it/s][A
+Mapping Time Step: 9:  40%|████      | 4/10 [00:02<00:03,  1.89it/s][A
+Mapping Time Step: 9:  50%|█████     | 5/10 [00:02<00:02,  1.94it/s][A
+Mapping Time Step: 9:  60%|██████    | 6/10 [00:03<00:02,  1.88it/s][A
+Mapping Time Step: 9:  70%|███████   | 7/10 [00:03<00:01,  1.98it/s][A
+Mapping Time Step: 9:  80%|████████  | 8/10 [00:04<00:01,  1.82it/s][A
+Mapping Time Step: 9:  90%|█████████ | 9/10 [00:04<00:00,  2.00it/s][A
+Mapping Time Step: 9: 100%|██████████| 10/10 [00:05<00:00,  2.08it/s][AMapping Time Step: 9: 100%|██████████| 10/10 [00:05<00:00,  1.94it/s]
+  1%|          | 10/1000 [02:14<4:05:13, 14.86s/it]
+Tracking Time Step: 10:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 10:  10%|█         | 1/10 [00:01<00:16,  1.85s/it][A
+Tracking Time Step: 10:  20%|██        | 2/10 [00:03<00:13,  1.69s/it][A
+Tracking Time Step: 10:  30%|███       | 3/10 [00:04<00:10,  1.48s/it][A
+Tracking Time Step: 10:  40%|████      | 4/10 [00:05<00:07,  1.25s/it][A
+Tracking Time Step: 10:  50%|█████     | 5/10 [00:06<00:05,  1.04s/it][A
+Tracking Time Step: 10:  60%|██████    | 6/10 [00:07<00:03,  1.01it/s][A
+Tracking Time Step: 10:  70%|███████   | 7/10 [00:07<00:02,  1.14it/s][A
+Tracking Time Step: 10:  80%|████████  | 8/10 [00:08<00:01,  1.11it/s][A
+Tracking Time Step: 10:  90%|█████████ | 9/10 [00:09<00:00,  1.03it/s][A
+Tracking Time Step: 10: 100%|██████████| 10/10 [00:11<00:00,  1.04s/it][ATracking Time Step: 10: 100%|██████████| 10/10 [00:11<00:00,  1.10s/it]
+  1%|          | 11/1000 [02:26<3:49:41, 13.94s/it]
+Tracking Time Step: 11:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 11:  10%|█         | 1/10 [00:01<00:09,  1.08s/it][A
+Tracking Time Step: 11:  20%|██        | 2/10 [00:02<00:08,  1.02s/it][A
+Tracking Time Step: 11:  30%|███       | 3/10 [00:03<00:06,  1.01it/s][A
+Tracking Time Step: 11:  40%|████      | 4/10 [00:04<00:05,  1.00it/s][A
+Tracking Time Step: 11:  50%|█████     | 5/10 [00:05<00:05,  1.00s/it][A
+Tracking Time Step: 11:  60%|██████    | 6/10 [00:05<00:03,  1.03it/s][A
+Tracking Time Step: 11:  70%|███████   | 7/10 [00:06<00:02,  1.01it/s][A
+Tracking Time Step: 11:  80%|████████  | 8/10 [00:08<00:02,  1.01s/it][A
+Tracking Time Step: 11:  90%|█████████ | 9/10 [00:09<00:01,  1.04s/it][A
+Tracking Time Step: 11: 100%|██████████| 10/10 [00:10<00:00,  1.09s/it][ATracking Time Step: 11: 100%|██████████| 10/10 [00:10<00:00,  1.03s/it]
+
+Selected Keyframes at Frame 11: [0, 9, 11]
+
+Mapping Time Step: 11:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 11:  10%|█         | 1/10 [00:00<00:06,  1.39it/s][A
+Mapping Time Step: 11:  20%|██        | 2/10 [00:01<00:04,  1.69it/s][A
+Mapping Time Step: 11:  30%|███       | 3/10 [00:01<00:03,  1.76it/s][A
+Mapping Time Step: 11:  40%|████      | 4/10 [00:02<00:03,  1.84it/s][A
+Mapping Time Step: 11:  50%|█████     | 5/10 [00:02<00:02,  1.89it/s][A
+Mapping Time Step: 11:  60%|██████    | 6/10 [00:03<00:01,  2.01it/s][A
+Mapping Time Step: 11:  70%|███████   | 7/10 [00:03<00:01,  2.00it/s][A
+Mapping Time Step: 11:  80%|████████  | 8/10 [00:04<00:00,  2.03it/s][A
+Mapping Time Step: 11:  90%|█████████ | 9/10 [00:04<00:00,  2.07it/s][A
+Mapping Time Step: 11: 100%|██████████| 10/10 [00:05<00:00,  2.12it/s][AMapping Time Step: 11: 100%|██████████| 10/10 [00:05<00:00,  1.96it/s]
+  1%|          | 12/1000 [02:44<4:09:48, 15.17s/it]
+Tracking Time Step: 12:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 12:  10%|█         | 1/10 [00:00<00:07,  1.22it/s][A
+Tracking Time Step: 12:  20%|██        | 2/10 [00:01<00:08,  1.01s/it][A
+Tracking Time Step: 12:  30%|███       | 3/10 [00:03<00:07,  1.03s/it][A
+Tracking Time Step: 12:  40%|████      | 4/10 [00:04<00:06,  1.11s/it][A
+Tracking Time Step: 12:  50%|█████     | 5/10 [00:05<00:05,  1.05s/it][A
+Tracking Time Step: 12:  60%|██████    | 6/10 [00:06<00:04,  1.02s/it][A
+Tracking Time Step: 12:  70%|███████   | 7/10 [00:07<00:03,  1.02s/it][A
+Tracking Time Step: 12:  80%|████████  | 8/10 [00:07<00:01,  1.09it/s][A
+Tracking Time Step: 12:  90%|█████████ | 9/10 [00:09<00:01,  1.00s/it][A
+Tracking Time Step: 12: 100%|██████████| 10/10 [00:09<00:00,  1.02it/s][ATracking Time Step: 12: 100%|██████████| 10/10 [00:09<00:00,  1.00it/s]
+  1%|▏         | 13/1000 [02:55<3:46:41, 13.78s/it]
+Tracking Time Step: 13:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 13:  10%|█         | 1/10 [00:00<00:08,  1.01it/s][A
+Tracking Time Step: 13:  20%|██        | 2/10 [00:02<00:09,  1.14s/it][A
+Tracking Time Step: 13:  30%|███       | 3/10 [00:03<00:08,  1.17s/it][A
+Tracking Time Step: 13:  40%|████      | 4/10 [00:04<00:06,  1.05s/it][A
+Tracking Time Step: 13:  50%|█████     | 5/10 [00:05<00:04,  1.02it/s][A
+Tracking Time Step: 13:  60%|██████    | 6/10 [00:06<00:03,  1.00it/s][A
+Tracking Time Step: 13:  70%|███████   | 7/10 [00:07<00:02,  1.02it/s][A
+Tracking Time Step: 13:  80%|████████  | 8/10 [00:08<00:02,  1.10s/it][A
+Tracking Time Step: 13:  90%|█████████ | 9/10 [00:09<00:00,  1.08it/s][A
+Tracking Time Step: 13: 100%|██████████| 10/10 [00:09<00:00,  1.09it/s][ATracking Time Step: 13: 100%|██████████| 10/10 [00:09<00:00,  1.01it/s]
+
+Selected Keyframes at Frame 13: [0, 9, 13]
+
+Mapping Time Step: 13:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 13:  10%|█         | 1/10 [00:01<00:10,  1.18s/it][A
+Mapping Time Step: 13:  20%|██        | 2/10 [00:02<00:07,  1.01it/s][A
+Mapping Time Step: 13:  30%|███       | 3/10 [00:02<00:05,  1.31it/s][A
+Mapping Time Step: 13:  40%|████      | 4/10 [00:03<00:04,  1.48it/s][A
+Mapping Time Step: 13:  50%|█████     | 5/10 [00:03<00:03,  1.54it/s][A
+Mapping Time Step: 13:  60%|██████    | 6/10 [00:04<00:02,  1.65it/s][A
+Mapping Time Step: 13:  70%|███████   | 7/10 [00:04<00:01,  1.79it/s][A
+Mapping Time Step: 13:  80%|████████  | 8/10 [00:05<00:01,  1.96it/s][A
+Mapping Time Step: 13:  90%|█████████ | 9/10 [00:05<00:00,  2.01it/s][A
+Mapping Time Step: 13: 100%|██████████| 10/10 [00:06<00:00,  1.95it/s][AMapping Time Step: 13: 100%|██████████| 10/10 [00:06<00:00,  1.64it/s]
+  1%|▏         | 14/1000 [03:13<4:08:02, 15.09s/it]
+Tracking Time Step: 14:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 14:  10%|█         | 1/10 [00:00<00:06,  1.44it/s][A
+Tracking Time Step: 14:  20%|██        | 2/10 [00:01<00:08,  1.01s/it][A
+Tracking Time Step: 14:  30%|███       | 3/10 [00:02<00:06,  1.05it/s][A
+Tracking Time Step: 14:  40%|████      | 4/10 [00:03<00:06,  1.01s/it][A
+Tracking Time Step: 14:  50%|█████     | 5/10 [00:04<00:05,  1.00s/it][A
+Tracking Time Step: 14:  60%|██████    | 6/10 [00:06<00:04,  1.13s/it][A
+Tracking Time Step: 14:  70%|███████   | 7/10 [00:07<00:03,  1.04s/it][A
+Tracking Time Step: 14:  80%|████████  | 8/10 [00:08<00:02,  1.02s/it][A
+Tracking Time Step: 14:  90%|█████████ | 9/10 [00:09<00:01,  1.05s/it][A
+Tracking Time Step: 14: 100%|██████████| 10/10 [00:10<00:00,  1.05s/it][ATracking Time Step: 14: 100%|██████████| 10/10 [00:10<00:00,  1.03s/it]
+  2%|▏         | 15/1000 [03:24<3:46:03, 13.77s/it]
+Tracking Time Step: 15:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 15:  10%|█         | 1/10 [00:01<00:11,  1.31s/it][A
+Tracking Time Step: 15:  20%|██        | 2/10 [00:02<00:09,  1.21s/it][A
+Tracking Time Step: 15:  30%|███       | 3/10 [00:03<00:08,  1.19s/it][A
+Tracking Time Step: 15:  40%|████      | 4/10 [00:04<00:07,  1.21s/it][A
+Tracking Time Step: 15:  50%|█████     | 5/10 [00:05<00:05,  1.13s/it][A
+Tracking Time Step: 15:  60%|██████    | 6/10 [00:07<00:04,  1.16s/it][A
+Tracking Time Step: 15:  70%|███████   | 7/10 [00:08<00:03,  1.17s/it][A
+Tracking Time Step: 15:  80%|████████  | 8/10 [00:09<00:02,  1.11s/it][A
+Tracking Time Step: 15:  90%|█████████ | 9/10 [00:10<00:01,  1.19s/it][A
+Tracking Time Step: 15: 100%|██████████| 10/10 [00:11<00:00,  1.19s/it][ATracking Time Step: 15: 100%|██████████| 10/10 [00:11<00:00,  1.18s/it]
+
+Selected Keyframes at Frame 15: [0, 9, 15]
+
+Mapping Time Step: 15:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 15:  10%|█         | 1/10 [00:00<00:05,  1.55it/s][A
+Mapping Time Step: 15:  20%|██        | 2/10 [00:01<00:03,  2.05it/s][A
+Mapping Time Step: 15:  30%|███       | 3/10 [00:01<00:03,  1.93it/s][A
+Mapping Time Step: 15:  40%|████      | 4/10 [00:02<00:03,  1.94it/s][A
+Mapping Time Step: 15:  50%|█████     | 5/10 [00:02<00:02,  1.97it/s][A
+Mapping Time Step: 15:  60%|██████    | 6/10 [00:03<00:01,  2.01it/s][A
+Mapping Time Step: 15:  70%|███████   | 7/10 [00:03<00:01,  1.96it/s][A
+Mapping Time Step: 15:  80%|████████  | 8/10 [00:04<00:01,  1.89it/s][A
+Mapping Time Step: 15:  90%|█████████ | 9/10 [00:04<00:00,  2.03it/s][A
+Mapping Time Step: 15: 100%|██████████| 10/10 [00:05<00:00,  1.95it/s][AMapping Time Step: 15: 100%|██████████| 10/10 [00:05<00:00,  1.95it/s]
+  2%|▏         | 16/1000 [03:42<4:10:19, 15.26s/it]
+Tracking Time Step: 16:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 16:  10%|█         | 1/10 [00:01<00:10,  1.18s/it][A
+Tracking Time Step: 16:  20%|██        | 2/10 [00:01<00:06,  1.17it/s][A
+Tracking Time Step: 16:  30%|███       | 3/10 [00:02<00:06,  1.12it/s][A
+Tracking Time Step: 16:  40%|████      | 4/10 [00:03<00:06,  1.03s/it][A
+Tracking Time Step: 16:  50%|█████     | 5/10 [00:05<00:05,  1.06s/it][A
+Tracking Time Step: 16:  60%|██████    | 6/10 [00:06<00:04,  1.11s/it][A
+Tracking Time Step: 16:  70%|███████   | 7/10 [00:07<00:03,  1.15s/it][A
+Tracking Time Step: 16:  80%|████████  | 8/10 [00:08<00:02,  1.01s/it][A
+Tracking Time Step: 16:  90%|█████████ | 9/10 [00:09<00:00,  1.05it/s][A
+Tracking Time Step: 16: 100%|██████████| 10/10 [00:10<00:00,  1.02s/it][ATracking Time Step: 16: 100%|██████████| 10/10 [00:10<00:00,  1.02s/it]
+  2%|▏         | 17/1000 [03:53<3:48:25, 13.94s/it]
+Tracking Time Step: 17:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 17:  10%|█         | 1/10 [00:01<00:10,  1.15s/it][A
+Tracking Time Step: 17:  20%|██        | 2/10 [00:02<00:08,  1.02s/it][A
+Tracking Time Step: 17:  30%|███       | 3/10 [00:03<00:07,  1.01s/it][A
+Tracking Time Step: 17:  40%|████      | 4/10 [00:04<00:06,  1.03s/it][A
+Tracking Time Step: 17:  50%|█████     | 5/10 [00:05<00:05,  1.03s/it][A
+Tracking Time Step: 17:  60%|██████    | 6/10 [00:06<00:04,  1.02s/it][A
+Tracking Time Step: 17:  70%|███████   | 7/10 [00:07<00:03,  1.08s/it][A
+Tracking Time Step: 17:  80%|████████  | 8/10 [00:08<00:02,  1.11s/it][A
+Tracking Time Step: 17:  90%|█████████ | 9/10 [00:09<00:01,  1.15s/it][A
+Tracking Time Step: 17: 100%|██████████| 10/10 [00:10<00:00,  1.11s/it][ATracking Time Step: 17: 100%|██████████| 10/10 [00:10<00:00,  1.08s/it]
+
+Selected Keyframes at Frame 17: [0, 9, 17]
+
+Mapping Time Step: 17:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 17:  10%|█         | 1/10 [00:00<00:08,  1.11it/s][A
+Mapping Time Step: 17:  20%|██        | 2/10 [00:01<00:04,  1.64it/s][A
+Mapping Time Step: 17:  30%|███       | 3/10 [00:01<00:03,  1.80it/s][A
+Mapping Time Step: 17:  40%|████      | 4/10 [00:02<00:03,  1.69it/s][A
+Mapping Time Step: 17:  50%|█████     | 5/10 [00:02<00:02,  1.75it/s][A
+Mapping Time Step: 17:  60%|██████    | 6/10 [00:03<00:02,  1.78it/s][A
+Mapping Time Step: 17:  70%|███████   | 7/10 [00:04<00:01,  1.75it/s][A
+Mapping Time Step: 17:  80%|████████  | 8/10 [00:04<00:01,  1.85it/s][A
+Mapping Time Step: 17:  90%|█████████ | 9/10 [00:04<00:00,  2.03it/s][A
+Mapping Time Step: 17: 100%|██████████| 10/10 [00:05<00:00,  1.86it/s][AMapping Time Step: 17: 100%|██████████| 10/10 [00:05<00:00,  1.78it/s]
+  2%|▏         | 18/1000 [04:12<4:09:38, 15.25s/it]
+Tracking Time Step: 18:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 18:  10%|█         | 1/10 [00:01<00:13,  1.47s/it][A
+Tracking Time Step: 18:  20%|██        | 2/10 [00:02<00:08,  1.11s/it][A
+Tracking Time Step: 18:  30%|███       | 3/10 [00:03<00:08,  1.16s/it][A
+Tracking Time Step: 18:  40%|████      | 4/10 [00:04<00:06,  1.14s/it][A
+Tracking Time Step: 18:  50%|█████     | 5/10 [00:05<00:05,  1.03s/it][A
+Tracking Time Step: 18:  60%|██████    | 6/10 [00:06<00:04,  1.06s/it][A
+Tracking Time Step: 18:  70%|███████   | 7/10 [00:07<00:03,  1.07s/it][A
+Tracking Time Step: 18:  80%|████████  | 8/10 [00:08<00:02,  1.07s/it][A
+Tracking Time Step: 18:  90%|█████████ | 9/10 [00:09<00:01,  1.09s/it][A
+Tracking Time Step: 18: 100%|██████████| 10/10 [00:10<00:00,  1.08s/it][ATracking Time Step: 18: 100%|██████████| 10/10 [00:10<00:00,  1.10s/it]
+  2%|▏         | 19/1000 [04:23<3:51:27, 14.16s/it]
+Tracking Time Step: 19:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 19:  10%|█         | 1/10 [00:00<00:07,  1.27it/s][A
+Tracking Time Step: 19:  20%|██        | 2/10 [00:01<00:07,  1.01it/s][A
+Tracking Time Step: 19:  30%|███       | 3/10 [00:02<00:06,  1.00it/s][A
+Tracking Time Step: 19:  40%|████      | 4/10 [00:04<00:06,  1.11s/it][A
+Tracking Time Step: 19:  50%|█████     | 5/10 [00:05<00:05,  1.09s/it][A
+Tracking Time Step: 19:  60%|██████    | 6/10 [00:06<00:04,  1.08s/it][A
+Tracking Time Step: 19:  70%|███████   | 7/10 [00:07<00:03,  1.11s/it][A
+Tracking Time Step: 19:  80%|████████  | 8/10 [00:08<00:02,  1.15s/it][A
+Tracking Time Step: 19:  90%|█████████ | 9/10 [00:09<00:01,  1.14s/it][A
+Tracking Time Step: 19: 100%|██████████| 10/10 [00:10<00:00,  1.12s/it][ATracking Time Step: 19: 100%|██████████| 10/10 [00:10<00:00,  1.09s/it]
+
+Selected Keyframes at Frame 19: [0, 9, 19]
+
+Mapping Time Step: 19:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 19:  10%|█         | 1/10 [00:00<00:07,  1.19it/s][A
+Mapping Time Step: 19:  20%|██        | 2/10 [00:01<00:04,  1.89it/s][A
+Mapping Time Step: 19:  30%|███       | 3/10 [00:01<00:03,  1.80it/s][A
+Mapping Time Step: 19:  40%|████      | 4/10 [00:02<00:03,  1.78it/s][A
+Mapping Time Step: 19:  50%|█████     | 5/10 [00:02<00:02,  1.76it/s][A
+Mapping Time Step: 19:  60%|██████    | 6/10 [00:03<00:02,  1.79it/s][A
+Mapping Time Step: 19:  70%|███████   | 7/10 [00:03<00:01,  1.80it/s][A
+Mapping Time Step: 19:  80%|████████  | 8/10 [00:04<00:01,  1.90it/s][A
+Mapping Time Step: 19:  90%|█████████ | 9/10 [00:04<00:00,  2.02it/s][A
+Mapping Time Step: 19: 100%|██████████| 10/10 [00:05<00:00,  2.03it/s][AMapping Time Step: 19: 100%|██████████| 10/10 [00:05<00:00,  1.87it/s]
+  2%|▏         | 20/1000 [04:42<4:11:32, 15.40s/it]
+Tracking Time Step: 20:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 20:  10%|█         | 1/10 [00:01<00:10,  1.19s/it][A
+Tracking Time Step: 20:  20%|██        | 2/10 [00:02<00:09,  1.23s/it][A
+Tracking Time Step: 20:  30%|███       | 3/10 [00:03<00:08,  1.15s/it][A
+Tracking Time Step: 20:  40%|████      | 4/10 [00:04<00:06,  1.08s/it][A
+Tracking Time Step: 20:  50%|█████     | 5/10 [00:05<00:05,  1.11s/it][A
+Tracking Time Step: 20:  60%|██████    | 6/10 [00:06<00:04,  1.16s/it][A
+Tracking Time Step: 20:  70%|███████   | 7/10 [00:07<00:03,  1.14s/it][A
+Tracking Time Step: 20:  80%|████████  | 8/10 [00:09<00:02,  1.12s/it][A
+Tracking Time Step: 20:  90%|█████████ | 9/10 [00:09<00:01,  1.05s/it][A
+Tracking Time Step: 20: 100%|██████████| 10/10 [00:11<00:00,  1.11s/it][ATracking Time Step: 20: 100%|██████████| 10/10 [00:11<00:00,  1.12s/it]
+  2%|▏         | 21/1000 [04:54<3:55:05, 14.41s/it]
+Tracking Time Step: 21:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 21:  10%|█         | 1/10 [00:01<00:09,  1.09s/it][A
+Tracking Time Step: 21:  20%|██        | 2/10 [00:02<00:09,  1.21s/it][A
+Tracking Time Step: 21:  30%|███       | 3/10 [00:03<00:08,  1.15s/it][A
+Tracking Time Step: 21:  40%|████      | 4/10 [00:04<00:07,  1.17s/it][A
+Tracking Time Step: 21:  50%|█████     | 5/10 [00:05<00:05,  1.09s/it][A
+Tracking Time Step: 21:  60%|██████    | 6/10 [00:06<00:04,  1.08s/it][A
+Tracking Time Step: 21:  70%|███████   | 7/10 [00:07<00:03,  1.07s/it][A
+Tracking Time Step: 21:  80%|████████  | 8/10 [00:08<00:02,  1.11s/it][A
+Tracking Time Step: 21:  90%|█████████ | 9/10 [00:10<00:01,  1.11s/it][A
+Tracking Time Step: 21: 100%|██████████| 10/10 [00:11<00:00,  1.15s/it][ATracking Time Step: 21: 100%|██████████| 10/10 [00:11<00:00,  1.13s/it]
+
+Selected Keyframes at Frame 21: [9, 0, 19, 21]
+
+Mapping Time Step: 21:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 21:  10%|█         | 1/10 [00:00<00:05,  1.54it/s][A
+Mapping Time Step: 21:  20%|██        | 2/10 [00:01<00:04,  1.81it/s][A
+Mapping Time Step: 21:  30%|███       | 3/10 [00:01<00:03,  1.89it/s][A
+Mapping Time Step: 21:  40%|████      | 4/10 [00:02<00:03,  1.72it/s][A
+Mapping Time Step: 21:  50%|█████     | 5/10 [00:02<00:02,  1.86it/s][A
+Mapping Time Step: 21:  60%|██████    | 6/10 [00:03<00:02,  1.99it/s][A
+Mapping Time Step: 21:  70%|███████   | 7/10 [00:03<00:01,  1.90it/s][A
+Mapping Time Step: 21:  80%|████████  | 8/10 [00:04<00:01,  2.00it/s][A
+Mapping Time Step: 21:  90%|█████████ | 9/10 [00:04<00:00,  2.07it/s][A
+Mapping Time Step: 21: 100%|██████████| 10/10 [00:05<00:00,  2.08it/s][AMapping Time Step: 21: 100%|██████████| 10/10 [00:05<00:00,  1.95it/s]
+  2%|▏         | 22/1000 [05:12<4:15:03, 15.65s/it]
+Tracking Time Step: 22:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 22:  10%|█         | 1/10 [00:00<00:08,  1.05it/s][A
+Tracking Time Step: 22:  20%|██        | 2/10 [00:01<00:07,  1.11it/s][A
+Tracking Time Step: 22:  30%|███       | 3/10 [00:02<00:06,  1.06it/s][A
+Tracking Time Step: 22:  40%|████      | 4/10 [00:04<00:06,  1.15s/it][A
+Tracking Time Step: 22:  50%|█████     | 5/10 [00:05<00:05,  1.20s/it][A
+Tracking Time Step: 22:  60%|██████    | 6/10 [00:06<00:04,  1.18s/it][A
+Tracking Time Step: 22:  70%|███████   | 7/10 [00:07<00:03,  1.17s/it][A
+Tracking Time Step: 22:  80%|████████  | 8/10 [00:08<00:02,  1.14s/it][A
+Tracking Time Step: 22:  90%|█████████ | 9/10 [00:10<00:01,  1.13s/it][A
+Tracking Time Step: 22: 100%|██████████| 10/10 [00:11<00:00,  1.18s/it][ATracking Time Step: 22: 100%|██████████| 10/10 [00:11<00:00,  1.13s/it]
+  2%|▏         | 23/1000 [05:24<3:55:27, 14.46s/it]
+Tracking Time Step: 23:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 23:  10%|█         | 1/10 [00:01<00:09,  1.01s/it][A
+Tracking Time Step: 23:  20%|██        | 2/10 [00:02<00:09,  1.13s/it][A
+Tracking Time Step: 23:  30%|███       | 3/10 [00:03<00:07,  1.14s/it][A
+Tracking Time Step: 23:  40%|████      | 4/10 [00:04<00:06,  1.16s/it][A
+Tracking Time Step: 23:  50%|█████     | 5/10 [00:05<00:05,  1.09s/it][A
+Tracking Time Step: 23:  60%|██████    | 6/10 [00:06<00:04,  1.07s/it][A
+Tracking Time Step: 23:  70%|███████   | 7/10 [00:07<00:03,  1.04s/it][A
+Tracking Time Step: 23:  80%|████████  | 8/10 [00:08<00:01,  1.10it/s][A
+Tracking Time Step: 23:  90%|█████████ | 9/10 [00:09<00:00,  1.00it/s][A
+Tracking Time Step: 23: 100%|██████████| 10/10 [00:10<00:00,  1.01s/it][ATracking Time Step: 23: 100%|██████████| 10/10 [00:10<00:00,  1.04s/it]
+
+Selected Keyframes at Frame 23: [9, 0, 19, 23]
+
+Mapping Time Step: 23:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 23:  10%|█         | 1/10 [00:00<00:08,  1.10it/s][A
+Mapping Time Step: 23:  20%|██        | 2/10 [00:01<00:04,  1.71it/s][A
+Mapping Time Step: 23:  30%|███       | 3/10 [00:01<00:03,  1.79it/s][A
+Mapping Time Step: 23:  40%|████      | 4/10 [00:02<00:03,  1.86it/s][A
+Mapping Time Step: 23:  50%|█████     | 5/10 [00:02<00:02,  2.01it/s][A
+Mapping Time Step: 23:  60%|██████    | 6/10 [00:03<00:01,  2.08it/s][A
+Mapping Time Step: 23:  70%|███████   | 7/10 [00:03<00:01,  2.02it/s][A
+Mapping Time Step: 23:  80%|████████  | 8/10 [00:04<00:00,  2.10it/s][A
+Mapping Time Step: 23:  90%|█████████ | 9/10 [00:04<00:00,  2.11it/s][A
+Mapping Time Step: 23: 100%|██████████| 10/10 [00:05<00:00,  2.08it/s][AMapping Time Step: 23: 100%|██████████| 10/10 [00:05<00:00,  1.96it/s]
+  2%|▏         | 24/1000 [05:41<4:09:58, 15.37s/it]
+Tracking Time Step: 24:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 24:  10%|█         | 1/10 [00:00<00:08,  1.11it/s][A
+Tracking Time Step: 24:  20%|██        | 2/10 [00:01<00:06,  1.22it/s][A
+Tracking Time Step: 24:  30%|███       | 3/10 [00:02<00:05,  1.17it/s][A
+Tracking Time Step: 24:  40%|████      | 4/10 [00:03<00:05,  1.08it/s][A
+Tracking Time Step: 24:  50%|█████     | 5/10 [00:04<00:04,  1.02it/s][A
+Tracking Time Step: 24:  60%|██████    | 6/10 [00:05<00:04,  1.05s/it][A
+Tracking Time Step: 24:  70%|███████   | 7/10 [00:06<00:03,  1.06s/it][A
+Tracking Time Step: 24:  80%|████████  | 8/10 [00:08<00:02,  1.10s/it][A
+Tracking Time Step: 24:  90%|█████████ | 9/10 [00:09<00:01,  1.08s/it][A
+Tracking Time Step: 24: 100%|██████████| 10/10 [00:09<00:00,  1.00s/it][ATracking Time Step: 24: 100%|██████████| 10/10 [00:09<00:00,  1.00it/s]
+  2%|▎         | 25/1000 [05:52<3:47:02, 13.97s/it]
+Tracking Time Step: 25:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 25:  10%|█         | 1/10 [00:00<00:08,  1.04it/s][A
+Tracking Time Step: 25:  20%|██        | 2/10 [00:02<00:08,  1.03s/it][A
+Tracking Time Step: 25:  30%|███       | 3/10 [00:03<00:07,  1.06s/it][A
+Tracking Time Step: 25:  40%|████      | 4/10 [00:03<00:05,  1.05it/s][A
+Tracking Time Step: 25:  50%|█████     | 5/10 [00:05<00:05,  1.03s/it][A
+Tracking Time Step: 25:  60%|██████    | 6/10 [00:06<00:04,  1.06s/it][A
+Tracking Time Step: 25:  70%|███████   | 7/10 [00:07<00:03,  1.09s/it][A
+Tracking Time Step: 25:  80%|████████  | 8/10 [00:08<00:02,  1.05s/it][A
+Tracking Time Step: 25:  90%|█████████ | 9/10 [00:09<00:01,  1.07s/it][A
+Tracking Time Step: 25: 100%|██████████| 10/10 [00:10<00:00,  1.14s/it][ATracking Time Step: 25: 100%|██████████| 10/10 [00:10<00:00,  1.07s/it]
+
+Selected Keyframes at Frame 25: [0, 9, 19, 25]
+
+Mapping Time Step: 25:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 25:  10%|█         | 1/10 [00:00<00:06,  1.35it/s][A
+Mapping Time Step: 25:  20%|██        | 2/10 [00:01<00:04,  1.62it/s][A
+Mapping Time Step: 25:  30%|███       | 3/10 [00:01<00:04,  1.75it/s][A
+Mapping Time Step: 25:  40%|████      | 4/10 [00:02<00:03,  1.85it/s][A
+Mapping Time Step: 25:  50%|█████     | 5/10 [00:02<00:02,  1.72it/s][A
+Mapping Time Step: 25:  60%|██████    | 6/10 [00:03<00:02,  1.84it/s][A
+Mapping Time Step: 25:  70%|███████   | 7/10 [00:03<00:01,  1.94it/s][A
+Mapping Time Step: 25:  80%|████████  | 8/10 [00:04<00:00,  2.06it/s][A
+Mapping Time Step: 25:  90%|█████████ | 9/10 [00:04<00:00,  2.11it/s][A
+Mapping Time Step: 25: 100%|██████████| 10/10 [00:05<00:00,  2.10it/s][AMapping Time Step: 25: 100%|██████████| 10/10 [00:05<00:00,  1.92it/s]
+  3%|▎         | 26/1000 [06:10<4:07:57, 15.27s/it]
+Tracking Time Step: 26:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 26:  10%|█         | 1/10 [00:00<00:08,  1.03it/s][A
+Tracking Time Step: 26:  20%|██        | 2/10 [00:01<00:07,  1.01it/s][A
+Tracking Time Step: 26:  30%|███       | 3/10 [00:02<00:06,  1.02it/s][A
+Tracking Time Step: 26:  40%|████      | 4/10 [00:04<00:06,  1.02s/it][A
+Tracking Time Step: 26:  50%|█████     | 5/10 [00:05<00:05,  1.10s/it][A
+Tracking Time Step: 26:  60%|██████    | 6/10 [00:06<00:04,  1.09s/it][A
+Tracking Time Step: 26:  70%|███████   | 7/10 [00:07<00:03,  1.05s/it][A
+Tracking Time Step: 26:  80%|████████  | 8/10 [00:08<00:02,  1.06s/it][A
+Tracking Time Step: 26:  90%|█████████ | 9/10 [00:09<00:00,  1.04it/s][A
+Tracking Time Step: 26: 100%|██████████| 10/10 [00:10<00:00,  1.03it/s][ATracking Time Step: 26: 100%|██████████| 10/10 [00:10<00:00,  1.01s/it]
+  3%|▎         | 27/1000 [06:21<3:45:34, 13.91s/it]
+Tracking Time Step: 27:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 27:  10%|█         | 1/10 [00:01<00:09,  1.08s/it][A
+Tracking Time Step: 27:  20%|██        | 2/10 [00:02<00:08,  1.11s/it][A
+Tracking Time Step: 27:  30%|███       | 3/10 [00:03<00:07,  1.05s/it][A
+Tracking Time Step: 27:  40%|████      | 4/10 [00:04<00:06,  1.09s/it][A
+Tracking Time Step: 27:  50%|█████     | 5/10 [00:05<00:05,  1.10s/it][A
+Tracking Time Step: 27:  60%|██████    | 6/10 [00:06<00:04,  1.07s/it][A
+Tracking Time Step: 27:  70%|███████   | 7/10 [00:07<00:03,  1.10s/it][A
+Tracking Time Step: 27:  80%|████████  | 8/10 [00:08<00:02,  1.12s/it][A
+Tracking Time Step: 27:  90%|█████████ | 9/10 [00:09<00:01,  1.08s/it][A
+Tracking Time Step: 27: 100%|██████████| 10/10 [00:11<00:00,  1.15s/it][ATracking Time Step: 27: 100%|██████████| 10/10 [00:11<00:00,  1.11s/it]
+
+Selected Keyframes at Frame 27: [0, 9, 19, 27]
+
+Mapping Time Step: 27:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 27:  10%|█         | 1/10 [00:00<00:05,  1.50it/s][A
+Mapping Time Step: 27:  20%|██        | 2/10 [00:01<00:04,  1.75it/s][A
+Mapping Time Step: 27:  30%|███       | 3/10 [00:01<00:03,  1.88it/s][A
+Mapping Time Step: 27:  40%|████      | 4/10 [00:02<00:03,  1.79it/s][A
+Mapping Time Step: 27:  50%|█████     | 5/10 [00:02<00:02,  1.93it/s][A
+Mapping Time Step: 27:  60%|██████    | 6/10 [00:03<00:01,  2.02it/s][A
+Mapping Time Step: 27:  70%|███████   | 7/10 [00:03<00:01,  2.05it/s][A
+Mapping Time Step: 27:  80%|████████  | 8/10 [00:04<00:01,  1.90it/s][A
+Mapping Time Step: 27:  90%|█████████ | 9/10 [00:04<00:00,  1.82it/s][A
+Mapping Time Step: 27: 100%|██████████| 10/10 [00:05<00:00,  1.84it/s][AMapping Time Step: 27: 100%|██████████| 10/10 [00:05<00:00,  1.86it/s]
+  3%|▎         | 28/1000 [06:39<4:06:52, 15.24s/it]
+Tracking Time Step: 28:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 28:  10%|█         | 1/10 [00:01<00:10,  1.17s/it][A
+Tracking Time Step: 28:  20%|██        | 2/10 [00:02<00:07,  1.02it/s][A
+Tracking Time Step: 28:  30%|███       | 3/10 [00:02<00:06,  1.09it/s][A
+Tracking Time Step: 28:  40%|████      | 4/10 [00:03<00:05,  1.05it/s][A
+Tracking Time Step: 28:  50%|█████     | 5/10 [00:04<00:04,  1.03it/s][A
+Tracking Time Step: 28:  60%|██████    | 6/10 [00:06<00:04,  1.04s/it][A
+Tracking Time Step: 28:  70%|███████   | 7/10 [00:07<00:03,  1.05s/it][A
+Tracking Time Step: 28:  80%|████████  | 8/10 [00:08<00:02,  1.00s/it][A
+Tracking Time Step: 28:  90%|█████████ | 9/10 [00:09<00:00,  1.00it/s][A
+Tracking Time Step: 28: 100%|██████████| 10/10 [00:10<00:00,  1.03s/it][ATracking Time Step: 28: 100%|██████████| 10/10 [00:10<00:00,  1.01s/it]
+  3%|▎         | 29/1000 [06:50<3:45:14, 13.92s/it]
+Tracking Time Step: 29:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 29:  10%|█         | 1/10 [00:01<00:09,  1.08s/it][A
+Tracking Time Step: 29:  20%|██        | 2/10 [00:01<00:07,  1.05it/s][A
+Tracking Time Step: 29:  30%|███       | 3/10 [00:02<00:06,  1.08it/s][A
+Tracking Time Step: 29:  40%|████      | 4/10 [00:03<00:05,  1.11it/s][A
+Tracking Time Step: 29:  50%|█████     | 5/10 [00:04<00:04,  1.01it/s][A
+Tracking Time Step: 29:  60%|██████    | 6/10 [00:05<00:03,  1.02it/s][A
+Tracking Time Step: 29:  70%|███████   | 7/10 [00:07<00:03,  1.06s/it][A
+Tracking Time Step: 29:  80%|████████  | 8/10 [00:07<00:01,  1.03it/s][A
+Tracking Time Step: 29:  90%|█████████ | 9/10 [00:08<00:00,  1.01it/s][A
+Tracking Time Step: 29: 100%|██████████| 10/10 [00:09<00:00,  1.01s/it][ATracking Time Step: 29: 100%|██████████| 10/10 [00:09<00:00,  1.01it/s]
+
+Selected Keyframes at Frame 29: [0, 9, 19, 29]
+
+Mapping Time Step: 29:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 29:  10%|█         | 1/10 [00:00<00:06,  1.43it/s][A
+Mapping Time Step: 29:  20%|██        | 2/10 [00:01<00:04,  1.67it/s][A
+Mapping Time Step: 29:  30%|███       | 3/10 [00:01<00:03,  1.79it/s][A
+Mapping Time Step: 29:  40%|████      | 4/10 [00:02<00:03,  1.78it/s][A
+Mapping Time Step: 29:  50%|█████     | 5/10 [00:02<00:02,  1.76it/s][A
+Mapping Time Step: 29:  60%|██████    | 6/10 [00:03<00:02,  1.85it/s][A
+Mapping Time Step: 29:  70%|███████   | 7/10 [00:03<00:01,  1.85it/s][A
+Mapping Time Step: 29:  80%|████████  | 8/10 [00:04<00:01,  1.68it/s][A
+Mapping Time Step: 29:  90%|█████████ | 9/10 [00:05<00:00,  1.76it/s][A
+Mapping Time Step: 29: 100%|██████████| 10/10 [00:05<00:00,  1.83it/s][AMapping Time Step: 29: 100%|██████████| 10/10 [00:05<00:00,  1.77it/s]
+  3%|▎         | 30/1000 [07:08<4:03:00, 15.03s/it]
+Tracking Time Step: 30:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 30:  10%|█         | 1/10 [00:00<00:06,  1.44it/s][A
+Tracking Time Step: 30:  20%|██        | 2/10 [00:01<00:06,  1.15it/s][A
+Tracking Time Step: 30:  30%|███       | 3/10 [00:02<00:06,  1.15it/s][A
+Tracking Time Step: 30:  40%|████      | 4/10 [00:03<00:05,  1.11it/s][A
+Tracking Time Step: 30:  50%|█████     | 5/10 [00:04<00:04,  1.04it/s][A
+Tracking Time Step: 30:  60%|██████    | 6/10 [00:05<00:03,  1.00it/s][A
+Tracking Time Step: 30:  70%|███████   | 7/10 [00:06<00:03,  1.03s/it][A
+Tracking Time Step: 30:  80%|████████  | 8/10 [00:07<00:02,  1.05s/it][A
+Tracking Time Step: 30:  90%|█████████ | 9/10 [00:08<00:01,  1.04s/it][A
+Tracking Time Step: 30: 100%|██████████| 10/10 [00:09<00:00,  1.07s/it][ATracking Time Step: 30: 100%|██████████| 10/10 [00:09<00:00,  1.00it/s]
+  3%|▎         | 31/1000 [07:19<3:41:22, 13.71s/it]
+Tracking Time Step: 31:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 31:  10%|█         | 1/10 [00:01<00:11,  1.24s/it][A
+Tracking Time Step: 31:  20%|██        | 2/10 [00:02<00:08,  1.06s/it][A
+Tracking Time Step: 31:  30%|███       | 3/10 [00:03<00:07,  1.06s/it][A
+Tracking Time Step: 31:  40%|████      | 4/10 [00:04<00:06,  1.01s/it][A
+Tracking Time Step: 31:  50%|█████     | 5/10 [00:05<00:05,  1.04s/it][A
+Tracking Time Step: 31:  60%|██████    | 6/10 [00:06<00:04,  1.03s/it][A
+Tracking Time Step: 31:  70%|███████   | 7/10 [00:07<00:03,  1.04s/it][A
+Tracking Time Step: 31:  80%|████████  | 8/10 [00:08<00:02,  1.01s/it][A
+Tracking Time Step: 31:  90%|█████████ | 9/10 [00:09<00:00,  1.08it/s][A
+Tracking Time Step: 31: 100%|██████████| 10/10 [00:10<00:00,  1.01it/s][ATracking Time Step: 31: 100%|██████████| 10/10 [00:10<00:00,  1.01s/it]
+
+Selected Keyframes at Frame 31: [19, 9, 0, 29, 31]
+
+Mapping Time Step: 31:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 31:  10%|█         | 1/10 [00:00<00:06,  1.34it/s][A
+Mapping Time Step: 31:  20%|██        | 2/10 [00:01<00:04,  1.72it/s][A
+Mapping Time Step: 31:  30%|███       | 3/10 [00:01<00:04,  1.74it/s][A
+Mapping Time Step: 31:  40%|████      | 4/10 [00:02<00:03,  1.92it/s][A
+Mapping Time Step: 31:  50%|█████     | 5/10 [00:02<00:02,  2.08it/s][A
+Mapping Time Step: 31:  60%|██████    | 6/10 [00:03<00:01,  2.15it/s][A
+Mapping Time Step: 31:  70%|███████   | 7/10 [00:03<00:01,  2.16it/s][A
+Mapping Time Step: 31:  80%|████████  | 8/10 [00:04<00:00,  2.10it/s][A
+Mapping Time Step: 31:  90%|█████████ | 9/10 [00:04<00:00,  2.06it/s][A
+Mapping Time Step: 31: 100%|██████████| 10/10 [00:05<00:00,  2.06it/s][AMapping Time Step: 31: 100%|██████████| 10/10 [00:05<00:00,  1.99it/s]
+  3%|▎         | 32/1000 [07:36<3:57:51, 14.74s/it]
+Tracking Time Step: 32:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 32:  10%|█         | 1/10 [00:00<00:08,  1.03it/s][A
+Tracking Time Step: 32:  20%|██        | 2/10 [00:02<00:09,  1.15s/it][A
+Tracking Time Step: 32:  30%|███       | 3/10 [00:03<00:07,  1.09s/it][A
+Tracking Time Step: 32:  40%|████      | 4/10 [00:04<00:06,  1.05s/it][A
+Tracking Time Step: 32:  50%|█████     | 5/10 [00:05<00:05,  1.10s/it][A
+Tracking Time Step: 32:  60%|██████    | 6/10 [00:06<00:04,  1.11s/it][A
+Tracking Time Step: 32:  70%|███████   | 7/10 [00:07<00:03,  1.07s/it][A
+Tracking Time Step: 32:  80%|████████  | 8/10 [00:08<00:02,  1.01s/it][A
+Tracking Time Step: 32:  90%|█████████ | 9/10 [00:09<00:01,  1.03s/it][A
+Tracking Time Step: 32: 100%|██████████| 10/10 [00:10<00:00,  1.03s/it][ATracking Time Step: 32: 100%|██████████| 10/10 [00:10<00:00,  1.06s/it]
+  3%|▎         | 33/1000 [07:47<3:40:05, 13.66s/it]
+Tracking Time Step: 33:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 33:  10%|█         | 1/10 [00:01<00:09,  1.05s/it][A
+Tracking Time Step: 33:  20%|██        | 2/10 [00:02<00:08,  1.04s/it][A
+Tracking Time Step: 33:  30%|███       | 3/10 [00:03<00:06,  1.00it/s][A
+Tracking Time Step: 33:  40%|████      | 4/10 [00:04<00:06,  1.07s/it][A
+Tracking Time Step: 33:  50%|█████     | 5/10 [00:05<00:05,  1.11s/it][A
+Tracking Time Step: 33:  60%|██████    | 6/10 [00:06<00:04,  1.14s/it][A
+Tracking Time Step: 33:  70%|███████   | 7/10 [00:07<00:03,  1.07s/it][A
+Tracking Time Step: 33:  80%|████████  | 8/10 [00:08<00:02,  1.09s/it][A
+Tracking Time Step: 33:  90%|█████████ | 9/10 [00:09<00:01,  1.06s/it][A
+Tracking Time Step: 33: 100%|██████████| 10/10 [00:10<00:00,  1.04s/it][ATracking Time Step: 33: 100%|██████████| 10/10 [00:10<00:00,  1.06s/it]
+
+Selected Keyframes at Frame 33: [19, 0, 9, 29, 33]
+
+Mapping Time Step: 33:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 33:  10%|█         | 1/10 [00:00<00:08,  1.08it/s][A
+Mapping Time Step: 33:  20%|██        | 2/10 [00:01<00:04,  1.65it/s][A
+Mapping Time Step: 33:  30%|███       | 3/10 [00:01<00:03,  1.76it/s][A
+Mapping Time Step: 33:  40%|████      | 4/10 [00:02<00:03,  1.76it/s][A
+Mapping Time Step: 33:  50%|█████     | 5/10 [00:02<00:02,  1.88it/s][A
+Mapping Time Step: 33:  60%|██████    | 6/10 [00:03<00:02,  1.96it/s][A
+Mapping Time Step: 33:  70%|███████   | 7/10 [00:03<00:01,  1.90it/s][A
+Mapping Time Step: 33:  80%|████████  | 8/10 [00:04<00:01,  1.88it/s][A
+Mapping Time Step: 33:  90%|█████████ | 9/10 [00:04<00:00,  2.06it/s][A
+Mapping Time Step: 33: 100%|██████████| 10/10 [00:05<00:00,  2.11it/s][AMapping Time Step: 33: 100%|██████████| 10/10 [00:05<00:00,  1.90it/s]
+  3%|▎         | 34/1000 [08:05<4:00:24, 14.93s/it]
+Tracking Time Step: 34:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 34:  10%|█         | 1/10 [00:01<00:09,  1.02s/it][A
+Tracking Time Step: 34:  20%|██        | 2/10 [00:01<00:07,  1.00it/s][A
+Tracking Time Step: 34:  30%|███       | 3/10 [00:02<00:06,  1.05it/s][A
+Tracking Time Step: 34:  40%|████      | 4/10 [00:03<00:05,  1.04it/s][A
+Tracking Time Step: 34:  50%|█████     | 5/10 [00:04<00:04,  1.02it/s][A
+Tracking Time Step: 34:  60%|██████    | 6/10 [00:05<00:04,  1.02s/it][A
+Tracking Time Step: 34:  70%|███████   | 7/10 [00:07<00:03,  1.09s/it][A
+Tracking Time Step: 34:  80%|████████  | 8/10 [00:08<00:02,  1.05s/it][A
+Tracking Time Step: 34:  90%|█████████ | 9/10 [00:09<00:01,  1.04s/it][A
+Tracking Time Step: 34: 100%|██████████| 10/10 [00:10<00:00,  1.01s/it][ATracking Time Step: 34: 100%|██████████| 10/10 [00:10<00:00,  1.02s/it]
+  4%|▎         | 35/1000 [08:15<3:39:34, 13.65s/it]
+Tracking Time Step: 35:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 35:  10%|█         | 1/10 [00:00<00:08,  1.07it/s][A
+Tracking Time Step: 35:  20%|██        | 2/10 [00:02<00:08,  1.05s/it][A
+Tracking Time Step: 35:  30%|███       | 3/10 [00:02<00:06,  1.01it/s][A
+Tracking Time Step: 35:  40%|████      | 4/10 [00:03<00:05,  1.00it/s][A
+Tracking Time Step: 35:  50%|█████     | 5/10 [00:05<00:05,  1.01s/it][A
+Tracking Time Step: 35:  60%|██████    | 6/10 [00:06<00:04,  1.08s/it][A
+Tracking Time Step: 35:  70%|███████   | 7/10 [00:07<00:02,  1.01it/s][A
+Tracking Time Step: 35:  80%|████████  | 8/10 [00:08<00:02,  1.08s/it][A
+Tracking Time Step: 35:  90%|█████████ | 9/10 [00:09<00:01,  1.12s/it][A
+Tracking Time Step: 35: 100%|██████████| 10/10 [00:10<00:00,  1.07s/it][ATracking Time Step: 35: 100%|██████████| 10/10 [00:10<00:00,  1.05s/it]
+
+Selected Keyframes at Frame 35: [0, 19, 9, 29, 35]
+
+Mapping Time Step: 35:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 35:  10%|█         | 1/10 [00:00<00:06,  1.47it/s][A
+Mapping Time Step: 35:  20%|██        | 2/10 [00:01<00:04,  1.95it/s][A
+Mapping Time Step: 35:  30%|███       | 3/10 [00:01<00:03,  1.91it/s][A
+Mapping Time Step: 35:  40%|████      | 4/10 [00:02<00:03,  1.91it/s][A
+Mapping Time Step: 35:  50%|█████     | 5/10 [00:02<00:02,  1.90it/s][A
+Mapping Time Step: 35:  60%|██████    | 6/10 [00:03<00:02,  1.90it/s][A
+Mapping Time Step: 35:  70%|███████   | 7/10 [00:03<00:01,  1.99it/s][A
+Mapping Time Step: 35:  80%|████████  | 8/10 [00:04<00:00,  2.00it/s][A
+Mapping Time Step: 35:  90%|█████████ | 9/10 [00:04<00:00,  2.01it/s][A
+Mapping Time Step: 35: 100%|██████████| 10/10 [00:05<00:00,  1.83it/s][AMapping Time Step: 35: 100%|██████████| 10/10 [00:05<00:00,  1.89it/s]
+  4%|▎         | 36/1000 [08:33<3:57:53, 14.81s/it]
+Tracking Time Step: 36:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 36:  10%|█         | 1/10 [00:01<00:09,  1.08s/it][A
+Tracking Time Step: 36:  20%|██        | 2/10 [00:01<00:07,  1.02it/s][A
+Tracking Time Step: 36:  30%|███       | 3/10 [00:03<00:07,  1.05s/it][A
+Tracking Time Step: 36:  40%|████      | 4/10 [00:04<00:06,  1.01s/it][A
+Tracking Time Step: 36:  50%|█████     | 5/10 [00:05<00:04,  1.00it/s][A
+Tracking Time Step: 36:  60%|██████    | 6/10 [00:06<00:04,  1.01s/it][A
+Tracking Time Step: 36:  70%|███████   | 7/10 [00:07<00:03,  1.02s/it][A
+Tracking Time Step: 36:  80%|████████  | 8/10 [00:08<00:02,  1.10s/it][A
+Tracking Time Step: 36:  90%|█████████ | 9/10 [00:09<00:01,  1.06s/it][A
+Tracking Time Step: 36: 100%|██████████| 10/10 [00:10<00:00,  1.09s/it][ATracking Time Step: 36: 100%|██████████| 10/10 [00:10<00:00,  1.05s/it]
+  4%|▎         | 37/1000 [08:44<3:40:26, 13.74s/it]
+Tracking Time Step: 37:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 37:  10%|█         | 1/10 [00:00<00:07,  1.15it/s][A
+Tracking Time Step: 37:  20%|██        | 2/10 [00:01<00:07,  1.07it/s][A
+Tracking Time Step: 37:  30%|███       | 3/10 [00:02<00:07,  1.01s/it][A
+Tracking Time Step: 37:  40%|████      | 4/10 [00:04<00:06,  1.10s/it][A
+Tracking Time Step: 37:  50%|█████     | 5/10 [00:05<00:05,  1.09s/it][A
+Tracking Time Step: 37:  60%|██████    | 6/10 [00:06<00:04,  1.12s/it][A
+Tracking Time Step: 37:  70%|███████   | 7/10 [00:07<00:03,  1.06s/it][A
+Tracking Time Step: 37:  80%|████████  | 8/10 [00:08<00:02,  1.03s/it][A
+Tracking Time Step: 37:  90%|█████████ | 9/10 [00:09<00:01,  1.05s/it][A
+Tracking Time Step: 37: 100%|██████████| 10/10 [00:10<00:00,  1.06s/it][ATracking Time Step: 37: 100%|██████████| 10/10 [00:10<00:00,  1.05s/it]
+
+Selected Keyframes at Frame 37: [0, 19, 9, 29, 37]
+
+Mapping Time Step: 37:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 37:  10%|█         | 1/10 [00:00<00:06,  1.33it/s][A
+Mapping Time Step: 37:  20%|██        | 2/10 [00:01<00:04,  1.67it/s][A
+Mapping Time Step: 37:  30%|███       | 3/10 [00:01<00:04,  1.73it/s][A
+Mapping Time Step: 37:  40%|████      | 4/10 [00:02<00:03,  1.86it/s][A
+Mapping Time Step: 37:  50%|█████     | 5/10 [00:02<00:02,  1.95it/s][A
+Mapping Time Step: 37:  60%|██████    | 6/10 [00:03<00:02,  1.98it/s][A
+Mapping Time Step: 37:  70%|███████   | 7/10 [00:03<00:01,  1.94it/s][A
+Mapping Time Step: 37:  80%|████████  | 8/10 [00:04<00:00,  2.04it/s][A
+Mapping Time Step: 37:  90%|█████████ | 9/10 [00:04<00:00,  2.13it/s][A
+Mapping Time Step: 37: 100%|██████████| 10/10 [00:05<00:00,  2.08it/s][AMapping Time Step: 37: 100%|██████████| 10/10 [00:05<00:00,  1.95it/s]
+  4%|▍         | 38/1000 [09:01<3:57:13, 14.80s/it]
+Tracking Time Step: 38:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 38:  10%|█         | 1/10 [00:01<00:10,  1.15s/it][A
+Tracking Time Step: 38:  20%|██        | 2/10 [00:02<00:07,  1.01it/s][A
+Tracking Time Step: 38:  30%|███       | 3/10 [00:03<00:07,  1.01s/it][A
+Tracking Time Step: 38:  40%|████      | 4/10 [00:04<00:06,  1.07s/it][A
+Tracking Time Step: 38:  50%|█████     | 5/10 [00:05<00:04,  1.01it/s][A
+Tracking Time Step: 38:  60%|██████    | 6/10 [00:06<00:04,  1.01s/it][A
+Tracking Time Step: 38:  70%|███████   | 7/10 [00:07<00:03,  1.06s/it][A
+Tracking Time Step: 38:  80%|████████  | 8/10 [00:08<00:02,  1.05s/it][A
+Tracking Time Step: 38:  90%|█████████ | 9/10 [00:09<00:01,  1.06s/it][A
+Tracking Time Step: 38: 100%|██████████| 10/10 [00:10<00:00,  1.05s/it][ATracking Time Step: 38: 100%|██████████| 10/10 [00:10<00:00,  1.04s/it]
+  4%|▍         | 39/1000 [09:12<3:38:56, 13.67s/it]
+Tracking Time Step: 39:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 39:  10%|█         | 1/10 [00:00<00:08,  1.06it/s][A
+Tracking Time Step: 39:  20%|██        | 2/10 [00:01<00:07,  1.01it/s][A
+Tracking Time Step: 39:  30%|███       | 3/10 [00:03<00:07,  1.06s/it][A
+Tracking Time Step: 39:  40%|████      | 4/10 [00:04<00:06,  1.10s/it][A
+Tracking Time Step: 39:  50%|█████     | 5/10 [00:05<00:05,  1.09s/it][A
+Tracking Time Step: 39:  60%|██████    | 6/10 [00:06<00:04,  1.11s/it][A
+Tracking Time Step: 39:  70%|███████   | 7/10 [00:07<00:03,  1.07s/it][A
+Tracking Time Step: 39:  80%|████████  | 8/10 [00:08<00:02,  1.13s/it][A
+Tracking Time Step: 39:  90%|█████████ | 9/10 [00:09<00:01,  1.10s/it][A
+Tracking Time Step: 39: 100%|██████████| 10/10 [00:10<00:00,  1.12s/it][ATracking Time Step: 39: 100%|██████████| 10/10 [00:10<00:00,  1.09s/it]
+
+Selected Keyframes at Frame 39: [19, 9, 0, 29, 39]
+
+Mapping Time Step: 39:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 39:  10%|█         | 1/10 [00:00<00:07,  1.28it/s][A
+Mapping Time Step: 39:  20%|██        | 2/10 [00:01<00:05,  1.49it/s][A
+Mapping Time Step: 39:  30%|███       | 3/10 [00:01<00:04,  1.72it/s][A
+Mapping Time Step: 39:  40%|████      | 4/10 [00:02<00:03,  1.79it/s][A
+Mapping Time Step: 39:  50%|█████     | 5/10 [00:02<00:02,  1.87it/s][A
+Mapping Time Step: 39:  60%|██████    | 6/10 [00:03<00:02,  1.99it/s][A
+Mapping Time Step: 39:  70%|███████   | 7/10 [00:03<00:01,  2.09it/s][A
+Mapping Time Step: 39:  80%|████████  | 8/10 [00:04<00:00,  2.10it/s][A
+Mapping Time Step: 39:  90%|█████████ | 9/10 [00:04<00:00,  2.12it/s][A
+Mapping Time Step: 39: 100%|██████████| 10/10 [00:05<00:00,  2.09it/s][AMapping Time Step: 39: 100%|██████████| 10/10 [00:05<00:00,  1.94it/s]
+  4%|▍         | 40/1000 [09:30<3:58:21, 14.90s/it]
+Tracking Time Step: 40:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 40:  10%|█         | 1/10 [00:00<00:07,  1.20it/s][A
+Tracking Time Step: 40:  20%|██        | 2/10 [00:01<00:06,  1.20it/s][A
+Tracking Time Step: 40:  30%|███       | 3/10 [00:02<00:06,  1.08it/s][A
+Tracking Time Step: 40:  40%|████      | 4/10 [00:03<00:05,  1.02it/s][A
+Tracking Time Step: 40:  50%|█████     | 5/10 [00:04<00:04,  1.06it/s][A
+Tracking Time Step: 40:  60%|██████    | 6/10 [00:05<00:03,  1.04it/s][A
+Tracking Time Step: 40:  70%|███████   | 7/10 [00:06<00:02,  1.01it/s][A
+Tracking Time Step: 40:  80%|████████  | 8/10 [00:07<00:01,  1.01it/s][A
+Tracking Time Step: 40:  90%|█████████ | 9/10 [00:08<00:00,  1.01it/s][A
+Tracking Time Step: 40: 100%|██████████| 10/10 [00:09<00:00,  1.01it/s][ATracking Time Step: 40: 100%|██████████| 10/10 [00:09<00:00,  1.03it/s]
+  4%|▍         | 41/1000 [09:41<3:37:04, 13.58s/it]
+Tracking Time Step: 41:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 41:  10%|█         | 1/10 [00:01<00:10,  1.14s/it][A
+Tracking Time Step: 41:  20%|██        | 2/10 [00:02<00:08,  1.09s/it][A
+Tracking Time Step: 41:  30%|███       | 3/10 [00:03<00:07,  1.04s/it][A
+Tracking Time Step: 41:  40%|████      | 4/10 [00:03<00:05,  1.06it/s][A
+Tracking Time Step: 41:  50%|█████     | 5/10 [00:05<00:05,  1.03s/it][A
+Tracking Time Step: 41:  60%|██████    | 6/10 [00:06<00:04,  1.05s/it][A
+Tracking Time Step: 41:  70%|███████   | 7/10 [00:07<00:03,  1.10s/it][A
+Tracking Time Step: 41:  80%|████████  | 8/10 [00:08<00:02,  1.14s/it][A
+Tracking Time Step: 41:  90%|█████████ | 9/10 [00:09<00:01,  1.06s/it][A
+Tracking Time Step: 41: 100%|██████████| 10/10 [00:10<00:00,  1.06it/s][ATracking Time Step: 41: 100%|██████████| 10/10 [00:10<00:00,  1.02s/it]
+
+Selected Keyframes at Frame 41: [0, 29, 9, 19, 39, 41]
+
+Mapping Time Step: 41:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 41:  10%|█         | 1/10 [00:00<00:05,  1.51it/s][A
+Mapping Time Step: 41:  20%|██        | 2/10 [00:01<00:04,  1.63it/s][A
+Mapping Time Step: 41:  30%|███       | 3/10 [00:01<00:04,  1.71it/s][A
+Mapping Time Step: 41:  40%|████      | 4/10 [00:02<00:03,  1.73it/s][A
+Mapping Time Step: 41:  50%|█████     | 5/10 [00:02<00:02,  1.88it/s][A
+Mapping Time Step: 41:  60%|██████    | 6/10 [00:03<00:02,  1.94it/s][A
+Mapping Time Step: 41:  70%|███████   | 7/10 [00:03<00:01,  2.05it/s][A
+Mapping Time Step: 41:  80%|████████  | 8/10 [00:04<00:00,  2.04it/s][A
+Mapping Time Step: 41:  90%|█████████ | 9/10 [00:04<00:00,  2.21it/s][A
+Mapping Time Step: 41: 100%|██████████| 10/10 [00:04<00:00,  2.29it/s][AMapping Time Step: 41: 100%|██████████| 10/10 [00:04<00:00,  2.00it/s]
+  4%|▍         | 42/1000 [09:58<3:53:36, 14.63s/it]
+Tracking Time Step: 42:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 42:  10%|█         | 1/10 [00:00<00:08,  1.08it/s][A
+Tracking Time Step: 42:  20%|██        | 2/10 [00:01<00:08,  1.01s/it][A
+Tracking Time Step: 42:  30%|███       | 3/10 [00:02<00:06,  1.07it/s][A
+Tracking Time Step: 42:  40%|████      | 4/10 [00:03<00:05,  1.10it/s][A
+Tracking Time Step: 42:  50%|█████     | 5/10 [00:04<00:04,  1.12it/s][A
+Tracking Time Step: 42:  60%|██████    | 6/10 [00:05<00:03,  1.14it/s][A
+Tracking Time Step: 42:  70%|███████   | 7/10 [00:06<00:02,  1.10it/s][A
+Tracking Time Step: 42:  80%|████████  | 8/10 [00:07<00:01,  1.03it/s][A
+Tracking Time Step: 42:  90%|█████████ | 9/10 [00:08<00:01,  1.03s/it][A
+Tracking Time Step: 42: 100%|██████████| 10/10 [00:09<00:00,  1.05it/s][ATracking Time Step: 42: 100%|██████████| 10/10 [00:09<00:00,  1.06it/s]
+  4%|▍         | 43/1000 [10:08<3:30:58, 13.23s/it]
+Tracking Time Step: 43:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 43:  10%|█         | 1/10 [00:01<00:10,  1.12s/it][A
+Tracking Time Step: 43:  20%|██        | 2/10 [00:02<00:07,  1.01it/s][A
+Tracking Time Step: 43:  30%|███       | 3/10 [00:03<00:07,  1.00s/it][A
+Tracking Time Step: 43:  40%|████      | 4/10 [00:03<00:05,  1.03it/s][A
+Tracking Time Step: 43:  50%|█████     | 5/10 [00:05<00:05,  1.02s/it][A
+Tracking Time Step: 43:  60%|██████    | 6/10 [00:06<00:04,  1.05s/it][A
+Tracking Time Step: 43:  70%|███████   | 7/10 [00:07<00:03,  1.03s/it][A
+Tracking Time Step: 43:  80%|████████  | 8/10 [00:08<00:02,  1.03s/it][A
+Tracking Time Step: 43:  90%|█████████ | 9/10 [00:09<00:01,  1.01s/it][A
+Tracking Time Step: 43: 100%|██████████| 10/10 [00:10<00:00,  1.00it/s][ATracking Time Step: 43: 100%|██████████| 10/10 [00:10<00:00,  1.01s/it]
+
+Selected Keyframes at Frame 43: [0, 19, 29, 9, 39, 43]
+
+Mapping Time Step: 43:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 43:  10%|█         | 1/10 [00:00<00:05,  1.50it/s][A
+Mapping Time Step: 43:  20%|██        | 2/10 [00:01<00:03,  2.02it/s][A
+Mapping Time Step: 43:  30%|███       | 3/10 [00:01<00:03,  2.05it/s][A
+Mapping Time Step: 43:  40%|████      | 4/10 [00:01<00:02,  2.08it/s][A
+Mapping Time Step: 43:  50%|█████     | 5/10 [00:02<00:02,  2.12it/s][A
+Mapping Time Step: 43:  60%|██████    | 6/10 [00:02<00:01,  2.07it/s][A
+Mapping Time Step: 43:  70%|███████   | 7/10 [00:03<00:01,  2.13it/s][A
+Mapping Time Step: 43:  80%|████████  | 8/10 [00:03<00:00,  2.21it/s][A
+Mapping Time Step: 43:  90%|█████████ | 9/10 [00:04<00:00,  2.11it/s][A
+Mapping Time Step: 43: 100%|██████████| 10/10 [00:04<00:00,  2.18it/s][AMapping Time Step: 43: 100%|██████████| 10/10 [00:04<00:00,  2.10it/s]
+  4%|▍         | 44/1000 [10:25<3:47:52, 14.30s/it]
+Tracking Time Step: 44:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 44:  10%|█         | 1/10 [00:00<00:05,  1.53it/s][A
+Tracking Time Step: 44:  20%|██        | 2/10 [00:01<00:06,  1.31it/s][A
+Tracking Time Step: 44:  30%|███       | 3/10 [00:02<00:06,  1.16it/s][A
+Tracking Time Step: 44:  40%|████      | 4/10 [00:03<00:05,  1.13it/s][A
+Tracking Time Step: 44:  50%|█████     | 5/10 [00:04<00:04,  1.17it/s][A
+Tracking Time Step: 44:  60%|██████    | 6/10 [00:05<00:03,  1.13it/s][A
+Tracking Time Step: 44:  70%|███████   | 7/10 [00:06<00:02,  1.07it/s][A
+Tracking Time Step: 44:  80%|████████  | 8/10 [00:07<00:01,  1.11it/s][A
+Tracking Time Step: 44:  90%|█████████ | 9/10 [00:07<00:00,  1.11it/s][A
+Tracking Time Step: 44: 100%|██████████| 10/10 [00:08<00:00,  1.06it/s][ATracking Time Step: 44: 100%|██████████| 10/10 [00:08<00:00,  1.12it/s]
+  4%|▍         | 45/1000 [10:34<3:25:19, 12.90s/it]
+Tracking Time Step: 45:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 45:  10%|█         | 1/10 [00:00<00:08,  1.07it/s][A
+Tracking Time Step: 45:  20%|██        | 2/10 [00:01<00:07,  1.12it/s][A
+Tracking Time Step: 45:  30%|███       | 3/10 [00:02<00:06,  1.02it/s][A
+Tracking Time Step: 45:  40%|████      | 4/10 [00:03<00:05,  1.10it/s][A
+Tracking Time Step: 45:  50%|█████     | 5/10 [00:04<00:04,  1.09it/s][A
+Tracking Time Step: 45:  60%|██████    | 6/10 [00:05<00:03,  1.10it/s][A
+Tracking Time Step: 45:  70%|███████   | 7/10 [00:06<00:02,  1.07it/s][A
+Tracking Time Step: 45:  80%|████████  | 8/10 [00:07<00:01,  1.03it/s][A
+Tracking Time Step: 45:  90%|█████████ | 9/10 [00:08<00:00,  1.05it/s][A
+Tracking Time Step: 45: 100%|██████████| 10/10 [00:09<00:00,  1.03s/it][ATracking Time Step: 45: 100%|██████████| 10/10 [00:09<00:00,  1.04it/s]
+
+Selected Keyframes at Frame 45: [19, 9, 0, 29, 39, 45]
+
+Mapping Time Step: 45:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 45:  10%|█         | 1/10 [00:00<00:05,  1.61it/s][A
+Mapping Time Step: 45:  20%|██        | 2/10 [00:00<00:03,  2.14it/s][A
+Mapping Time Step: 45:  30%|███       | 3/10 [00:01<00:04,  1.75it/s][A
+Mapping Time Step: 45:  40%|████      | 4/10 [00:02<00:03,  1.83it/s][A
+Mapping Time Step: 45:  50%|█████     | 5/10 [00:02<00:02,  1.90it/s][A
+Mapping Time Step: 45:  60%|██████    | 6/10 [00:03<00:02,  1.78it/s][A
+Mapping Time Step: 45:  70%|███████   | 7/10 [00:03<00:01,  1.86it/s][A
+Mapping Time Step: 45:  80%|████████  | 8/10 [00:04<00:01,  1.91it/s][A
+Mapping Time Step: 45:  90%|█████████ | 9/10 [00:04<00:00,  1.86it/s][A
+Mapping Time Step: 45: 100%|██████████| 10/10 [00:05<00:00,  1.87it/s][AMapping Time Step: 45: 100%|██████████| 10/10 [00:05<00:00,  1.86it/s]
+  5%|▍         | 46/1000 [10:51<3:42:18, 13.98s/it]
+Tracking Time Step: 46:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 46:  10%|█         | 1/10 [00:00<00:08,  1.06it/s][A
+Tracking Time Step: 46:  20%|██        | 2/10 [00:01<00:07,  1.03it/s][A
+Tracking Time Step: 46:  30%|███       | 3/10 [00:02<00:06,  1.15it/s][A
+Tracking Time Step: 46:  40%|████      | 4/10 [00:03<00:05,  1.11it/s][A
+Tracking Time Step: 46:  50%|█████     | 5/10 [00:04<00:04,  1.04it/s][A
+Tracking Time Step: 46:  60%|██████    | 6/10 [00:05<00:03,  1.06it/s][A
+Tracking Time Step: 46:  70%|███████   | 7/10 [00:06<00:02,  1.06it/s][A
+Tracking Time Step: 46:  80%|████████  | 8/10 [00:07<00:01,  1.04it/s][A
+Tracking Time Step: 46:  90%|█████████ | 9/10 [00:08<00:00,  1.07it/s][A
+Tracking Time Step: 46: 100%|██████████| 10/10 [00:09<00:00,  1.10it/s][ATracking Time Step: 46: 100%|██████████| 10/10 [00:09<00:00,  1.08it/s]
+  5%|▍         | 47/1000 [11:01<3:22:37, 12.76s/it]
+Tracking Time Step: 47:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 47:  10%|█         | 1/10 [00:01<00:10,  1.14s/it][A
+Tracking Time Step: 47:  20%|██        | 2/10 [00:02<00:08,  1.05s/it][A
+Tracking Time Step: 47:  30%|███       | 3/10 [00:03<00:07,  1.11s/it][A
+Tracking Time Step: 47:  40%|████      | 4/10 [00:04<00:06,  1.01s/it][A
+Tracking Time Step: 47:  50%|█████     | 5/10 [00:05<00:04,  1.02it/s][A
+Tracking Time Step: 47:  60%|██████    | 6/10 [00:06<00:03,  1.01it/s][A
+Tracking Time Step: 47:  70%|███████   | 7/10 [00:07<00:02,  1.00it/s][A
+Tracking Time Step: 47:  80%|████████  | 8/10 [00:08<00:02,  1.03s/it][A
+Tracking Time Step: 47:  90%|█████████ | 9/10 [00:09<00:01,  1.02s/it][A
+Tracking Time Step: 47: 100%|██████████| 10/10 [00:10<00:00,  1.04s/it][ATracking Time Step: 47: 100%|██████████| 10/10 [00:10<00:00,  1.03s/it]
+
+Selected Keyframes at Frame 47: [0, 29, 9, 19, 39, 47]
+
+Mapping Time Step: 47:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 47:  10%|█         | 1/10 [00:00<00:06,  1.38it/s][A
+Mapping Time Step: 47:  20%|██        | 2/10 [00:01<00:04,  1.93it/s][A
+Mapping Time Step: 47:  30%|███       | 3/10 [00:01<00:03,  2.14it/s][A
+Mapping Time Step: 47:  40%|████      | 4/10 [00:01<00:02,  2.17it/s][A
+Mapping Time Step: 47:  50%|█████     | 5/10 [00:02<00:02,  2.01it/s][A
+Mapping Time Step: 47:  60%|██████    | 6/10 [00:02<00:01,  2.06it/s][A
+Mapping Time Step: 47:  70%|███████   | 7/10 [00:03<00:01,  2.16it/s][A
+Mapping Time Step: 47:  80%|████████  | 8/10 [00:04<00:01,  1.81it/s][A
+Mapping Time Step: 47:  90%|█████████ | 9/10 [00:04<00:00,  1.79it/s][A
+Mapping Time Step: 47: 100%|██████████| 10/10 [00:05<00:00,  1.84it/s][AMapping Time Step: 47: 100%|██████████| 10/10 [00:05<00:00,  1.91it/s]
+  5%|▍         | 48/1000 [11:18<3:43:45, 14.10s/it]
+Tracking Time Step: 48:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 48:  10%|█         | 1/10 [00:00<00:08,  1.10it/s][A
+Tracking Time Step: 48:  20%|██        | 2/10 [00:01<00:07,  1.06it/s][A
+Tracking Time Step: 48:  30%|███       | 3/10 [00:02<00:06,  1.00it/s][A
+Tracking Time Step: 48:  40%|████      | 4/10 [00:03<00:05,  1.04it/s][A
+Tracking Time Step: 48:  50%|█████     | 5/10 [00:04<00:04,  1.07it/s][A
+Tracking Time Step: 48:  60%|██████    | 6/10 [00:05<00:03,  1.09it/s][A
+Tracking Time Step: 48:  70%|███████   | 7/10 [00:06<00:02,  1.09it/s][A
+Tracking Time Step: 48:  80%|████████  | 8/10 [00:07<00:01,  1.09it/s][A
+Tracking Time Step: 48:  90%|█████████ | 9/10 [00:08<00:00,  1.06it/s][A
+Tracking Time Step: 48: 100%|██████████| 10/10 [00:09<00:00,  1.03it/s][ATracking Time Step: 48: 100%|██████████| 10/10 [00:09<00:00,  1.05it/s]
+  5%|▍         | 49/1000 [11:28<3:24:29, 12.90s/it]
+Tracking Time Step: 49:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 49:  10%|█         | 1/10 [00:01<00:09,  1.11s/it][A
+Tracking Time Step: 49:  20%|██        | 2/10 [00:02<00:08,  1.07s/it][A
+Tracking Time Step: 49:  30%|███       | 3/10 [00:03<00:07,  1.03s/it][A
+Tracking Time Step: 49:  40%|████      | 4/10 [00:04<00:06,  1.03s/it][A
+Tracking Time Step: 49:  50%|█████     | 5/10 [00:05<00:05,  1.04s/it][A
+Tracking Time Step: 49:  60%|██████    | 6/10 [00:06<00:04,  1.01s/it][A
+Tracking Time Step: 49:  70%|███████   | 7/10 [00:07<00:03,  1.06s/it][A
+Tracking Time Step: 49:  80%|████████  | 8/10 [00:08<00:02,  1.06s/it][A
+Tracking Time Step: 49:  90%|█████████ | 9/10 [00:09<00:00,  1.01it/s][A
+Tracking Time Step: 49: 100%|██████████| 10/10 [00:10<00:00,  1.02it/s][ATracking Time Step: 49: 100%|██████████| 10/10 [00:10<00:00,  1.02s/it]
+
+Selected Keyframes at Frame 49: [9, 0, 29, 19, 39, 49]
+
+Mapping Time Step: 49:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 49:  10%|█         | 1/10 [00:00<00:04,  1.98it/s][A
+Mapping Time Step: 49:  20%|██        | 2/10 [00:01<00:04,  1.88it/s][A
+Mapping Time Step: 49:  30%|███       | 3/10 [00:01<00:03,  2.03it/s][A
+Mapping Time Step: 49:  40%|████      | 4/10 [00:01<00:02,  2.07it/s][A
+Mapping Time Step: 49:  50%|█████     | 5/10 [00:02<00:02,  1.99it/s][A
+Mapping Time Step: 49:  60%|██████    | 6/10 [00:03<00:02,  1.96it/s][A
+Mapping Time Step: 49:  70%|███████   | 7/10 [00:03<00:01,  1.91it/s][A
+Mapping Time Step: 49:  80%|████████  | 8/10 [00:04<00:01,  1.89it/s][A
+Mapping Time Step: 49:  90%|█████████ | 9/10 [00:04<00:00,  1.94it/s][A
+Mapping Time Step: 49: 100%|██████████| 10/10 [00:05<00:00,  1.88it/s][AMapping Time Step: 49: 100%|██████████| 10/10 [00:05<00:00,  1.93it/s]
+  5%|▌         | 50/1000 [11:45<3:43:42, 14.13s/it]
+Tracking Time Step: 50:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 50:  10%|█         | 1/10 [00:01<00:09,  1.11s/it][A
+Tracking Time Step: 50:  20%|██        | 2/10 [00:02<00:08,  1.04s/it][A
+Tracking Time Step: 50:  30%|███       | 3/10 [00:03<00:07,  1.03s/it][A
+Tracking Time Step: 50:  40%|████      | 4/10 [00:03<00:05,  1.03it/s][A
+Tracking Time Step: 50:  50%|█████     | 5/10 [00:04<00:04,  1.04it/s][A
+Tracking Time Step: 50:  60%|██████    | 6/10 [00:06<00:03,  1.00it/s][A
+Tracking Time Step: 50:  70%|███████   | 7/10 [00:06<00:02,  1.04it/s][A
+Tracking Time Step: 50:  80%|████████  | 8/10 [00:07<00:01,  1.03it/s][A
+Tracking Time Step: 50:  90%|█████████ | 9/10 [00:08<00:00,  1.06it/s][A
+Tracking Time Step: 50: 100%|██████████| 10/10 [00:09<00:00,  1.05it/s][ATracking Time Step: 50: 100%|██████████| 10/10 [00:09<00:00,  1.03it/s]
+  5%|▌         | 51/1000 [11:55<3:26:01, 13.03s/it]
+Tracking Time Step: 51:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 51:  10%|█         | 1/10 [00:00<00:07,  1.18it/s][A
+Tracking Time Step: 51:  20%|██        | 2/10 [00:01<00:07,  1.06it/s][A
+Tracking Time Step: 51:  30%|███       | 3/10 [00:02<00:06,  1.02it/s][A
+Tracking Time Step: 51:  40%|████      | 4/10 [00:03<00:05,  1.06it/s][A
+Tracking Time Step: 51:  50%|█████     | 5/10 [00:04<00:04,  1.02it/s][A
+Tracking Time Step: 51:  60%|██████    | 6/10 [00:05<00:04,  1.03s/it][A
+Tracking Time Step: 51:  70%|███████   | 7/10 [00:06<00:02,  1.02it/s][A
+Tracking Time Step: 51:  80%|████████  | 8/10 [00:07<00:02,  1.04s/it][A
+Tracking Time Step: 51:  90%|█████████ | 9/10 [00:09<00:01,  1.05s/it][A
+Tracking Time Step: 51: 100%|██████████| 10/10 [00:10<00:00,  1.02s/it][ATracking Time Step: 51: 100%|██████████| 10/10 [00:10<00:00,  1.00s/it]
+
+Selected Keyframes at Frame 51: [9, 29, 0, 39, 19, 49, 51]
+
+Mapping Time Step: 51:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 51:  10%|█         | 1/10 [00:00<00:05,  1.66it/s][A
+Mapping Time Step: 51:  20%|██        | 2/10 [00:00<00:03,  2.11it/s][A
+Mapping Time Step: 51:  30%|███       | 3/10 [00:01<00:03,  1.94it/s][A
+Mapping Time Step: 51:  40%|████      | 4/10 [00:01<00:02,  2.16it/s][A
+Mapping Time Step: 51:  50%|█████     | 5/10 [00:02<00:02,  2.28it/s][A
+Mapping Time Step: 51:  60%|██████    | 6/10 [00:02<00:01,  2.16it/s][A
+Mapping Time Step: 51:  70%|███████   | 7/10 [00:03<00:01,  2.09it/s][A
+Mapping Time Step: 51:  80%|████████  | 8/10 [00:03<00:00,  2.09it/s][A
+Mapping Time Step: 51:  90%|█████████ | 9/10 [00:04<00:00,  1.92it/s][A
+Mapping Time Step: 51: 100%|██████████| 10/10 [00:04<00:00,  2.03it/s][AMapping Time Step: 51: 100%|██████████| 10/10 [00:04<00:00,  2.05it/s]
+  5%|▌         | 52/1000 [12:12<3:43:06, 14.12s/it]
+Tracking Time Step: 52:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 52:  10%|█         | 1/10 [00:01<00:11,  1.28s/it][A
+Tracking Time Step: 52:  20%|██        | 2/10 [00:02<00:08,  1.02s/it][A
+Tracking Time Step: 52:  30%|███       | 3/10 [00:03<00:06,  1.03it/s][A
+Tracking Time Step: 52:  40%|████      | 4/10 [00:04<00:05,  1.01it/s][A
+Tracking Time Step: 52:  50%|█████     | 5/10 [00:05<00:05,  1.00s/it][A
+Tracking Time Step: 52:  60%|██████    | 6/10 [00:05<00:03,  1.06it/s][A
+Tracking Time Step: 52:  70%|███████   | 7/10 [00:06<00:02,  1.11it/s][A
+Tracking Time Step: 52:  80%|████████  | 8/10 [00:07<00:01,  1.11it/s][A
+Tracking Time Step: 52:  90%|█████████ | 9/10 [00:08<00:00,  1.10it/s][A
+Tracking Time Step: 52: 100%|██████████| 10/10 [00:09<00:00,  1.09it/s][ATracking Time Step: 52: 100%|██████████| 10/10 [00:09<00:00,  1.06it/s]
+  5%|▌         | 53/1000 [12:22<3:23:34, 12.90s/it]
+Tracking Time Step: 53:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 53:  10%|█         | 1/10 [00:01<00:09,  1.05s/it][A
+Tracking Time Step: 53:  20%|██        | 2/10 [00:02<00:08,  1.04s/it][A
+Tracking Time Step: 53:  30%|███       | 3/10 [00:02<00:06,  1.02it/s][A
+Tracking Time Step: 53:  40%|████      | 4/10 [00:03<00:05,  1.04it/s][A
+Tracking Time Step: 53:  50%|█████     | 5/10 [00:04<00:04,  1.07it/s][A
+Tracking Time Step: 53:  60%|██████    | 6/10 [00:05<00:03,  1.06it/s][A
+Tracking Time Step: 53:  70%|███████   | 7/10 [00:06<00:02,  1.03it/s][A
+Tracking Time Step: 53:  80%|████████  | 8/10 [00:07<00:01,  1.02it/s][A
+Tracking Time Step: 53:  90%|█████████ | 9/10 [00:08<00:01,  1.03s/it][A
+Tracking Time Step: 53: 100%|██████████| 10/10 [00:09<00:00,  1.00it/s][ATracking Time Step: 53: 100%|██████████| 10/10 [00:09<00:00,  1.01it/s]
+
+Selected Keyframes at Frame 53: [19, 0, 9, 29, 39, 49, 53]
+
+Mapping Time Step: 53:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 53:  10%|█         | 1/10 [00:00<00:06,  1.44it/s][A
+Mapping Time Step: 53:  20%|██        | 2/10 [00:01<00:03,  2.08it/s][A
+Mapping Time Step: 53:  30%|███       | 3/10 [00:01<00:03,  2.20it/s][A
+Mapping Time Step: 53:  40%|████      | 4/10 [00:01<00:02,  2.11it/s][A
+Mapping Time Step: 53:  50%|█████     | 5/10 [00:02<00:02,  2.23it/s][A
+Mapping Time Step: 53:  60%|██████    | 6/10 [00:02<00:01,  2.07it/s][A
+Mapping Time Step: 53:  70%|███████   | 7/10 [00:03<00:01,  2.13it/s][A
+Mapping Time Step: 53:  80%|████████  | 8/10 [00:03<00:00,  2.09it/s][A
+Mapping Time Step: 53:  90%|█████████ | 9/10 [00:04<00:00,  2.14it/s][A
+Mapping Time Step: 53: 100%|██████████| 10/10 [00:04<00:00,  2.16it/s][AMapping Time Step: 53: 100%|██████████| 10/10 [00:04<00:00,  2.11it/s]
+  5%|▌         | 54/1000 [12:38<3:38:38, 13.87s/it]
+Tracking Time Step: 54:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 54:  10%|█         | 1/10 [00:01<00:09,  1.10s/it][A
+Tracking Time Step: 54:  20%|██        | 2/10 [00:02<00:09,  1.17s/it][A
+Tracking Time Step: 54:  30%|███       | 3/10 [00:03<00:07,  1.11s/it][A
+Tracking Time Step: 54:  40%|████      | 4/10 [00:04<00:06,  1.06s/it][A
+Tracking Time Step: 54:  50%|█████     | 5/10 [00:05<00:05,  1.00s/it][A
+Tracking Time Step: 54:  60%|██████    | 6/10 [00:06<00:03,  1.02it/s][A
+Tracking Time Step: 54:  70%|███████   | 7/10 [00:07<00:02,  1.07it/s][A
+Tracking Time Step: 54:  80%|████████  | 8/10 [00:07<00:01,  1.07it/s][A
+Tracking Time Step: 54:  90%|█████████ | 9/10 [00:09<00:00,  1.01it/s][A
+Tracking Time Step: 54: 100%|██████████| 10/10 [00:09<00:00,  1.04it/s][ATracking Time Step: 54: 100%|██████████| 10/10 [00:09<00:00,  1.00it/s]
+  6%|▌         | 55/1000 [12:49<3:22:21, 12.85s/it]
+Tracking Time Step: 55:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 55:  10%|█         | 1/10 [00:01<00:09,  1.03s/it][A
+Tracking Time Step: 55:  20%|██        | 2/10 [00:02<00:08,  1.07s/it][A
+Tracking Time Step: 55:  30%|███       | 3/10 [00:02<00:06,  1.07it/s][A
+Tracking Time Step: 55:  40%|████      | 4/10 [00:03<00:05,  1.10it/s][A
+Tracking Time Step: 55:  50%|█████     | 5/10 [00:04<00:04,  1.12it/s][A
+Tracking Time Step: 55:  60%|██████    | 6/10 [00:05<00:03,  1.11it/s][A
+Tracking Time Step: 55:  70%|███████   | 7/10 [00:06<00:02,  1.07it/s][A
+Tracking Time Step: 55:  80%|████████  | 8/10 [00:07<00:02,  1.01s/it][A
+Tracking Time Step: 55:  90%|█████████ | 9/10 [00:08<00:01,  1.01s/it][A
+Tracking Time Step: 55: 100%|██████████| 10/10 [00:09<00:00,  1.03s/it][ATracking Time Step: 55: 100%|██████████| 10/10 [00:09<00:00,  1.02it/s]
+
+Selected Keyframes at Frame 55: [29, 0, 39, 9, 19, 49, 55]
+
+Mapping Time Step: 55:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 55:  10%|█         | 1/10 [00:00<00:06,  1.34it/s][A
+Mapping Time Step: 55:  20%|██        | 2/10 [00:01<00:04,  1.78it/s][A
+Mapping Time Step: 55:  30%|███       | 3/10 [00:01<00:03,  1.88it/s][A
+Mapping Time Step: 55:  40%|████      | 4/10 [00:02<00:03,  1.92it/s][A
+Mapping Time Step: 55:  50%|█████     | 5/10 [00:02<00:02,  1.93it/s][A
+Mapping Time Step: 55:  60%|██████    | 6/10 [00:03<00:01,  2.03it/s][A
+Mapping Time Step: 55:  70%|███████   | 7/10 [00:03<00:01,  2.21it/s][A
+Mapping Time Step: 55:  80%|████████  | 8/10 [00:03<00:00,  2.20it/s][A
+Mapping Time Step: 55:  90%|█████████ | 9/10 [00:04<00:00,  2.30it/s][A
+Mapping Time Step: 55: 100%|██████████| 10/10 [00:04<00:00,  2.32it/s][AMapping Time Step: 55: 100%|██████████| 10/10 [00:04<00:00,  2.09it/s]
+  6%|▌         | 56/1000 [13:05<3:39:41, 13.96s/it]
+Tracking Time Step: 56:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 56:  10%|█         | 1/10 [00:01<00:10,  1.12s/it][A
+Tracking Time Step: 56:  20%|██        | 2/10 [00:02<00:08,  1.08s/it][A
+Tracking Time Step: 56:  30%|███       | 3/10 [00:03<00:07,  1.06s/it][A
+Tracking Time Step: 56:  40%|████      | 4/10 [00:04<00:05,  1.00it/s][A
+Tracking Time Step: 56:  50%|█████     | 5/10 [00:05<00:04,  1.04it/s][A
+Tracking Time Step: 56:  60%|██████    | 6/10 [00:05<00:03,  1.13it/s][A
+Tracking Time Step: 56:  70%|███████   | 7/10 [00:06<00:02,  1.06it/s][A
+Tracking Time Step: 56:  80%|████████  | 8/10 [00:07<00:01,  1.04it/s][A
+Tracking Time Step: 56:  90%|█████████ | 9/10 [00:08<00:00,  1.02it/s][A
+Tracking Time Step: 56: 100%|██████████| 10/10 [00:09<00:00,  1.10it/s][ATracking Time Step: 56: 100%|██████████| 10/10 [00:09<00:00,  1.04it/s]
+  6%|▌         | 57/1000 [13:15<3:20:37, 12.77s/it]
+Tracking Time Step: 57:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 57:  10%|█         | 1/10 [00:00<00:07,  1.26it/s][A
+Tracking Time Step: 57:  20%|██        | 2/10 [00:01<00:06,  1.19it/s][A
+Tracking Time Step: 57:  30%|███       | 3/10 [00:02<00:06,  1.04it/s][A
+Tracking Time Step: 57:  40%|████      | 4/10 [00:03<00:05,  1.09it/s][A
+Tracking Time Step: 57:  50%|█████     | 5/10 [00:04<00:04,  1.09it/s][A
+Tracking Time Step: 57:  60%|██████    | 6/10 [00:05<00:03,  1.07it/s][A
+Tracking Time Step: 57:  70%|███████   | 7/10 [00:06<00:02,  1.04it/s][A
+Tracking Time Step: 57:  80%|████████  | 8/10 [00:07<00:02,  1.01s/it][A
+Tracking Time Step: 57:  90%|█████████ | 9/10 [00:08<00:01,  1.07s/it][A
+Tracking Time Step: 57: 100%|██████████| 10/10 [00:09<00:00,  1.01it/s][ATracking Time Step: 57: 100%|██████████| 10/10 [00:09<00:00,  1.04it/s]
+
+Selected Keyframes at Frame 57: [29, 39, 9, 19, 0, 49, 57]
+
+Mapping Time Step: 57:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 57:  10%|█         | 1/10 [00:00<00:05,  1.60it/s][A
+Mapping Time Step: 57:  20%|██        | 2/10 [00:00<00:03,  2.14it/s][A
+Mapping Time Step: 57:  30%|███       | 3/10 [00:01<00:03,  1.96it/s][A
+Mapping Time Step: 57:  40%|████      | 4/10 [00:02<00:03,  1.97it/s][A
+Mapping Time Step: 57:  50%|█████     | 5/10 [00:02<00:02,  1.94it/s][A
+Mapping Time Step: 57:  60%|██████    | 6/10 [00:03<00:01,  2.02it/s][A
+Mapping Time Step: 57:  70%|███████   | 7/10 [00:03<00:01,  1.81it/s][A
+Mapping Time Step: 57:  80%|████████  | 8/10 [00:04<00:01,  1.87it/s][A
+Mapping Time Step: 57:  90%|█████████ | 9/10 [00:04<00:00,  1.92it/s][A
+Mapping Time Step: 57: 100%|██████████| 10/10 [00:05<00:00,  1.99it/s][AMapping Time Step: 57: 100%|██████████| 10/10 [00:05<00:00,  1.94it/s]
+  6%|▌         | 58/1000 [13:32<3:37:55, 13.88s/it]
+Tracking Time Step: 58:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 58:  10%|█         | 1/10 [00:01<00:09,  1.06s/it][A
+Tracking Time Step: 58:  20%|██        | 2/10 [00:02<00:08,  1.12s/it][A
+Tracking Time Step: 58:  30%|███       | 3/10 [00:03<00:07,  1.07s/it][A
+Tracking Time Step: 58:  40%|████      | 4/10 [00:04<00:05,  1.03it/s][A
+Tracking Time Step: 58:  50%|█████     | 5/10 [00:04<00:04,  1.05it/s][A
+Tracking Time Step: 58:  60%|██████    | 6/10 [00:05<00:03,  1.04it/s][A
+Tracking Time Step: 58:  70%|███████   | 7/10 [00:06<00:02,  1.06it/s][A
+Tracking Time Step: 58:  80%|████████  | 8/10 [00:07<00:01,  1.07it/s][A
+Tracking Time Step: 58:  90%|█████████ | 9/10 [00:08<00:00,  1.07it/s][A
+Tracking Time Step: 58: 100%|██████████| 10/10 [00:09<00:00,  1.07it/s][ATracking Time Step: 58: 100%|██████████| 10/10 [00:09<00:00,  1.04it/s]
+  6%|▌         | 59/1000 [13:42<3:19:53, 12.75s/it]
+Tracking Time Step: 59:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 59:  10%|█         | 1/10 [00:01<00:09,  1.01s/it][A
+Tracking Time Step: 59:  20%|██        | 2/10 [00:02<00:08,  1.05s/it][A
+Tracking Time Step: 59:  30%|███       | 3/10 [00:02<00:06,  1.02it/s][A
+Tracking Time Step: 59:  40%|████      | 4/10 [00:03<00:05,  1.01it/s][A
+Tracking Time Step: 59:  50%|█████     | 5/10 [00:04<00:04,  1.05it/s][A
+Tracking Time Step: 59:  60%|██████    | 6/10 [00:05<00:03,  1.06it/s][A
+Tracking Time Step: 59:  70%|███████   | 7/10 [00:06<00:02,  1.01it/s][A
+Tracking Time Step: 59:  80%|████████  | 8/10 [00:07<00:01,  1.09it/s][A
+Tracking Time Step: 59:  90%|█████████ | 9/10 [00:08<00:00,  1.11it/s][A
+Tracking Time Step: 59: 100%|██████████| 10/10 [00:09<00:00,  1.06it/s][ATracking Time Step: 59: 100%|██████████| 10/10 [00:09<00:00,  1.05it/s]
+
+Selected Keyframes at Frame 59: [19, 29, 9, 0, 39, 49, 59]
+
+Mapping Time Step: 59:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 59:  10%|█         | 1/10 [00:00<00:05,  1.65it/s][A
+Mapping Time Step: 59:  20%|██        | 2/10 [00:00<00:03,  2.31it/s][A
+Mapping Time Step: 59:  30%|███       | 3/10 [00:01<00:02,  2.42it/s][A
+Mapping Time Step: 59:  40%|████      | 4/10 [00:01<00:02,  2.22it/s][A
+Mapping Time Step: 59:  50%|█████     | 5/10 [00:02<00:02,  2.22it/s][A
+Mapping Time Step: 59:  60%|██████    | 6/10 [00:02<00:01,  2.22it/s][A
+Mapping Time Step: 59:  70%|███████   | 7/10 [00:03<00:01,  2.18it/s][A
+Mapping Time Step: 59:  80%|████████  | 8/10 [00:03<00:00,  2.16it/s][A
+Mapping Time Step: 59:  90%|█████████ | 9/10 [00:04<00:00,  2.22it/s][A
+Mapping Time Step: 59: 100%|██████████| 10/10 [00:04<00:00,  2.15it/s][AMapping Time Step: 59: 100%|██████████| 10/10 [00:04<00:00,  2.18it/s]
+  6%|▌         | 60/1000 [13:58<3:35:01, 13.73s/it]
+Tracking Time Step: 60:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 60:  10%|█         | 1/10 [00:01<00:10,  1.20s/it][A
+Tracking Time Step: 60:  20%|██        | 2/10 [00:02<00:08,  1.09s/it][A
+Tracking Time Step: 60:  30%|███       | 3/10 [00:03<00:07,  1.02s/it][A
+Tracking Time Step: 60:  40%|████      | 4/10 [00:04<00:05,  1.01it/s][A
+Tracking Time Step: 60:  50%|█████     | 5/10 [00:04<00:04,  1.06it/s][A
+Tracking Time Step: 60:  60%|██████    | 6/10 [00:05<00:03,  1.07it/s][A
+Tracking Time Step: 60:  70%|███████   | 7/10 [00:06<00:02,  1.03it/s][A
+Tracking Time Step: 60:  80%|████████  | 8/10 [00:07<00:01,  1.04it/s][A
+Tracking Time Step: 60:  90%|█████████ | 9/10 [00:08<00:00,  1.05it/s][A
+Tracking Time Step: 60: 100%|██████████| 10/10 [00:09<00:00,  1.04it/s][ATracking Time Step: 60: 100%|██████████| 10/10 [00:09<00:00,  1.02it/s]
+  6%|▌         | 61/1000 [14:08<3:18:27, 12.68s/it]
+Tracking Time Step: 61:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 61:  10%|█         | 1/10 [00:01<00:09,  1.06s/it][A
+Tracking Time Step: 61:  20%|██        | 2/10 [00:02<00:08,  1.01s/it][A
+Tracking Time Step: 61:  30%|███       | 3/10 [00:03<00:06,  1.00it/s][A
+Tracking Time Step: 61:  40%|████      | 4/10 [00:03<00:05,  1.04it/s][A
+Tracking Time Step: 61:  50%|█████     | 5/10 [00:04<00:04,  1.01it/s][A
+Tracking Time Step: 61:  60%|██████    | 6/10 [00:05<00:03,  1.05it/s][A
+Tracking Time Step: 61:  70%|███████   | 7/10 [00:06<00:02,  1.05it/s][A
+Tracking Time Step: 61:  80%|████████  | 8/10 [00:07<00:01,  1.05it/s][A
+Tracking Time Step: 61:  90%|█████████ | 9/10 [00:08<00:01,  1.04s/it][A
+Tracking Time Step: 61: 100%|██████████| 10/10 [00:09<00:00,  1.02it/s][ATracking Time Step: 61: 100%|██████████| 10/10 [00:09<00:00,  1.02it/s]
+
+Selected Keyframes at Frame 61: [0, 19, 49, 39, 29, 9, 59, 61]
+
+Mapping Time Step: 61:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 61:  10%|█         | 1/10 [00:00<00:06,  1.48it/s][A
+Mapping Time Step: 61:  20%|██        | 2/10 [00:01<00:07,  1.03it/s][A
+Mapping Time Step: 61:  30%|███       | 3/10 [00:02<00:05,  1.17it/s][A
+Mapping Time Step: 61:  40%|████      | 4/10 [00:02<00:04,  1.46it/s][A
+Mapping Time Step: 61:  50%|█████     | 5/10 [00:03<00:03,  1.64it/s][A
+Mapping Time Step: 61:  60%|██████    | 6/10 [00:04<00:02,  1.70it/s][A
+Mapping Time Step: 61:  70%|███████   | 7/10 [00:04<00:01,  1.96it/s][A
+Mapping Time Step: 61:  80%|████████  | 8/10 [00:04<00:01,  1.99it/s][A
+Mapping Time Step: 61:  90%|█████████ | 9/10 [00:05<00:00,  2.03it/s][A
+Mapping Time Step: 61: 100%|██████████| 10/10 [00:05<00:00,  2.02it/s][AMapping Time Step: 61: 100%|██████████| 10/10 [00:05<00:00,  1.72it/s]
+  6%|▌         | 62/1000 [14:25<3:39:49, 14.06s/it]
+Tracking Time Step: 62:   0%|          | 0/10 [00:00<?, ?it/s][A  6%|▌         | 62/1000 [14:26<3:38:31, 13.98s/it]
+Traceback (most recent call last):
+  File "/home/tahiti/SplaTAM/scripts/splatguard_slam.py", line 1128, in <module>
+    rgbd_slam(experiment.config)
+  File "/home/tahiti/SplaTAM/scripts/splatguard_slam.py", line 729, in rgbd_slam
+    loss.backward()
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/torch/_tensor.py", line 525, in backward
+    torch.autograd.backward(
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/torch/autograd/__init__.py", line 267, in backward
+    _engine_run_backward(
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/torch/autograd/graph.py", line 744, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 38.00 MiB. GPU 
+Tracking Time Step: 62:   0%|          | 0/10 [00:01<?, ?it/s]
+
+[DONE] status=oom_requeue rc=1 elapsed_sec=892.431 note=retry_1_of_3
+
+========================================================================================================================
+RUN_ID=phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43
+GPU=0
+CONFIG=/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/configs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.py
+OUTPUT_DIR=/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43
+CMD=/home/tahiti/SplaTAM/.conda_splatguard/bin/python scripts/splatguard_slam.py /home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/configs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.py
+========================================================================================================================
+System Paths:
+/home/tahiti/SplaTAM
+/home/tahiti/SplaTAM/scripts
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python310.zip
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/lib-dynload
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages
+Seed set to: 43 (type: <class 'int'>)
+Loaded Config:
+{'workdir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d', 'run_name': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'seed': 43, 'primary_device': 'cuda:0', 'map_every': 2, 'keyframe_every': 10, 'mapping_window_size': 24, 'report_global_progress_every': 100000, 'eval_every': 100, 'scene_radius_depth_ratio': 3, 'mean_sq_dist_method': 'projective', 'gaussian_distribution': 'isotropic', 'report_iter_progress': False, 'load_checkpoint': False, 'checkpoint_time_idx': 0, 'save_checkpoints': False, 'checkpoint_interval': 100, 'use_wandb': False, 'wandb': {'entity': 'theairlab', 'project': 'SplaTAM', 'group': 'Replica', 'name': 'room0_0', 'save_qual': False, 'eval_save_qual': True}, 'data': {'basedir': '/home/tahiti/SplaTAM/data/Replica', 'gradslam_data_cfg': '/home/tahiti/SplaTAM/configs/data/replica.yaml', 'sequence': 'room0', 'desired_image_height': 680, 'desired_image_width': 1200, 'tracking_image_height': 680, 'tracking_image_width': 1200, 'densification_image_height': 340, 'densification_image_width': 600, 'start': 0, 'end': -1, 'stride': 2, 'num_frames': -1}, 'tracking': {'use_gt_poses': False, 'forward_prop': True, 'num_iters': 10, 'use_sil_for_loss': True, 'sil_thres': 0.99, 'use_l1': True, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0, 'rgb_colors': 0.0, 'unnorm_rotations': 0.0, 'logit_opacities': 0.0, 'log_scales': 0.0, 'cam_unnorm_rots': 0.0004, 'cam_trans': 0.002}, 'use_depth_loss_thres': False, 'visualize_tracking_loss': False}, 'mapping': {'num_iters': 10, 'add_new_gaussians': True, 'sil_thres': 0.5, 'use_l1': True, 'use_sil_for_loss': False, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0001, 'rgb_colors': 0.0025, 'unnorm_rotations': 0.001, 'logit_opacities': 0.05, 'log_scales': 0.001, 'cam_unnorm_rots': 0.0, 'cam_trans': 0.0}, 'prune_gaussians': True, 'pruning_dict': {'start_after': 0, 'remove_big_after': 0, 'stop_after': 10, 'prune_every': 10, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities': False, 'reset_opacities_every': 500}, 'use_gaussian_splatting_densification': False, 'densify_dict': {'start_after': 500, 'remove_big_after': 3000, 'stop_after': 5000, 'densify_every': 100, 'grad_thresh': 0.0002, 'num_to_split_into': 2, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities_every': 3000}}, 'viz': {'render_mode': 'color', 'offset_first_viz_cam': True, 'show_sil': False, 'visualize_cams': True, 'viz_w': 600, 'viz_h': 340, 'viz_near': 0.01, 'viz_far': 100.0, 'view_scale': 2, 'viz_fps': 5, 'enter_interactive_post_online': True}, 'splatguard': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy': 'asoc', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'asoc': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'guard': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'splatguard_policy': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'experiment': {'seed': 43}}
+Loading Dataset ...
+  0%|          | 0/1000 [00:00<?, ?it/s]
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0][A
+Tracking Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  2.51it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0][ATracking Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  2.51it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0]
+
+Selected Keyframes at Frame 0: [0]
+
+Mapping Time Step: 0:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 0:  10%|█         | 1/10 [00:02<00:25,  2.86s/it][A
+Mapping Time Step: 0:  20%|██        | 2/10 [00:03<00:12,  1.62s/it][A
+Mapping Time Step: 0:  30%|███       | 3/10 [00:03<00:06,  1.01it/s][A
+Mapping Time Step: 0:  40%|████      | 4/10 [00:04<00:04,  1.27it/s][A
+Mapping Time Step: 0:  50%|█████     | 5/10 [00:04<00:03,  1.57it/s][A
+Mapping Time Step: 0:  60%|██████    | 6/10 [00:05<00:02,  1.85it/s][A
+Mapping Time Step: 0:  70%|███████   | 7/10 [00:05<00:01,  1.89it/s][A
+Mapping Time Step: 0:  80%|████████  | 8/10 [00:05<00:01,  2.00it/s][A
+Mapping Time Step: 0:  90%|█████████ | 9/10 [00:06<00:00,  1.96it/s][A
+Mapping Time Step: 0: 100%|██████████| 10/10 [00:07<00:00,  2.00it/s][AMapping Time Step: 0: 100%|██████████| 10/10 [00:07<00:00,  1.43it/s]
+
+Mapping Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+Mapping Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 0 | Frame 0 | PSNR: 29.85994 | Depth RMSE: 0.06496312 | L1=0.06496312][A
+Mapping Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  3.95it/s, Time-Step: 0 | Frame 0 | PSNR: 29.85994 | Depth RMSE: 0.06496312 | L1=0.06496312][AMapping Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  3.94it/s, Time-Step: 0 | Frame 0 | PSNR: 29.85994 | Depth RMSE: 0.06496312 | L1=0.06496312]
+  0%|          | 1/1000 [00:14<3:59:45, 14.40s/it]
+Tracking Time Step: 1:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 1:  10%|█         | 1/10 [00:01<00:13,  1.50s/it][A
+Tracking Time Step: 1:  20%|██        | 2/10 [00:02<00:08,  1.08s/it][A
+Tracking Time Step: 1:  30%|███       | 3/10 [00:03<00:06,  1.03it/s][A
+Tracking Time Step: 1:  40%|████      | 4/10 [00:03<00:04,  1.23it/s][A
+Tracking Time Step: 1:  50%|█████     | 5/10 [00:04<00:03,  1.27it/s][A
+Tracking Time Step: 1:  60%|██████    | 6/10 [00:05<00:02,  1.39it/s][A
+Tracking Time Step: 1:  70%|███████   | 7/10 [00:05<00:02,  1.31it/s][A
+Tracking Time Step: 1:  80%|████████  | 8/10 [00:06<00:01,  1.31it/s][A
+Tracking Time Step: 1:  90%|█████████ | 9/10 [00:07<00:00,  1.31it/s][A
+Tracking Time Step: 1: 100%|██████████| 10/10 [00:08<00:00,  1.31it/s][ATracking Time Step: 1: 100%|██████████| 10/10 [00:08<00:00,  1.22it/s]
+
+Selected Keyframes at Frame 1: [0, 1]
+
+Mapping Time Step: 1:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 1:  10%|█         | 1/10 [00:00<00:04,  1.98it/s][A
+Mapping Time Step: 1:  20%|██        | 2/10 [00:00<00:02,  2.80it/s][A
+Mapping Time Step: 1:  30%|███       | 3/10 [00:01<00:02,  2.87it/s][A
+Mapping Time Step: 1:  40%|████      | 4/10 [00:01<00:01,  3.02it/s][A
+Mapping Time Step: 1:  50%|█████     | 5/10 [00:01<00:01,  2.99it/s][A
+Mapping Time Step: 1:  60%|██████    | 6/10 [00:02<00:01,  2.85it/s][A
+Mapping Time Step: 1:  70%|███████   | 7/10 [00:02<00:01,  2.90it/s][A
+Mapping Time Step: 1:  80%|████████  | 8/10 [00:02<00:00,  2.72it/s][A
+Mapping Time Step: 1:  90%|█████████ | 9/10 [00:03<00:00,  2.51it/s][A
+Mapping Time Step: 1: 100%|██████████| 10/10 [00:03<00:00,  2.53it/s][AMapping Time Step: 1: 100%|██████████| 10/10 [00:03<00:00,  2.68it/s]
+  0%|          | 2/1000 [00:27<3:46:56, 13.64s/it]
+Tracking Time Step: 2:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 2:  10%|█         | 1/10 [00:00<00:08,  1.07it/s][A
+Tracking Time Step: 2:  20%|██        | 2/10 [00:01<00:06,  1.22it/s][A
+Tracking Time Step: 2:  30%|███       | 3/10 [00:02<00:05,  1.26it/s][A
+Tracking Time Step: 2:  40%|████      | 4/10 [00:03<00:04,  1.35it/s][A
+Tracking Time Step: 2:  50%|█████     | 5/10 [00:03<00:03,  1.33it/s][A
+Tracking Time Step: 2:  60%|██████    | 6/10 [00:04<00:02,  1.36it/s][A
+Tracking Time Step: 2:  70%|███████   | 7/10 [00:05<00:02,  1.36it/s][A
+Tracking Time Step: 2:  80%|████████  | 8/10 [00:06<00:01,  1.36it/s][A
+Tracking Time Step: 2:  90%|█████████ | 9/10 [00:06<00:00,  1.30it/s][A
+Tracking Time Step: 2: 100%|██████████| 10/10 [00:07<00:00,  1.29it/s][ATracking Time Step: 2: 100%|██████████| 10/10 [00:07<00:00,  1.30it/s]
+  0%|          | 3/1000 [00:35<3:05:44, 11.18s/it]
+Tracking Time Step: 3:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 3:  10%|█         | 1/10 [00:00<00:07,  1.14it/s][A
+Tracking Time Step: 3:  20%|██        | 2/10 [00:01<00:06,  1.14it/s][A
+Tracking Time Step: 3:  30%|███       | 3/10 [00:02<00:05,  1.20it/s][A
+Tracking Time Step: 3:  40%|████      | 4/10 [00:03<00:05,  1.19it/s][A
+Tracking Time Step: 3:  50%|█████     | 5/10 [00:04<00:03,  1.26it/s][A
+Tracking Time Step: 3:  60%|██████    | 6/10 [00:04<00:03,  1.26it/s][A
+Tracking Time Step: 3:  70%|███████   | 7/10 [00:05<00:02,  1.23it/s][A
+Tracking Time Step: 3:  80%|████████  | 8/10 [00:06<00:01,  1.24it/s][A
+Tracking Time Step: 3:  90%|█████████ | 9/10 [00:07<00:00,  1.24it/s][A
+Tracking Time Step: 3: 100%|██████████| 10/10 [00:08<00:00,  1.23it/s][ATracking Time Step: 3: 100%|██████████| 10/10 [00:08<00:00,  1.22it/s]
+
+Selected Keyframes at Frame 3: [0, 3]
+
+Mapping Time Step: 3:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 3:  10%|█         | 1/10 [00:00<00:04,  1.92it/s][A
+Mapping Time Step: 3:  20%|██        | 2/10 [00:00<00:03,  2.56it/s][A
+Mapping Time Step: 3:  30%|███       | 3/10 [00:01<00:02,  3.12it/s][A
+Mapping Time Step: 3:  40%|████      | 4/10 [00:01<00:01,  3.15it/s][A
+Mapping Time Step: 3:  50%|█████     | 5/10 [00:01<00:01,  3.01it/s][A
+Mapping Time Step: 3:  60%|██████    | 6/10 [00:02<00:01,  2.75it/s][A
+Mapping Time Step: 3:  70%|███████   | 7/10 [00:02<00:01,  2.60it/s][A
+Mapping Time Step: 3:  80%|████████  | 8/10 [00:02<00:00,  2.59it/s][A
+Mapping Time Step: 3:  90%|█████████ | 9/10 [00:03<00:00,  2.63it/s][A
+Mapping Time Step: 3: 100%|██████████| 10/10 [00:03<00:00,  2.56it/s][AMapping Time Step: 3: 100%|██████████| 10/10 [00:03<00:00,  2.66it/s]
+  0%|          | 4/1000 [00:49<3:19:41, 12.03s/it]
+Tracking Time Step: 4:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 4:  10%|█         | 1/10 [00:00<00:08,  1.10it/s][A
+Tracking Time Step: 4:  20%|██        | 2/10 [00:01<00:06,  1.31it/s][A
+Tracking Time Step: 4:  30%|███       | 3/10 [00:02<00:05,  1.38it/s][A
+Tracking Time Step: 4:  40%|████      | 4/10 [00:02<00:04,  1.44it/s][A
+Tracking Time Step: 4:  50%|█████     | 5/10 [00:03<00:03,  1.38it/s][A
+Tracking Time Step: 4:  60%|██████    | 6/10 [00:04<00:02,  1.51it/s][A
+Tracking Time Step: 4:  70%|███████   | 7/10 [00:04<00:01,  1.51it/s][A
+Tracking Time Step: 4:  80%|████████  | 8/10 [00:05<00:01,  1.44it/s][A
+Tracking Time Step: 4:  90%|█████████ | 9/10 [00:06<00:00,  1.43it/s][A
+Tracking Time Step: 4: 100%|██████████| 10/10 [00:07<00:00,  1.35it/s][ATracking Time Step: 4: 100%|██████████| 10/10 [00:07<00:00,  1.39it/s]
+  0%|          | 5/1000 [00:57<2:55:00, 10.55s/it]
+Tracking Time Step: 5:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 5:  10%|█         | 1/10 [00:01<00:09,  1.03s/it][A
+Tracking Time Step: 5:  20%|██        | 2/10 [00:02<00:08,  1.08s/it][A
+Tracking Time Step: 5:  30%|███       | 3/10 [00:02<00:06,  1.15it/s][A
+Tracking Time Step: 5:  40%|████      | 4/10 [00:03<00:04,  1.24it/s][A
+Tracking Time Step: 5:  50%|█████     | 5/10 [00:04<00:03,  1.28it/s][A
+Tracking Time Step: 5:  60%|██████    | 6/10 [00:04<00:02,  1.39it/s][A
+Tracking Time Step: 5:  70%|███████   | 7/10 [00:05<00:02,  1.36it/s][A
+Tracking Time Step: 5:  80%|████████  | 8/10 [00:06<00:01,  1.38it/s][A
+Tracking Time Step: 5:  90%|█████████ | 9/10 [00:07<00:00,  1.37it/s][A
+Tracking Time Step: 5: 100%|██████████| 10/10 [00:07<00:00,  1.38it/s][ATracking Time Step: 5: 100%|██████████| 10/10 [00:07<00:00,  1.29it/s]
+
+Selected Keyframes at Frame 5: [0, 5]
+
+Mapping Time Step: 5:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 5:  10%|█         | 1/10 [00:00<00:06,  1.37it/s][A
+Mapping Time Step: 5:  20%|██        | 2/10 [00:01<00:06,  1.24it/s][A
+Mapping Time Step: 5:  30%|███       | 3/10 [00:02<00:04,  1.59it/s][A
+Mapping Time Step: 5:  40%|████      | 4/10 [00:02<00:03,  1.86it/s][A
+Mapping Time Step: 5:  50%|█████     | 5/10 [00:02<00:02,  2.14it/s][A
+Mapping Time Step: 5:  60%|██████    | 6/10 [00:03<00:01,  2.29it/s][A
+Mapping Time Step: 5:  70%|███████   | 7/10 [00:03<00:01,  2.36it/s][A
+Mapping Time Step: 5:  80%|████████  | 8/10 [00:03<00:00,  2.34it/s][A
+Mapping Time Step: 5:  90%|█████████ | 9/10 [00:04<00:00,  2.31it/s][A
+Mapping Time Step: 5: 100%|██████████| 10/10 [00:04<00:00,  2.28it/s][AMapping Time Step: 5: 100%|██████████| 10/10 [00:04<00:00,  2.06it/s]
+  1%|          | 6/1000 [01:11<3:14:18, 11.73s/it]
+Tracking Time Step: 6:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 6:  10%|█         | 1/10 [00:00<00:08,  1.02it/s][A
+Tracking Time Step: 6:  20%|██        | 2/10 [00:02<00:09,  1.18s/it][A
+Tracking Time Step: 6:  30%|███       | 3/10 [00:03<00:07,  1.04s/it][A
+Tracking Time Step: 6:  40%|████      | 4/10 [00:04<00:05,  1.00it/s][A
+Tracking Time Step: 6:  50%|█████     | 5/10 [00:04<00:04,  1.08it/s][A
+Tracking Time Step: 6:  60%|██████    | 6/10 [00:05<00:03,  1.07it/s][A
+Tracking Time Step: 6:  70%|███████   | 7/10 [00:06<00:02,  1.11it/s][A
+Tracking Time Step: 6:  80%|████████  | 8/10 [00:07<00:01,  1.10it/s][A
+Tracking Time Step: 6:  90%|█████████ | 9/10 [00:08<00:00,  1.05it/s][A
+Tracking Time Step: 6: 100%|██████████| 10/10 [00:09<00:00,  1.01it/s][ATracking Time Step: 6: 100%|██████████| 10/10 [00:09<00:00,  1.03it/s]
+  1%|          | 7/1000 [01:21<3:06:45, 11.28s/it]
+Tracking Time Step: 7:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 7:  10%|█         | 1/10 [00:00<00:07,  1.13it/s][A
+Tracking Time Step: 7:  20%|██        | 2/10 [00:01<00:06,  1.16it/s][A
+Tracking Time Step: 7:  30%|███       | 3/10 [00:02<00:05,  1.34it/s][A
+Tracking Time Step: 7:  40%|████      | 4/10 [00:02<00:03,  1.59it/s][A
+Tracking Time Step: 7:  50%|█████     | 5/10 [00:03<00:02,  1.82it/s][A
+Tracking Time Step: 7:  60%|██████    | 6/10 [00:03<00:02,  1.98it/s][A
+Tracking Time Step: 7:  70%|███████   | 7/10 [00:04<00:01,  1.87it/s][A
+Tracking Time Step: 7:  80%|████████  | 8/10 [00:04<00:01,  1.69it/s][A
+Tracking Time Step: 7:  90%|█████████ | 9/10 [00:05<00:00,  1.48it/s][A
+Tracking Time Step: 7: 100%|██████████| 10/10 [00:06<00:00,  1.41it/s][ATracking Time Step: 7: 100%|██████████| 10/10 [00:06<00:00,  1.52it/s]
+
+Selected Keyframes at Frame 7: [0, 7]
+
+Mapping Time Step: 7:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 7:  10%|█         | 1/10 [00:00<00:03,  2.57it/s][A
+Mapping Time Step: 7:  20%|██        | 2/10 [00:00<00:02,  3.43it/s][A
+Mapping Time Step: 7:  30%|███       | 3/10 [00:00<00:01,  3.53it/s][A
+Mapping Time Step: 7:  40%|████      | 4/10 [00:01<00:01,  3.59it/s][A
+Mapping Time Step: 7:  50%|█████     | 5/10 [00:01<00:01,  3.49it/s][A
+Mapping Time Step: 7:  60%|██████    | 6/10 [00:01<00:01,  3.54it/s][A
+Mapping Time Step: 7:  70%|███████   | 7/10 [00:01<00:00,  3.61it/s][A
+Mapping Time Step: 7:  80%|████████  | 8/10 [00:02<00:00,  3.59it/s][A
+Mapping Time Step: 7:  90%|█████████ | 9/10 [00:02<00:00,  3.71it/s][A
+Mapping Time Step: 7: 100%|██████████| 10/10 [00:02<00:00,  3.34it/s][AMapping Time Step: 7: 100%|██████████| 10/10 [00:02<00:00,  3.45it/s]
+  1%|          | 8/1000 [01:32<3:03:38, 11.11s/it]
+Tracking Time Step: 8:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 8:  10%|█         | 1/10 [00:00<00:07,  1.23it/s][A
+Tracking Time Step: 8:  20%|██        | 2/10 [00:01<00:05,  1.42it/s][A
+Tracking Time Step: 8:  30%|███       | 3/10 [00:02<00:05,  1.20it/s][A
+Tracking Time Step: 8:  40%|████      | 4/10 [00:03<00:05,  1.19it/s][A
+Tracking Time Step: 8:  50%|█████     | 5/10 [00:04<00:04,  1.20it/s][A
+Tracking Time Step: 8:  60%|██████    | 6/10 [00:04<00:03,  1.25it/s][A
+Tracking Time Step: 8:  70%|███████   | 7/10 [00:05<00:02,  1.39it/s][A
+Tracking Time Step: 8:  80%|████████  | 8/10 [00:06<00:01,  1.38it/s][A
+Tracking Time Step: 8:  90%|█████████ | 9/10 [00:06<00:00,  1.42it/s][A
+Tracking Time Step: 8: 100%|██████████| 10/10 [00:07<00:00,  1.38it/s][ATracking Time Step: 8: 100%|██████████| 10/10 [00:07<00:00,  1.32it/s]
+  1%|          | 9/1000 [01:40<2:47:52, 10.16s/it]
+Tracking Time Step: 9:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 9:  10%|█         | 1/10 [00:00<00:06,  1.39it/s][A
+Tracking Time Step: 9:  20%|██        | 2/10 [00:01<00:05,  1.56it/s][A
+Tracking Time Step: 9:  30%|███       | 3/10 [00:02<00:04,  1.46it/s][A
+Tracking Time Step: 9:  40%|████      | 4/10 [00:02<00:03,  1.53it/s][A
+Tracking Time Step: 9:  50%|█████     | 5/10 [00:03<00:03,  1.61it/s][A
+Tracking Time Step: 9:  60%|██████    | 6/10 [00:03<00:02,  1.61it/s][A
+Tracking Time Step: 9:  70%|███████   | 7/10 [00:04<00:01,  1.60it/s][A
+Tracking Time Step: 9:  80%|████████  | 8/10 [00:05<00:01,  1.56it/s][A
+Tracking Time Step: 9:  90%|█████████ | 9/10 [00:05<00:00,  1.44it/s][A
+Tracking Time Step: 9: 100%|██████████| 10/10 [00:06<00:00,  1.42it/s][ATracking Time Step: 9: 100%|██████████| 10/10 [00:06<00:00,  1.50it/s]
+
+Selected Keyframes at Frame 9: [0, 9]
+
+Mapping Time Step: 9:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 9:  10%|█         | 1/10 [00:00<00:03,  2.47it/s][A
+Mapping Time Step: 9:  20%|██        | 2/10 [00:00<00:02,  2.97it/s][A
+Mapping Time Step: 9:  30%|███       | 3/10 [00:01<00:02,  3.06it/s][A
+Mapping Time Step: 9:  40%|████      | 4/10 [00:01<00:01,  3.01it/s][A
+Mapping Time Step: 9:  50%|█████     | 5/10 [00:01<00:01,  3.25it/s][A
+Mapping Time Step: 9:  60%|██████    | 6/10 [00:01<00:01,  3.36it/s][A
+Mapping Time Step: 9:  70%|███████   | 7/10 [00:02<00:00,  3.19it/s][A
+Mapping Time Step: 9:  80%|████████  | 8/10 [00:02<00:00,  3.00it/s][A
+Mapping Time Step: 9:  90%|█████████ | 9/10 [00:02<00:00,  3.17it/s][A
+Mapping Time Step: 9: 100%|██████████| 10/10 [00:03<00:00,  3.18it/s][AMapping Time Step: 9: 100%|██████████| 10/10 [00:03<00:00,  3.12it/s]
+  1%|          | 10/1000 [01:51<2:52:10, 10.43s/it]
+Tracking Time Step: 10:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 10:  10%|█         | 1/10 [00:00<00:05,  1.58it/s][A
+Tracking Time Step: 10:  20%|██        | 2/10 [00:01<00:04,  1.77it/s][A
+Tracking Time Step: 10:  30%|███       | 3/10 [00:01<00:04,  1.56it/s][A
+Tracking Time Step: 10:  40%|████      | 4/10 [00:02<00:04,  1.35it/s][A
+Tracking Time Step: 10:  50%|█████     | 5/10 [00:03<00:03,  1.33it/s][A
+Tracking Time Step: 10:  60%|██████    | 6/10 [00:04<00:03,  1.31it/s][A
+Tracking Time Step: 10:  70%|███████   | 7/10 [00:04<00:02,  1.44it/s][A
+Tracking Time Step: 10:  80%|████████  | 8/10 [00:05<00:01,  1.50it/s][A
+Tracking Time Step: 10:  90%|█████████ | 9/10 [00:06<00:00,  1.51it/s][A
+Tracking Time Step: 10: 100%|██████████| 10/10 [00:06<00:00,  1.51it/s][ATracking Time Step: 10: 100%|██████████| 10/10 [00:06<00:00,  1.47it/s]
+  1%|          | 11/1000 [01:58<2:35:57,  9.46s/it]
+Tracking Time Step: 11:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 11:  10%|█         | 1/10 [00:00<00:06,  1.48it/s][A
+Tracking Time Step: 11:  20%|██        | 2/10 [00:01<00:05,  1.57it/s][A
+Tracking Time Step: 11:  30%|███       | 3/10 [00:02<00:05,  1.39it/s][A
+Tracking Time Step: 11:  40%|████      | 4/10 [00:02<00:04,  1.44it/s][A
+Tracking Time Step: 11:  50%|█████     | 5/10 [00:03<00:03,  1.43it/s][A
+Tracking Time Step: 11:  60%|██████    | 6/10 [00:04<00:02,  1.52it/s][A
+Tracking Time Step: 11:  70%|███████   | 7/10 [00:04<00:01,  1.56it/s][A
+Tracking Time Step: 11:  80%|████████  | 8/10 [00:05<00:01,  1.55it/s][A
+Tracking Time Step: 11:  90%|█████████ | 9/10 [00:05<00:00,  1.53it/s][A
+Tracking Time Step: 11: 100%|██████████| 10/10 [00:06<00:00,  1.43it/s][ATracking Time Step: 11: 100%|██████████| 10/10 [00:06<00:00,  1.48it/s]
+
+Selected Keyframes at Frame 11: [0, 9, 11]
+
+Mapping Time Step: 11:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 11:  10%|█         | 1/10 [00:00<00:04,  1.97it/s][A
+Mapping Time Step: 11:  20%|██        | 2/10 [00:00<00:02,  2.76it/s][A
+Mapping Time Step: 11:  30%|███       | 3/10 [00:01<00:02,  3.06it/s][A
+Mapping Time Step: 11:  40%|████      | 4/10 [00:01<00:01,  3.20it/s][A
+Mapping Time Step: 11:  50%|█████     | 5/10 [00:01<00:01,  3.45it/s][A
+Mapping Time Step: 11:  60%|██████    | 6/10 [00:01<00:01,  3.34it/s][A
+Mapping Time Step: 11:  70%|███████   | 7/10 [00:02<00:00,  3.32it/s][A
+Mapping Time Step: 11:  80%|████████  | 8/10 [00:02<00:00,  3.13it/s][A
+Mapping Time Step: 11:  90%|█████████ | 9/10 [00:02<00:00,  3.25it/s][A
+Mapping Time Step: 11: 100%|██████████| 10/10 [00:03<00:00,  3.01it/s][AMapping Time Step: 11: 100%|██████████| 10/10 [00:03<00:00,  3.08it/s]
+  1%|          | 12/1000 [02:09<2:45:31, 10.05s/it]
+Tracking Time Step: 12:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 12:  10%|█         | 1/10 [00:01<00:10,  1.11s/it][A
+Tracking Time Step: 12:  20%|██        | 2/10 [00:01<00:06,  1.17it/s][A
+Tracking Time Step: 12:  30%|███       | 3/10 [00:02<00:04,  1.55it/s][A
+Tracking Time Step: 12:  40%|████      | 4/10 [00:03<00:04,  1.24it/s][A
+Tracking Time Step: 12:  50%|█████     | 5/10 [00:04<00:04,  1.18it/s][A
+Tracking Time Step: 12:  60%|██████    | 6/10 [00:04<00:03,  1.19it/s][A
+Tracking Time Step: 12:  70%|███████   | 7/10 [00:05<00:02,  1.23it/s][A
+Tracking Time Step: 12:  80%|████████  | 8/10 [00:06<00:01,  1.40it/s][A
+Tracking Time Step: 12:  90%|█████████ | 9/10 [00:07<00:00,  1.35it/s][A
+Tracking Time Step: 12: 100%|██████████| 10/10 [00:07<00:00,  1.34it/s][ATracking Time Step: 12: 100%|██████████| 10/10 [00:07<00:00,  1.28it/s]
+  1%|▏         | 13/1000 [02:18<2:37:04,  9.55s/it]
+Tracking Time Step: 13:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 13:  10%|█         | 1/10 [00:01<00:08,  1.00it/s][A
+Tracking Time Step: 13:  20%|██        | 2/10 [00:01<00:06,  1.14it/s][A
+Tracking Time Step: 13:  30%|███       | 3/10 [00:02<00:06,  1.13it/s][A
+Tracking Time Step: 13:  40%|████      | 4/10 [00:03<00:05,  1.10it/s][A
+Tracking Time Step: 13:  50%|█████     | 5/10 [00:04<00:04,  1.16it/s][A
+Tracking Time Step: 13:  60%|██████    | 6/10 [00:04<00:02,  1.34it/s][A
+Tracking Time Step: 13:  70%|███████   | 7/10 [00:05<00:01,  1.51it/s][A
+Tracking Time Step: 13:  80%|████████  | 8/10 [00:06<00:01,  1.46it/s][A
+Tracking Time Step: 13:  90%|█████████ | 9/10 [00:06<00:00,  1.68it/s][A
+Tracking Time Step: 13: 100%|██████████| 10/10 [00:07<00:00,  1.50it/s][ATracking Time Step: 13: 100%|██████████| 10/10 [00:07<00:00,  1.36it/s]
+
+Selected Keyframes at Frame 13: [0, 9, 13]
+
+Mapping Time Step: 13:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 13:  10%|█         | 1/10 [00:00<00:07,  1.22it/s][A
+Mapping Time Step: 13:  20%|██        | 2/10 [00:01<00:04,  1.79it/s][A
+Mapping Time Step: 13:  30%|███       | 3/10 [00:01<00:04,  1.70it/s][A
+Mapping Time Step: 13:  40%|████      | 4/10 [00:02<00:03,  1.90it/s][A
+Mapping Time Step: 13:  50%|█████     | 5/10 [00:02<00:02,  2.14it/s][A
+Mapping Time Step: 13:  60%|██████    | 6/10 [00:03<00:01,  2.26it/s][A
+Mapping Time Step: 13:  70%|███████   | 7/10 [00:03<00:01,  2.23it/s][A
+Mapping Time Step: 13:  80%|████████  | 8/10 [00:03<00:00,  2.26it/s][A
+Mapping Time Step: 13:  90%|█████████ | 9/10 [00:04<00:00,  2.24it/s][A
+Mapping Time Step: 13: 100%|██████████| 10/10 [00:04<00:00,  2.27it/s][AMapping Time Step: 13: 100%|██████████| 10/10 [00:04<00:00,  2.09it/s]
+  1%|▏         | 14/1000 [02:32<2:57:35, 10.81s/it]
+Tracking Time Step: 14:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 14:  10%|█         | 1/10 [00:00<00:07,  1.14it/s][A
+Tracking Time Step: 14:  20%|██        | 2/10 [00:01<00:06,  1.27it/s][A
+Tracking Time Step: 14:  30%|███       | 3/10 [00:02<00:05,  1.28it/s][A
+Tracking Time Step: 14:  40%|████      | 4/10 [00:03<00:04,  1.33it/s][A
+Tracking Time Step: 14:  50%|█████     | 5/10 [00:04<00:04,  1.19it/s][A
+Tracking Time Step: 14:  60%|██████    | 6/10 [00:04<00:03,  1.19it/s][A
+Tracking Time Step: 14:  70%|███████   | 7/10 [00:05<00:02,  1.12it/s][A
+Tracking Time Step: 14:  80%|████████  | 8/10 [00:06<00:01,  1.06it/s][A
+Tracking Time Step: 14:  90%|█████████ | 9/10 [00:07<00:00,  1.13it/s][A
+Tracking Time Step: 14: 100%|██████████| 10/10 [00:08<00:00,  1.10it/s][ATracking Time Step: 14: 100%|██████████| 10/10 [00:08<00:00,  1.15it/s]
+  2%|▏         | 15/1000 [02:41<2:50:09, 10.36s/it]
+Tracking Time Step: 15:   0%|          | 0/10 [00:00<?, ?it/s][A
+Tracking Time Step: 15:  10%|█         | 1/10 [00:01<00:12,  1.41s/it][A
+Tracking Time Step: 15:  20%|██        | 2/10 [00:02<00:08,  1.07s/it][A
+Tracking Time Step: 15:  30%|███       | 3/10 [00:03<00:06,  1.00it/s][A
+Tracking Time Step: 15:  40%|████      | 4/10 [00:04<00:06,  1.12s/it][A
+Tracking Time Step: 15:  50%|█████     | 5/10 [00:05<00:05,  1.13s/it][A
+Tracking Time Step: 15:  60%|██████    | 6/10 [00:06<00:04,  1.11s/it][A
+Tracking Time Step: 15:  70%|███████   | 7/10 [00:07<00:03,  1.05s/it][A
+Tracking Time Step: 15:  80%|████████  | 8/10 [00:08<00:02,  1.01s/it][A
+Tracking Time Step: 15:  90%|█████████ | 9/10 [00:09<00:00,  1.04it/s][A
+Tracking Time Step: 15: 100%|██████████| 10/10 [00:10<00:00,  1.03it/s][ATracking Time Step: 15: 100%|██████████| 10/10 [00:10<00:00,  1.04s/it]
+
+Selected Keyframes at Frame 15: [0, 9, 15]
+
+Mapping Time Step: 15:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 15:  10%|█         | 1/10 [00:01<00:11,  1.24s/it][A  2%|▏         | 15/1000 [02:54<3:11:23, 11.66s/it]
+Traceback (most recent call last):
+  File "/home/tahiti/SplaTAM/scripts/splatguard_slam.py", line 1128, in <module>
+    rgbd_slam(experiment.config)
+  File "/home/tahiti/SplaTAM/scripts/splatguard_slam.py", line 943, in rgbd_slam
+    loss, variables, losses = get_loss(params, iter_data, variables, iter_time_idx, config['mapping']['loss_weights'],
+  File "/home/tahiti/SplaTAM/scripts/splatguard_slam.py", line 259, in get_loss
+    depth_sil, _, _, = Renderer(raster_settings=curr_data['cam'])(**depth_sil_rendervar)
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/diff_gaussian_rasterization/__init__.py", line 186, in forward
+    return rasterize_gaussians(
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/diff_gaussian_rasterization/__init__.py", line 28, in rasterize_gaussians
+    return _RasterizeGaussians.apply(
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/torch/autograd/function.py", line 598, in apply
+    return super().apply(*args, **kwargs)  # type: ignore[misc]
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/diff_gaussian_rasterization/__init__.py", line 79, in forward
+    num_rendered, color, radii, geomBuffer, binningBuffer, imgBuffer, depth = _C.rasterize_gaussians(*args)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 28.00 MiB. GPU 
+Mapping Time Step: 15:  10%|█         | 1/10 [00:02<00:21,  2.39s/it]
+
+[DONE] status=oom_requeue rc=1 elapsed_sec=208.277 note=retry_2_of_3
+
+========================================================================================================================
+RUN_ID=phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43
+GPU=0
+CONFIG=/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/configs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.py
+OUTPUT_DIR=/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43
+CMD=/home/tahiti/SplaTAM/.conda_splatguard/bin/python scripts/splatguard_slam.py /home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/configs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.py
+========================================================================================================================
+System Paths:
+/home/tahiti/SplaTAM
+/home/tahiti/SplaTAM/scripts
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python310.zip
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/lib-dynload
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages
+Seed set to: 43 (type: <class 'int'>)
+Loaded Config:
+{'workdir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d', 'run_name': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'seed': 43, 'primary_device': 'cuda:0', 'map_every': 2, 'keyframe_every': 10, 'mapping_window_size': 24, 'report_global_progress_every': 100000, 'eval_every': 100, 'scene_radius_depth_ratio': 3, 'mean_sq_dist_method': 'projective', 'gaussian_distribution': 'isotropic', 'report_iter_progress': False, 'load_checkpoint': False, 'checkpoint_time_idx': 0, 'save_checkpoints': False, 'checkpoint_interval': 100, 'use_wandb': False, 'wandb': {'entity': 'theairlab', 'project': 'SplaTAM', 'group': 'Replica', 'name': 'room0_0', 'save_qual': False, 'eval_save_qual': True}, 'data': {'basedir': '/home/tahiti/SplaTAM/data/Replica', 'gradslam_data_cfg': '/home/tahiti/SplaTAM/configs/data/replica.yaml', 'sequence': 'room0', 'desired_image_height': 680, 'desired_image_width': 1200, 'tracking_image_height': 680, 'tracking_image_width': 1200, 'densification_image_height': 340, 'densification_image_width': 600, 'start': 0, 'end': -1, 'stride': 2, 'num_frames': -1}, 'tracking': {'use_gt_poses': False, 'forward_prop': True, 'num_iters': 10, 'use_sil_for_loss': True, 'sil_thres': 0.99, 'use_l1': True, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0, 'rgb_colors': 0.0, 'unnorm_rotations': 0.0, 'logit_opacities': 0.0, 'log_scales': 0.0, 'cam_unnorm_rots': 0.0004, 'cam_trans': 0.002}, 'use_depth_loss_thres': False, 'visualize_tracking_loss': False}, 'mapping': {'num_iters': 10, 'add_new_gaussians': True, 'sil_thres': 0.5, 'use_l1': True, 'use_sil_for_loss': False, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0001, 'rgb_colors': 0.0025, 'unnorm_rotations': 0.001, 'logit_opacities': 0.05, 'log_scales': 0.001, 'cam_unnorm_rots': 0.0, 'cam_trans': 0.0}, 'prune_gaussians': True, 'pruning_dict': {'start_after': 0, 'remove_big_after': 0, 'stop_after': 10, 'prune_every': 10, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities': False, 'reset_opacities_every': 500}, 'use_gaussian_splatting_densification': False, 'densify_dict': {'start_after': 500, 'remove_big_after': 3000, 'stop_after': 5000, 'densify_every': 100, 'grad_thresh': 0.0002, 'num_to_split_into': 2, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities_every': 3000}}, 'viz': {'render_mode': 'color', 'offset_first_viz_cam': True, 'show_sil': False, 'visualize_cams': True, 'viz_w': 600, 'viz_h': 340, 'viz_near': 0.01, 'viz_far': 100.0, 'view_scale': 2, 'viz_fps': 5, 'enter_interactive_post_online': True}, 'splatguard': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy': 'asoc', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'asoc': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'guard': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'splatguard_policy': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'experiment': {'seed': 43}}
+Loading Dataset ...
+  0%|          | 0/1000 [00:00<?, ?it/s]
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0][A
+Tracking Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  1.14it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0][ATracking Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  1.14it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0]
+
+Selected Keyframes at Frame 0: [0]
+
+Mapping Time Step: 0:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 0:  10%|█         | 1/10 [00:01<00:17,  1.95s/it][A  0%|          | 0/1000 [00:09<?, ?it/s]
+Traceback (most recent call last):
+  File "/home/tahiti/SplaTAM/scripts/splatguard_slam.py", line 1128, in <module>
+    rgbd_slam(experiment.config)
+  File "/home/tahiti/SplaTAM/scripts/splatguard_slam.py", line 943, in rgbd_slam
+    loss, variables, losses = get_loss(params, iter_data, variables, iter_time_idx, config['mapping']['loss_weights'],
+  File "/home/tahiti/SplaTAM/scripts/splatguard_slam.py", line 296, in get_loss
+    losses['im'] = 0.8 * l1_loss_v1(im, curr_data['im']) + 0.2 * (1.0 - calc_ssim(im, curr_data['im']))
+  File "/home/tahiti/SplaTAM/utils/slam_external.py", line 74, in calc_ssim
+    return _ssim(img1, img2, window, window_size, channel, size_average)
+  File "/home/tahiti/SplaTAM/utils/slam_external.py", line 86, in _ssim
+    sigma2_sq = func.conv2d(img2 * img2, window, padding=window_size // 2, groups=channel) - mu2_sq
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 
+Mapping Time Step: 0:  10%|█         | 1/10 [00:02<00:25,  2.83s/it]
+
+[DONE] status=oom_requeue rc=1 elapsed_sec=38.520 note=retry_3_of_3
+
+========================================================================================================================
+RUN_ID=phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43
+GPU=0
+CONFIG=/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/configs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.py
+OUTPUT_DIR=/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43
+CMD=/home/tahiti/SplaTAM/.conda_splatguard/bin/python scripts/splatguard_slam.py /home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/configs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.py
+========================================================================================================================
+System Paths:
+/home/tahiti/SplaTAM
+/home/tahiti/SplaTAM/scripts
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python310.zip
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/lib-dynload
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages
+Seed set to: 43 (type: <class 'int'>)
+Loaded Config:
+{'workdir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d', 'run_name': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'seed': 43, 'primary_device': 'cuda:0', 'map_every': 2, 'keyframe_every': 10, 'mapping_window_size': 24, 'report_global_progress_every': 100000, 'eval_every': 100, 'scene_radius_depth_ratio': 3, 'mean_sq_dist_method': 'projective', 'gaussian_distribution': 'isotropic', 'report_iter_progress': False, 'load_checkpoint': False, 'checkpoint_time_idx': 0, 'save_checkpoints': False, 'checkpoint_interval': 100, 'use_wandb': False, 'wandb': {'entity': 'theairlab', 'project': 'SplaTAM', 'group': 'Replica', 'name': 'room0_0', 'save_qual': False, 'eval_save_qual': True}, 'data': {'basedir': '/home/tahiti/SplaTAM/data/Replica', 'gradslam_data_cfg': '/home/tahiti/SplaTAM/configs/data/replica.yaml', 'sequence': 'room0', 'desired_image_height': 680, 'desired_image_width': 1200, 'tracking_image_height': 680, 'tracking_image_width': 1200, 'densification_image_height': 340, 'densification_image_width': 600, 'start': 0, 'end': -1, 'stride': 2, 'num_frames': -1}, 'tracking': {'use_gt_poses': False, 'forward_prop': True, 'num_iters': 10, 'use_sil_for_loss': True, 'sil_thres': 0.99, 'use_l1': True, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0, 'rgb_colors': 0.0, 'unnorm_rotations': 0.0, 'logit_opacities': 0.0, 'log_scales': 0.0, 'cam_unnorm_rots': 0.0004, 'cam_trans': 0.002}, 'use_depth_loss_thres': False, 'visualize_tracking_loss': False}, 'mapping': {'num_iters': 10, 'add_new_gaussians': True, 'sil_thres': 0.5, 'use_l1': True, 'use_sil_for_loss': False, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0001, 'rgb_colors': 0.0025, 'unnorm_rotations': 0.001, 'logit_opacities': 0.05, 'log_scales': 0.001, 'cam_unnorm_rots': 0.0, 'cam_trans': 0.0}, 'prune_gaussians': True, 'pruning_dict': {'start_after': 0, 'remove_big_after': 0, 'stop_after': 10, 'prune_every': 10, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities': False, 'reset_opacities_every': 500}, 'use_gaussian_splatting_densification': False, 'densify_dict': {'start_after': 500, 'remove_big_after': 3000, 'stop_after': 5000, 'densify_every': 100, 'grad_thresh': 0.0002, 'num_to_split_into': 2, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities_every': 3000}}, 'viz': {'render_mode': 'color', 'offset_first_viz_cam': True, 'show_sil': False, 'visualize_cams': True, 'viz_w': 600, 'viz_h': 340, 'viz_near': 0.01, 'viz_far': 100.0, 'view_scale': 2, 'viz_fps': 5, 'enter_interactive_post_online': True}, 'splatguard': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy': 'asoc', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'asoc': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'guard': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'splatguard_policy': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'room0', 'split': 'train', 'corruption': 'depth_noise', 'severity': 2, 'corruption_seed': 42, 'run_id': 'phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43', 'policy_name': 'asoc_policy', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/policies/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.88611, 'tau_freeze': 0.454568, 'freeze_len': 3, 'n_extra': 16, 'extra_iters': 16, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_CLEAN_ACTIVE_20260806_074754/runs/phase_d/phaseD__cond03_Replica_room0_depth_noise_s2__min_cost__seed43'}, 'experiment': {'seed': 43}}
+Loading Dataset ...
+  0%|          | 0/1000 [00:00<?, ?it/s]
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:01<?, ?it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0][A
+Tracking Result Time Step: 0: 100%|██████████| 1/1 [00:01<00:00,  1.08s/it, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0][ATracking Result Time Step: 0: 100%|██████████| 1/1 [00:01<00:00,  1.08s/it, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0]
+
+Selected Keyframes at Frame 0: [0]
+
+Mapping Time Step: 0:   0%|          | 0/10 [00:00<?, ?it/s][A
+Mapping Time Step: 0:  10%|█         | 1/10 [00:01<00:16,  1.87s/it][A
+Mapping Time Step: 0:  20%|██        | 2/10 [00:03<00:13,  1.66s/it][A
+Mapping Time Step: 0:  30%|███       | 3/10 [00:03<00:07,  1.04s/it][A
+Mapping Time Step: 0:  40%|████      | 4/10 [00:04<00:05,  1.19it/s][A
+Mapping Time Step: 0:  50%|█████     | 5/10 [00:04<00:03,  1.44it/s][A
+Mapping Time Step: 0:  60%|██████    | 6/10 [00:05<00:02,  1.64it/s][A
+Mapping Time Step: 0:  70%|███████   | 7/10 [00:05<00:01,  1.74it/s][A
+Mapping Time Step: 0:  80%|████████  | 8/10 [00:06<00:01,  1.76it/s][A
+Mapping Time Step: 0:  90%|█████████ | 9/10 [00:06<00:00,  1.91it/s][A
+Mapping Time Step: 0: 100%|██████████| 10/10 [00:07<00:00,  1.91it/s][AMapping Time Step: 0: 100%|██████████| 10/10 [00:07<00:00,  1.41it/s]
+
+Mapping Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+Mapping Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 0 | Frame 0 | PSNR: 29.85994 | Depth RMSE: 0.06496312 | L1=0.06496312][A
+Mapping Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  2.49it/s, Time-Step: 0 | Frame 0 | PSNR: 29.85994 | Depth RMSE: 0.06496312 | L1=0.06496312][AMapping Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00,  2.49it/s, Time-Step: 0 | Frame 0 | PSNR: 29.85994 | Depth RMSE: 0.06496312 | L1=0.06496312]
+  0%|          | 1/1000 [00:12<3:34:40, 12.89s/it]
+Tracking Time Step: 1:   0%|          | 0/10 [00:00<?, ?it/s][A  0%|          | 1/1000 [00:14<4:03:32, 14.63s/it]
+Traceback (most recent call last):
+  File "/home/tahiti/SplaTAM/scripts/splatguard_slam.py", line 1128, in <module>
+    rgbd_slam(experiment.config)
+  File "/home/tahiti/SplaTAM/scripts/splatguard_slam.py", line 729, in rgbd_slam
+    loss.backward()
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/torch/_tensor.py", line 525, in backward
+    torch.autograd.backward(
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/torch/autograd/__init__.py", line 267, in backward
+    _engine_run_backward(
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/torch/autograd/graph.py", line 744, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 56.00 MiB. GPU 
+Tracking Time Step: 1:   0%|          | 0/10 [00:01<?, ?it/s]
+
+[DONE] status=oom_failed rc=1 elapsed_sec=41.510 note=max_oom_retries_exceeded

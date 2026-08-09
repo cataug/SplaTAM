@@ -1,0 +1,2501 @@
+====================================================================================================
+RUN_ID=phaseB__cond00_Replica_office1_clean_s0__balanced_prior
+GPU=0
+OUT=/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FORCED_DIRECT_SMOKE_20260806_065106/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__balanced_prior
+CMD=/home/tahiti/SplaTAM/.conda_splatguard/bin/python scripts/splatguard_slam.py /home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FORCED_DIRECT_SMOKE_20260806_065106/configs/phase_b/phaseB__cond00_Replica_office1_clean_s0__balanced_prior.py
+====================================================================================================
+System Paths:
+/home/tahiti/SplaTAM
+/home/tahiti/SplaTAM/scripts
+/home/tahiti/SplaTAM
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python310.zip
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/lib-dynload
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages
+Seed set to: 42 (type: <class 'int'>)
+Loaded Config:
+{'workdir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FORCED_DIRECT_SMOKE_20260806_065106/runs/phase_b', 'run_name': 'phaseB__cond00_Replica_office1_clean_s0__balanced_prior', 'seed': 42, 'primary_device': 'cuda:0', 'map_every': 2, 'keyframe_every': 10, 'mapping_window_size': 24, 'report_global_progress_every': 10, 'eval_every': 20, 'scene_radius_depth_ratio': 3, 'mean_sq_dist_method': 'projective', 'gaussian_distribution': 'isotropic', 'report_iter_progress': False, 'load_checkpoint': False, 'checkpoint_time_idx': 0, 'save_checkpoints': False, 'checkpoint_interval': 100, 'use_wandb': False, 'wandb': {'entity': 'theairlab', 'project': 'SplaTAM', 'group': 'Replica', 'name': 'room0_0', 'save_qual': False, 'eval_save_qual': True}, 'data': {'basedir': '/home/tahiti/SplaTAM/data/Replica', 'gradslam_data_cfg': '/home/tahiti/SplaTAM/configs/data/replica.yaml', 'sequence': 'office1', 'desired_image_height': 680, 'desired_image_width': 1200, 'tracking_image_height': 680, 'tracking_image_width': 1200, 'densification_image_height': 340, 'densification_image_width': 600, 'start': 0, 'end': 80, 'stride': 1, 'num_frames': 80}, 'tracking': {'use_gt_poses': False, 'forward_prop': True, 'num_iters': 10, 'use_sil_for_loss': True, 'sil_thres': 0.99, 'use_l1': True, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0, 'rgb_colors': 0.0, 'unnorm_rotations': 0.0, 'logit_opacities': 0.0, 'log_scales': 0.0, 'cam_unnorm_rots': 0.0004, 'cam_trans': 0.002}, 'use_depth_loss_thres': False, 'visualize_tracking_loss': False}, 'mapping': {'num_iters': 10, 'add_new_gaussians': True, 'sil_thres': 0.5, 'use_l1': True, 'use_sil_for_loss': False, 'ignore_outlier_depth_loss': False, 'loss_weights': {'im': 0.5, 'depth': 1.0}, 'lrs': {'means3D': 0.0001, 'rgb_colors': 0.0025, 'unnorm_rotations': 0.001, 'logit_opacities': 0.05, 'log_scales': 0.001, 'cam_unnorm_rots': 0.0, 'cam_trans': 0.0}, 'prune_gaussians': True, 'pruning_dict': {'start_after': 0, 'remove_big_after': 0, 'stop_after': 10, 'prune_every': 10, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities': False, 'reset_opacities_every': 500}, 'use_gaussian_splatting_densification': False, 'densify_dict': {'start_after': 500, 'remove_big_after': 3000, 'stop_after': 5000, 'densify_every': 100, 'grad_thresh': 0.0002, 'num_to_split_into': 2, 'removal_opacity_threshold': 0.005, 'final_removal_opacity_threshold': 0.005, 'reset_opacities_every': 3000}}, 'viz': {'render_mode': 'color', 'offset_first_viz_cam': True, 'show_sil': False, 'visualize_cams': True, 'viz_w': 600, 'viz_h': 340, 'viz_near': 0.01, 'viz_far': 100.0, 'view_scale': 2, 'viz_fps': 5, 'enter_interactive_post_online': True}, 'splatguard': {'enabled': True, 'mode': 'policy', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__balanced_prior', 'policy_name': 'FORCED_REFINE_DIRECT', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.0, 'tau_freeze': 2.0, 'freeze_len': 1, 'n_extra': 4, 'extra_iters': 4, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FORCED_DIRECT_SMOKE_20260806_065106/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__balanced_prior'}, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__balanced_prior', 'policy': 'asoc', 'policy_name': 'FORCED_REFINE_DIRECT', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FORCED_DIRECT_SMOKE_20260806_065106/policies/phaseB__cond00_Replica_office1_clean_s0__balanced_prior.json', 'tau_refine': 0.632285, 'tau_freeze': 0.656445, 'freeze_len': 5, 'n_extra': 0, 'extra_iters': 0, 'asoc': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__balanced_prior', 'policy_name': 'balanced_prior', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FORCED_DIRECT_SMOKE_20260806_065106/policies/phaseB__cond00_Replica_office1_clean_s0__balanced_prior.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.632285, 'tau_freeze': 0.656445, 'freeze_len': 5, 'n_extra': 0, 'extra_iters': 0, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FORCED_DIRECT_SMOKE_20260806_065106/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__balanced_prior'}, 'guard': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__balanced_prior', 'policy_name': 'balanced_prior', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FORCED_DIRECT_SMOKE_20260806_065106/policies/phaseB__cond00_Replica_office1_clean_s0__balanced_prior.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.632285, 'tau_freeze': 0.656445, 'freeze_len': 5, 'n_extra': 0, 'extra_iters': 0, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FORCED_DIRECT_SMOKE_20260806_065106/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__balanced_prior'}, 'splatguard_policy': {'enabled': True, 'mode': 'collect', 'dataset': 'Replica', 'sequence': 'office1', 'split': 'test', 'corruption': 'clean', 'severity': 0, 'corruption_seed': 42, 'run_id': 'phaseB__cond00_Replica_office1_clean_s0__balanced_prior', 'policy_name': 'balanced_prior', 'model_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/models/tcn', 'policy_path': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FORCED_DIRECT_SMOKE_20260806_065106/policies/phaseB__cond00_Replica_office1_clean_s0__balanced_prior.json', 'device': 'cuda:0', 'window': 10, 'active': True, 'policy': 'asoc', 'tau_refine': 0.632285, 'tau_freeze': 0.656445, 'freeze_len': 5, 'n_extra': 0, 'extra_iters': 0, 'rollback_pose': True, 'output_dir': '/home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FORCED_DIRECT_SMOKE_20260806_065106/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__balanced_prior'}, 'experiment': {'seed': 42}}
+Loading Dataset ...
+
+  0%|          | 0/80 [00:00<?, ?it/s]
+
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0][A
+Tracking Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00, 34.46it/s, Time-Step: 0 | Rel Pose Error: 0.0 | Pose Error: 0.0 | ATE RMSE=0.0]
+
+Selected Keyframes at Frame 0: [0]
+
+
+Mapping Time Step: 0:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 0:  10%|█         | 1/10 [00:00<00:01,  5.31it/s][A
+
+Mapping Time Step: 0:  20%|██        | 2/10 [00:00<00:01,  7.26it/s][A
+
+Mapping Time Step: 0:  50%|█████     | 5/10 [00:00<00:00, 14.70it/s][A
+
+Mapping Time Step: 0:  80%|████████  | 8/10 [00:00<00:00, 17.80it/s][A
+Mapping Time Step: 0: 100%|██████████| 10/10 [00:00<00:00, 15.81it/s]
+
+
+Mapping Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 0:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 0 | Frame 0 | PSNR: 38.76791 | Depth RMSE: 0.01216171 | L1=0.01216171][A
+Mapping Result Time Step: 0: 100%|██████████| 1/1 [00:00<00:00, 27.22it/s, Time-Step: 0 | Frame 0 | PSNR: 38.76791 | Depth RMSE: 0.01216171 | L1=0.01216171]
+
+  1%|▏         | 1/80 [00:01<02:27,  1.87s/it]
+
+Tracking Time Step: 1:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 1:  20%|██        | 2/10 [00:00<00:00, 11.36it/s][A
+
+Tracking Time Step: 1:  40%|████      | 4/10 [00:00<00:00, 12.94it/s][A
+
+Tracking Time Step: 1:  60%|██████    | 6/10 [00:00<00:00, 13.80it/s][A
+
+Tracking Time Step: 1:  80%|████████  | 8/10 [00:00<00:00, 14.23it/s][A
+
+Tracking Time Step: 1: 100%|██████████| 10/10 [00:00<00:00, 14.34it/s][A
+Tracking Time Step: 1: 100%|██████████| 10/10 [00:00<00:00, 13.87it/s]
+
+
+SplatGuard Refine: 1:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 1:  50%|█████     | 2/4 [00:00<00:00, 12.98it/s][A
+
+SplatGuard Refine: 1: 100%|██████████| 4/4 [00:00<00:00, 14.09it/s][A
+SplatGuard Refine: 1: 100%|██████████| 4/4 [00:00<00:00, 13.89it/s]
+
+Selected Keyframes at Frame 1: [0, 1]
+
+
+Mapping Time Step: 1:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 1:  30%|███       | 3/10 [00:00<00:00, 22.14it/s][A
+
+Mapping Time Step: 1:  60%|██████    | 6/10 [00:00<00:00, 21.19it/s][A
+
+Mapping Time Step: 1:  90%|█████████ | 9/10 [00:00<00:00, 21.13it/s][A
+Mapping Time Step: 1: 100%|██████████| 10/10 [00:00<00:00, 21.62it/s]
+
+  2%|▎         | 2/80 [00:03<02:16,  1.75s/it]
+
+Tracking Time Step: 2:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 2:  20%|██        | 2/10 [00:00<00:00, 12.71it/s][A
+
+Tracking Time Step: 2:  40%|████      | 4/10 [00:00<00:00, 12.57it/s][A
+
+Tracking Time Step: 2:  60%|██████    | 6/10 [00:00<00:00, 12.32it/s][A
+
+Tracking Time Step: 2:  80%|████████  | 8/10 [00:00<00:00, 12.44it/s][A
+
+Tracking Time Step: 2: 100%|██████████| 10/10 [00:00<00:00, 12.66it/s][A
+Tracking Time Step: 2: 100%|██████████| 10/10 [00:00<00:00, 12.57it/s]
+
+
+SplatGuard Refine: 2:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 2:  50%|█████     | 2/4 [00:00<00:00, 12.52it/s][A
+
+SplatGuard Refine: 2: 100%|██████████| 4/4 [00:00<00:00, 12.72it/s][A
+SplatGuard Refine: 2: 100%|██████████| 4/4 [00:00<00:00, 12.68it/s]
+
+  4%|▍         | 3/80 [00:04<01:55,  1.50s/it]
+
+Tracking Time Step: 3:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 3:  20%|██        | 2/10 [00:00<00:00, 12.52it/s][A
+
+Tracking Time Step: 3:  40%|████      | 4/10 [00:00<00:00, 13.11it/s][A
+
+Tracking Time Step: 3:  60%|██████    | 6/10 [00:00<00:00, 13.12it/s][A
+
+Tracking Time Step: 3:  80%|████████  | 8/10 [00:00<00:00, 13.29it/s][A
+
+Tracking Time Step: 3: 100%|██████████| 10/10 [00:00<00:00, 12.99it/s][A
+Tracking Time Step: 3: 100%|██████████| 10/10 [00:00<00:00, 13.03it/s]
+
+
+SplatGuard Refine: 3:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 3:  50%|█████     | 2/4 [00:00<00:00, 13.21it/s][A
+
+SplatGuard Refine: 3: 100%|██████████| 4/4 [00:00<00:00, 12.73it/s][A
+SplatGuard Refine: 3: 100%|██████████| 4/4 [00:00<00:00, 12.78it/s]
+
+Selected Keyframes at Frame 3: [0, 3]
+
+
+Mapping Time Step: 3:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 3:  30%|███       | 3/10 [00:00<00:00, 21.04it/s][A
+
+Mapping Time Step: 3:  60%|██████    | 6/10 [00:00<00:00, 21.97it/s][A
+
+Mapping Time Step: 3:  90%|█████████ | 9/10 [00:00<00:00, 21.66it/s][A
+Mapping Time Step: 3: 100%|██████████| 10/10 [00:00<00:00, 21.43it/s]
+
+  5%|▌         | 4/80 [00:06<02:00,  1.59s/it]
+
+Tracking Time Step: 4:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 4:  20%|██        | 2/10 [00:00<00:00, 13.09it/s][A
+
+Tracking Time Step: 4:  40%|████      | 4/10 [00:00<00:00, 13.07it/s][A
+
+Tracking Time Step: 4:  60%|██████    | 6/10 [00:00<00:00, 13.09it/s][A
+
+Tracking Time Step: 4:  80%|████████  | 8/10 [00:00<00:00, 13.22it/s][A
+
+Tracking Time Step: 4: 100%|██████████| 10/10 [00:00<00:00, 12.90it/s][A
+Tracking Time Step: 4: 100%|██████████| 10/10 [00:00<00:00, 13.00it/s]
+
+
+SplatGuard Refine: 4:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 4:  50%|█████     | 2/4 [00:00<00:00, 12.49it/s][A
+
+SplatGuard Refine: 4: 100%|██████████| 4/4 [00:00<00:00, 12.94it/s][A
+SplatGuard Refine: 4: 100%|██████████| 4/4 [00:00<00:00, 12.86it/s]
+
+  6%|▋         | 5/80 [00:07<01:47,  1.44s/it]
+
+Tracking Time Step: 5:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 5:  20%|██        | 2/10 [00:00<00:00, 13.66it/s][A
+
+Tracking Time Step: 5:  40%|████      | 4/10 [00:00<00:00, 13.05it/s][A
+
+Tracking Time Step: 5:  60%|██████    | 6/10 [00:00<00:00, 13.60it/s][A
+
+Tracking Time Step: 5:  80%|████████  | 8/10 [00:00<00:00, 13.52it/s][A
+
+Tracking Time Step: 5: 100%|██████████| 10/10 [00:00<00:00, 13.34it/s][A
+Tracking Time Step: 5: 100%|██████████| 10/10 [00:00<00:00, 13.38it/s]
+
+
+SplatGuard Refine: 5:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 5:  50%|█████     | 2/4 [00:00<00:00, 12.42it/s][A
+
+SplatGuard Refine: 5: 100%|██████████| 4/4 [00:00<00:00, 12.63it/s][A
+SplatGuard Refine: 5: 100%|██████████| 4/4 [00:00<00:00, 12.59it/s]
+
+Selected Keyframes at Frame 5: [0, 5]
+
+
+Mapping Time Step: 5:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 5:  30%|███       | 3/10 [00:00<00:00, 21.71it/s][A
+
+Mapping Time Step: 5:  60%|██████    | 6/10 [00:00<00:00, 21.03it/s][A
+
+Mapping Time Step: 5:  90%|█████████ | 9/10 [00:00<00:00, 20.93it/s][A
+Mapping Time Step: 5: 100%|██████████| 10/10 [00:00<00:00, 21.42it/s]
+
+  8%|▊         | 6/80 [00:09<01:53,  1.54s/it]
+
+Tracking Time Step: 6:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 6:  20%|██        | 2/10 [00:00<00:00, 13.61it/s][A
+
+Tracking Time Step: 6:  40%|████      | 4/10 [00:00<00:00, 12.79it/s][A
+
+Tracking Time Step: 6:  60%|██████    | 6/10 [00:00<00:00, 12.74it/s][A
+
+Tracking Time Step: 6:  80%|████████  | 8/10 [00:00<00:00, 12.68it/s][A
+
+Tracking Time Step: 6: 100%|██████████| 10/10 [00:00<00:00, 12.74it/s][A
+Tracking Time Step: 6: 100%|██████████| 10/10 [00:00<00:00, 12.78it/s]
+
+
+SplatGuard Refine: 6:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 6:  50%|█████     | 2/4 [00:00<00:00, 12.83it/s][A
+
+SplatGuard Refine: 6: 100%|██████████| 4/4 [00:00<00:00, 13.24it/s][A
+SplatGuard Refine: 6: 100%|██████████| 4/4 [00:00<00:00, 13.16it/s]
+
+  9%|▉         | 7/80 [00:10<01:43,  1.42s/it]
+
+Tracking Time Step: 7:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 7:  20%|██        | 2/10 [00:00<00:00, 13.47it/s][A
+
+Tracking Time Step: 7:  40%|████      | 4/10 [00:00<00:00, 14.00it/s][A
+
+Tracking Time Step: 7:  60%|██████    | 6/10 [00:00<00:00, 13.71it/s][A
+
+Tracking Time Step: 7:  80%|████████  | 8/10 [00:00<00:00, 12.99it/s][A
+
+Tracking Time Step: 7: 100%|██████████| 10/10 [00:00<00:00, 12.95it/s][A
+Tracking Time Step: 7: 100%|██████████| 10/10 [00:00<00:00, 13.18it/s]
+
+
+SplatGuard Refine: 7:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 7:  50%|█████     | 2/4 [00:00<00:00, 13.39it/s][A
+
+SplatGuard Refine: 7: 100%|██████████| 4/4 [00:00<00:00, 13.03it/s][A
+SplatGuard Refine: 7: 100%|██████████| 4/4 [00:00<00:00, 13.06it/s]
+
+Selected Keyframes at Frame 7: [0, 7]
+
+
+Mapping Time Step: 7:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 7:  30%|███       | 3/10 [00:00<00:00, 23.16it/s][A
+
+Mapping Time Step: 7:  60%|██████    | 6/10 [00:00<00:00, 21.39it/s][A
+
+Mapping Time Step: 7:  90%|█████████ | 9/10 [00:00<00:00, 21.15it/s][A
+Mapping Time Step: 7: 100%|██████████| 10/10 [00:00<00:00, 21.40it/s]
+
+ 10%|█         | 8/80 [00:12<01:49,  1.52s/it]
+
+Tracking Time Step: 8:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 8:  20%|██        | 2/10 [00:00<00:00, 11.97it/s][A
+
+Tracking Time Step: 8:  40%|████      | 4/10 [00:00<00:00, 12.18it/s][A
+
+Tracking Time Step: 8:  60%|██████    | 6/10 [00:00<00:00, 12.32it/s][A
+
+Tracking Time Step: 8:  80%|████████  | 8/10 [00:00<00:00, 12.14it/s][A
+
+Tracking Time Step: 8: 100%|██████████| 10/10 [00:00<00:00, 12.24it/s][A
+Tracking Time Step: 8: 100%|██████████| 10/10 [00:00<00:00, 12.20it/s]
+
+
+SplatGuard Refine: 8:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 8:  50%|█████     | 2/4 [00:00<00:00, 12.86it/s][A
+
+SplatGuard Refine: 8: 100%|██████████| 4/4 [00:00<00:00, 12.62it/s][A
+SplatGuard Refine: 8: 100%|██████████| 4/4 [00:00<00:00, 12.64it/s]
+
+ 11%|█▏        | 9/80 [00:13<01:41,  1.42s/it]
+
+Tracking Time Step: 9:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 9:  20%|██        | 2/10 [00:00<00:00, 13.05it/s][A
+
+Tracking Time Step: 9:  40%|████      | 4/10 [00:00<00:00, 12.75it/s][A
+
+Tracking Time Step: 9:  60%|██████    | 6/10 [00:00<00:00, 12.64it/s][A
+
+Tracking Time Step: 9:  80%|████████  | 8/10 [00:00<00:00, 12.60it/s][A
+
+Tracking Time Step: 9: 100%|██████████| 10/10 [00:00<00:00, 12.37it/s][A
+Tracking Time Step: 9: 100%|██████████| 10/10 [00:00<00:00, 12.51it/s]
+
+
+SplatGuard Refine: 9:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 9:  50%|█████     | 2/4 [00:00<00:00, 12.43it/s][A
+
+SplatGuard Refine: 9: 100%|██████████| 4/4 [00:00<00:00, 12.50it/s][A
+SplatGuard Refine: 9: 100%|██████████| 4/4 [00:00<00:00, 12.47it/s]
+
+
+Tracking Result Time Step: 9:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 9:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 9 | Rel Pose Error: 0.001573409 | Pose Error: 0.008546675 | ATE RMSE=0.005386][A
+Tracking Result Time Step: 9: 100%|██████████| 1/1 [00:00<00:00, 16.23it/s, Time-Step: 9 | Rel Pose Error: 0.001573409 | Pose Error: 0.008546675 | ATE RMSE=0.005386]
+
+Selected Keyframes at Frame 9: [0, 9]
+
+
+Mapping Time Step: 9:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 9:  30%|███       | 3/10 [00:00<00:00, 22.66it/s][A
+
+Mapping Time Step: 9:  60%|██████    | 6/10 [00:00<00:00, 21.61it/s][A
+
+Mapping Time Step: 9:  90%|█████████ | 9/10 [00:00<00:00, 21.31it/s][A
+Mapping Time Step: 9: 100%|██████████| 10/10 [00:00<00:00, 21.54it/s]
+
+
+Mapping Result Time Step: 9:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 9:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 9 | Frame 9 | PSNR: 39.16195 | Depth RMSE: 0.003396977 | L1=0.003396977][A
+Mapping Result Time Step: 9: 100%|██████████| 1/1 [00:00<00:00, 26.69it/s, Time-Step: 9 | Frame 9 | PSNR: 39.16195 | Depth RMSE: 0.003396977 | L1=0.003396977]
+
+ 12%|█▎        | 10/80 [00:15<01:49,  1.56s/it]
+
+Tracking Time Step: 10:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 10:  20%|██        | 2/10 [00:00<00:00, 12.28it/s][A
+
+Tracking Time Step: 10:  40%|████      | 4/10 [00:00<00:00, 12.08it/s][A
+
+Tracking Time Step: 10:  60%|██████    | 6/10 [00:00<00:00, 12.26it/s][A
+
+Tracking Time Step: 10:  80%|████████  | 8/10 [00:00<00:00, 12.30it/s][A
+
+Tracking Time Step: 10: 100%|██████████| 10/10 [00:00<00:00, 12.28it/s][A
+Tracking Time Step: 10: 100%|██████████| 10/10 [00:00<00:00, 12.25it/s]
+
+
+SplatGuard Refine: 10:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 10:  50%|█████     | 2/4 [00:00<00:00, 11.96it/s][A
+
+SplatGuard Refine: 10: 100%|██████████| 4/4 [00:00<00:00, 12.20it/s][A
+SplatGuard Refine: 10: 100%|██████████| 4/4 [00:00<00:00, 12.15it/s]
+
+ 14%|█▍        | 11/80 [00:16<01:40,  1.46s/it]
+
+Tracking Time Step: 11:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 11:  20%|██        | 2/10 [00:00<00:00, 13.04it/s][A
+
+Tracking Time Step: 11:  40%|████      | 4/10 [00:00<00:00, 13.32it/s][A
+
+Tracking Time Step: 11:  60%|██████    | 6/10 [00:00<00:00, 13.05it/s][A
+
+Tracking Time Step: 11:  80%|████████  | 8/10 [00:00<00:00, 12.73it/s][A
+
+Tracking Time Step: 11: 100%|██████████| 10/10 [00:00<00:00, 12.58it/s][A
+Tracking Time Step: 11: 100%|██████████| 10/10 [00:00<00:00, 12.76it/s]
+
+
+SplatGuard Refine: 11:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 11:  50%|█████     | 2/4 [00:00<00:00, 12.02it/s][A
+
+SplatGuard Refine: 11: 100%|██████████| 4/4 [00:00<00:00, 12.32it/s][A
+SplatGuard Refine: 11: 100%|██████████| 4/4 [00:00<00:00, 12.26it/s]
+
+Selected Keyframes at Frame 11: [0, 9, 11]
+
+
+Mapping Time Step: 11:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 11:  30%|███       | 3/10 [00:00<00:00, 22.07it/s][A
+
+Mapping Time Step: 11:  60%|██████    | 6/10 [00:00<00:00, 20.71it/s][A
+
+Mapping Time Step: 11:  90%|█████████ | 9/10 [00:00<00:00, 20.82it/s][A
+Mapping Time Step: 11: 100%|██████████| 10/10 [00:00<00:00, 20.99it/s]
+
+ 15%|█▌        | 12/80 [00:18<01:45,  1.55s/it]
+
+Tracking Time Step: 12:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 12:  20%|██        | 2/10 [00:00<00:00, 12.08it/s][A
+
+Tracking Time Step: 12:  40%|████      | 4/10 [00:00<00:00, 12.29it/s][A
+
+Tracking Time Step: 12:  60%|██████    | 6/10 [00:00<00:00, 12.35it/s][A
+
+Tracking Time Step: 12:  80%|████████  | 8/10 [00:00<00:00, 12.18it/s][A
+
+Tracking Time Step: 12: 100%|██████████| 10/10 [00:00<00:00, 12.33it/s][A
+Tracking Time Step: 12: 100%|██████████| 10/10 [00:00<00:00, 12.28it/s]
+
+
+SplatGuard Refine: 12:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 12:  50%|█████     | 2/4 [00:00<00:00, 13.93it/s][A
+
+SplatGuard Refine: 12: 100%|██████████| 4/4 [00:00<00:00, 13.24it/s][A
+SplatGuard Refine: 12: 100%|██████████| 4/4 [00:00<00:00, 13.32it/s]
+
+ 16%|█▋        | 13/80 [00:19<01:36,  1.45s/it]
+
+Tracking Time Step: 13:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 13:  20%|██        | 2/10 [00:00<00:00, 12.81it/s][A
+
+Tracking Time Step: 13:  40%|████      | 4/10 [00:00<00:00, 13.20it/s][A
+
+Tracking Time Step: 13:  60%|██████    | 6/10 [00:00<00:00, 13.06it/s][A
+
+Tracking Time Step: 13:  80%|████████  | 8/10 [00:00<00:00, 13.22it/s][A
+
+Tracking Time Step: 13: 100%|██████████| 10/10 [00:00<00:00, 13.08it/s][A
+Tracking Time Step: 13: 100%|██████████| 10/10 [00:00<00:00, 13.08it/s]
+
+
+SplatGuard Refine: 13:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 13:  50%|█████     | 2/4 [00:00<00:00, 12.94it/s][A
+
+SplatGuard Refine: 13: 100%|██████████| 4/4 [00:00<00:00, 12.91it/s][A
+SplatGuard Refine: 13: 100%|██████████| 4/4 [00:00<00:00, 12.90it/s]
+
+Selected Keyframes at Frame 13: [0, 9, 13]
+
+
+Mapping Time Step: 13:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 13:  30%|███       | 3/10 [00:00<00:00, 21.27it/s][A
+
+Mapping Time Step: 13:  60%|██████    | 6/10 [00:00<00:00, 21.63it/s][A
+
+Mapping Time Step: 13:  90%|█████████ | 9/10 [00:00<00:00, 21.65it/s][A
+Mapping Time Step: 13: 100%|██████████| 10/10 [00:00<00:00, 21.20it/s]
+
+ 18%|█▊        | 14/80 [00:21<01:41,  1.54s/it]
+
+Tracking Time Step: 14:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 14:  20%|██        | 2/10 [00:00<00:00, 12.50it/s][A
+
+Tracking Time Step: 14:  40%|████      | 4/10 [00:00<00:00, 12.42it/s][A
+
+Tracking Time Step: 14:  60%|██████    | 6/10 [00:00<00:00, 12.78it/s][A
+
+Tracking Time Step: 14:  80%|████████  | 8/10 [00:00<00:00, 12.63it/s][A
+
+Tracking Time Step: 14: 100%|██████████| 10/10 [00:00<00:00, 12.87it/s][A
+Tracking Time Step: 14: 100%|██████████| 10/10 [00:00<00:00, 12.75it/s]
+
+
+SplatGuard Refine: 14:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 14:  50%|█████     | 2/4 [00:00<00:00, 12.91it/s][A
+
+SplatGuard Refine: 14: 100%|██████████| 4/4 [00:00<00:00, 12.30it/s][A
+SplatGuard Refine: 14: 100%|██████████| 4/4 [00:00<00:00, 12.38it/s]
+
+ 19%|█▉        | 15/80 [00:22<01:33,  1.43s/it]
+
+Tracking Time Step: 15:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 15:  20%|██        | 2/10 [00:00<00:00, 12.72it/s][A
+
+Tracking Time Step: 15:  40%|████      | 4/10 [00:00<00:00, 12.30it/s][A
+
+Tracking Time Step: 15:  60%|██████    | 6/10 [00:00<00:00, 12.62it/s][A
+
+Tracking Time Step: 15:  80%|████████  | 8/10 [00:00<00:00, 12.68it/s][A
+
+Tracking Time Step: 15: 100%|██████████| 10/10 [00:00<00:00, 12.82it/s][A
+Tracking Time Step: 15: 100%|██████████| 10/10 [00:00<00:00, 12.71it/s]
+
+
+SplatGuard Refine: 15:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 15:  50%|█████     | 2/4 [00:00<00:00, 12.75it/s][A
+
+SplatGuard Refine: 15: 100%|██████████| 4/4 [00:00<00:00, 13.24it/s][A
+SplatGuard Refine: 15: 100%|██████████| 4/4 [00:00<00:00, 13.15it/s]
+
+Selected Keyframes at Frame 15: [0, 9, 15]
+
+
+Mapping Time Step: 15:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 15:  30%|███       | 3/10 [00:00<00:00, 23.58it/s][A
+
+Mapping Time Step: 15:  60%|██████    | 6/10 [00:00<00:00, 21.55it/s][A
+
+Mapping Time Step: 15:  90%|█████████ | 9/10 [00:00<00:00, 21.26it/s][A
+Mapping Time Step: 15: 100%|██████████| 10/10 [00:00<00:00, 21.55it/s]
+
+ 20%|██        | 16/80 [00:24<01:38,  1.53s/it]
+
+Tracking Time Step: 16:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 16:  20%|██        | 2/10 [00:00<00:00, 12.23it/s][A
+
+Tracking Time Step: 16:  40%|████      | 4/10 [00:00<00:00, 12.39it/s][A
+
+Tracking Time Step: 16:  60%|██████    | 6/10 [00:00<00:00, 12.90it/s][A
+
+Tracking Time Step: 16:  80%|████████  | 8/10 [00:00<00:00, 13.05it/s][A
+
+Tracking Time Step: 16: 100%|██████████| 10/10 [00:00<00:00, 12.88it/s][A
+Tracking Time Step: 16: 100%|██████████| 10/10 [00:00<00:00, 12.81it/s]
+
+
+SplatGuard Refine: 16:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 16:  50%|█████     | 2/4 [00:00<00:00, 12.52it/s][A
+
+SplatGuard Refine: 16: 100%|██████████| 4/4 [00:00<00:00, 12.92it/s][A
+SplatGuard Refine: 16: 100%|██████████| 4/4 [00:00<00:00, 12.85it/s]
+
+ 21%|██▏       | 17/80 [00:25<01:29,  1.43s/it]
+
+Tracking Time Step: 17:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 17:  20%|██        | 2/10 [00:00<00:00, 12.95it/s][A
+
+Tracking Time Step: 17:  40%|████      | 4/10 [00:00<00:00, 12.77it/s][A
+
+Tracking Time Step: 17:  60%|██████    | 6/10 [00:00<00:00, 12.73it/s][A
+
+Tracking Time Step: 17:  80%|████████  | 8/10 [00:00<00:00, 12.71it/s][A
+
+Tracking Time Step: 17: 100%|██████████| 10/10 [00:00<00:00, 12.74it/s][A
+Tracking Time Step: 17: 100%|██████████| 10/10 [00:00<00:00, 12.74it/s]
+
+
+SplatGuard Refine: 17:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 17:  50%|█████     | 2/4 [00:00<00:00, 12.64it/s][A
+
+SplatGuard Refine: 17: 100%|██████████| 4/4 [00:00<00:00, 12.80it/s][A
+SplatGuard Refine: 17: 100%|██████████| 4/4 [00:00<00:00, 12.76it/s]
+
+Selected Keyframes at Frame 17: [0, 9, 17]
+
+
+Mapping Time Step: 17:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 17:  30%|███       | 3/10 [00:00<00:00, 21.42it/s][A
+
+Mapping Time Step: 17:  60%|██████    | 6/10 [00:00<00:00, 20.72it/s][A
+
+Mapping Time Step: 17:  90%|█████████ | 9/10 [00:00<00:00, 21.20it/s][A
+Mapping Time Step: 17: 100%|██████████| 10/10 [00:00<00:00, 20.96it/s]
+
+ 22%|██▎       | 18/80 [00:27<01:34,  1.53s/it]
+
+Tracking Time Step: 18:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 18:  20%|██        | 2/10 [00:00<00:00, 13.51it/s][A
+
+Tracking Time Step: 18:  40%|████      | 4/10 [00:00<00:00, 12.54it/s][A
+
+Tracking Time Step: 18:  60%|██████    | 6/10 [00:00<00:00, 12.58it/s][A
+
+Tracking Time Step: 18:  80%|████████  | 8/10 [00:00<00:00, 12.59it/s][A
+
+Tracking Time Step: 18: 100%|██████████| 10/10 [00:00<00:00, 12.63it/s][A
+Tracking Time Step: 18: 100%|██████████| 10/10 [00:00<00:00, 12.65it/s]
+
+
+SplatGuard Refine: 18:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 18:  50%|█████     | 2/4 [00:00<00:00, 12.88it/s][A
+
+SplatGuard Refine: 18: 100%|██████████| 4/4 [00:00<00:00, 12.86it/s][A
+SplatGuard Refine: 18: 100%|██████████| 4/4 [00:00<00:00, 12.85it/s]
+
+ 24%|██▍       | 19/80 [00:28<01:27,  1.43s/it]
+
+Tracking Time Step: 19:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 19:  20%|██        | 2/10 [00:00<00:00, 13.24it/s][A
+
+Tracking Time Step: 19:  40%|████      | 4/10 [00:00<00:00, 13.00it/s][A
+
+Tracking Time Step: 19:  60%|██████    | 6/10 [00:00<00:00, 12.80it/s][A
+
+Tracking Time Step: 19:  80%|████████  | 8/10 [00:00<00:00, 12.47it/s][A
+
+Tracking Time Step: 19: 100%|██████████| 10/10 [00:00<00:00, 12.84it/s][A
+Tracking Time Step: 19: 100%|██████████| 10/10 [00:00<00:00, 12.81it/s]
+
+
+SplatGuard Refine: 19:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 19:  50%|█████     | 2/4 [00:00<00:00, 12.56it/s][A
+
+SplatGuard Refine: 19: 100%|██████████| 4/4 [00:00<00:00, 12.74it/s][A
+SplatGuard Refine: 19: 100%|██████████| 4/4 [00:00<00:00, 12.70it/s]
+
+
+Tracking Result Time Step: 19:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 19:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 19 | Rel Pose Error: 0.001905558 | Pose Error: 0.01249757 | ATE RMSE=0.00331][A
+Tracking Result Time Step: 19: 100%|██████████| 1/1 [00:00<00:00, 12.65it/s, Time-Step: 19 | Rel Pose Error: 0.001905558 | Pose Error: 0.01249757 | ATE RMSE=0.00331]
+
+Selected Keyframes at Frame 19: [0, 9, 19]
+
+
+Mapping Time Step: 19:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 19:  30%|███       | 3/10 [00:00<00:00, 21.95it/s][A
+
+Mapping Time Step: 19:  60%|██████    | 6/10 [00:00<00:00, 21.03it/s][A
+
+Mapping Time Step: 19:  90%|█████████ | 9/10 [00:00<00:00, 20.99it/s][A
+Mapping Time Step: 19: 100%|██████████| 10/10 [00:00<00:00, 21.40it/s]
+
+
+Mapping Result Time Step: 19:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 19:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 19 | Frame 19 | PSNR: 39.12378 | Depth RMSE: 0.004164094 | L1=0.004164094][A
+Mapping Result Time Step: 19: 100%|██████████| 1/1 [00:00<00:00, 26.71it/s, Time-Step: 19 | Frame 19 | PSNR: 39.12378 | Depth RMSE: 0.004164094 | L1=0.004164094]
+
+ 25%|██▌       | 20/80 [00:30<01:33,  1.56s/it]
+
+Tracking Time Step: 20:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 20:  20%|██        | 2/10 [00:00<00:00, 12.44it/s][A
+
+Tracking Time Step: 20:  40%|████      | 4/10 [00:00<00:00, 12.57it/s][A
+
+Tracking Time Step: 20:  60%|██████    | 6/10 [00:00<00:00, 12.73it/s][A
+
+Tracking Time Step: 20:  80%|████████  | 8/10 [00:00<00:00, 12.68it/s][A
+
+Tracking Time Step: 20: 100%|██████████| 10/10 [00:00<00:00, 12.63it/s][A
+Tracking Time Step: 20: 100%|██████████| 10/10 [00:00<00:00, 12.63it/s]
+
+
+SplatGuard Refine: 20:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 20:  50%|█████     | 2/4 [00:00<00:00, 12.63it/s][A
+
+SplatGuard Refine: 20: 100%|██████████| 4/4 [00:00<00:00, 12.94it/s][A
+SplatGuard Refine: 20: 100%|██████████| 4/4 [00:00<00:00, 12.88it/s]
+
+ 26%|██▋       | 21/80 [00:31<01:25,  1.45s/it]
+
+Tracking Time Step: 21:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 21:  20%|██        | 2/10 [00:00<00:00, 12.42it/s][A
+
+Tracking Time Step: 21:  40%|████      | 4/10 [00:00<00:00, 12.74it/s][A
+
+Tracking Time Step: 21:  60%|██████    | 6/10 [00:00<00:00, 12.57it/s][A
+
+Tracking Time Step: 21:  80%|████████  | 8/10 [00:00<00:00, 12.43it/s][A
+
+Tracking Time Step: 21: 100%|██████████| 10/10 [00:00<00:00, 12.43it/s][A
+Tracking Time Step: 21: 100%|██████████| 10/10 [00:00<00:00, 12.47it/s]
+
+
+SplatGuard Refine: 21:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 21:  50%|█████     | 2/4 [00:00<00:00, 12.97it/s][A
+
+SplatGuard Refine: 21: 100%|██████████| 4/4 [00:00<00:00, 12.43it/s][A
+SplatGuard Refine: 21: 100%|██████████| 4/4 [00:00<00:00, 12.49it/s]
+
+Selected Keyframes at Frame 21: [9, 0, 19, 21]
+
+
+Mapping Time Step: 21:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 21:  30%|███       | 3/10 [00:00<00:00, 23.58it/s][A
+
+Mapping Time Step: 21:  60%|██████    | 6/10 [00:00<00:00, 22.20it/s][A
+
+Mapping Time Step: 21:  90%|█████████ | 9/10 [00:00<00:00, 21.21it/s][A
+Mapping Time Step: 21: 100%|██████████| 10/10 [00:00<00:00, 21.50it/s]
+
+ 28%|██▊       | 22/80 [00:33<01:30,  1.55s/it]
+
+Tracking Time Step: 22:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 22:  20%|██        | 2/10 [00:00<00:00, 12.42it/s][A
+
+Tracking Time Step: 22:  40%|████      | 4/10 [00:00<00:00, 12.16it/s][A
+
+Tracking Time Step: 22:  60%|██████    | 6/10 [00:00<00:00, 12.27it/s][A
+
+Tracking Time Step: 22:  80%|████████  | 8/10 [00:00<00:00, 12.33it/s][A
+
+Tracking Time Step: 22: 100%|██████████| 10/10 [00:00<00:00, 12.39it/s][A
+Tracking Time Step: 22: 100%|██████████| 10/10 [00:00<00:00, 12.34it/s]
+
+
+SplatGuard Refine: 22:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 22:  50%|█████     | 2/4 [00:00<00:00, 12.02it/s][A
+
+SplatGuard Refine: 22: 100%|██████████| 4/4 [00:00<00:00, 12.27it/s][A
+SplatGuard Refine: 22: 100%|██████████| 4/4 [00:00<00:00, 12.22it/s]
+
+ 29%|██▉       | 23/80 [00:34<01:22,  1.46s/it]
+
+Tracking Time Step: 23:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 23:  20%|██        | 2/10 [00:00<00:00, 12.86it/s][A
+
+Tracking Time Step: 23:  40%|████      | 4/10 [00:00<00:00, 13.07it/s][A
+
+Tracking Time Step: 23:  60%|██████    | 6/10 [00:00<00:00, 12.90it/s][A
+
+Tracking Time Step: 23:  80%|████████  | 8/10 [00:00<00:00, 13.11it/s][A
+
+Tracking Time Step: 23: 100%|██████████| 10/10 [00:00<00:00, 12.94it/s][A
+Tracking Time Step: 23: 100%|██████████| 10/10 [00:00<00:00, 12.96it/s]
+
+
+SplatGuard Refine: 23:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 23:  50%|█████     | 2/4 [00:00<00:00, 12.46it/s][A
+
+SplatGuard Refine: 23: 100%|██████████| 4/4 [00:00<00:00, 12.91it/s][A
+SplatGuard Refine: 23: 100%|██████████| 4/4 [00:00<00:00, 12.82it/s]
+
+Selected Keyframes at Frame 23: [0, 9, 19, 23]
+
+
+Mapping Time Step: 23:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 23:  30%|███       | 3/10 [00:00<00:00, 21.16it/s][A
+
+Mapping Time Step: 23:  60%|██████    | 6/10 [00:00<00:00, 21.05it/s][A
+
+Mapping Time Step: 23:  90%|█████████ | 9/10 [00:00<00:00, 21.52it/s][A
+Mapping Time Step: 23: 100%|██████████| 10/10 [00:00<00:00, 21.26it/s]
+
+ 30%|███       | 24/80 [00:36<01:26,  1.54s/it]
+
+Tracking Time Step: 24:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 24:  20%|██        | 2/10 [00:00<00:00, 13.59it/s][A
+
+Tracking Time Step: 24:  40%|████      | 4/10 [00:00<00:00, 12.59it/s][A
+
+Tracking Time Step: 24:  60%|██████    | 6/10 [00:00<00:00, 12.76it/s][A
+
+Tracking Time Step: 24:  80%|████████  | 8/10 [00:00<00:00, 12.44it/s][A
+
+Tracking Time Step: 24: 100%|██████████| 10/10 [00:00<00:00, 12.28it/s][A
+Tracking Time Step: 24: 100%|██████████| 10/10 [00:00<00:00, 12.47it/s]
+
+
+SplatGuard Refine: 24:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 24:  50%|█████     | 2/4 [00:00<00:00, 12.16it/s][A
+
+SplatGuard Refine: 24: 100%|██████████| 4/4 [00:00<00:00, 12.35it/s][A
+SplatGuard Refine: 24: 100%|██████████| 4/4 [00:00<00:00, 12.31it/s]
+
+ 31%|███▏      | 25/80 [00:37<01:19,  1.45s/it]
+
+Tracking Time Step: 25:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 25:  20%|██        | 2/10 [00:00<00:00, 12.58it/s][A
+
+Tracking Time Step: 25:  40%|████      | 4/10 [00:00<00:00, 12.67it/s][A
+
+Tracking Time Step: 25:  60%|██████    | 6/10 [00:00<00:00, 12.60it/s][A
+
+Tracking Time Step: 25:  80%|████████  | 8/10 [00:00<00:00, 12.35it/s][A
+
+Tracking Time Step: 25: 100%|██████████| 10/10 [00:00<00:00, 12.46it/s][A
+Tracking Time Step: 25: 100%|██████████| 10/10 [00:00<00:00, 12.49it/s]
+
+
+SplatGuard Refine: 25:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 25:  50%|█████     | 2/4 [00:00<00:00, 12.43it/s][A
+
+SplatGuard Refine: 25: 100%|██████████| 4/4 [00:00<00:00, 12.82it/s][A
+SplatGuard Refine: 25: 100%|██████████| 4/4 [00:00<00:00, 12.74it/s]
+
+Selected Keyframes at Frame 25: [9, 0, 19, 25]
+
+
+Mapping Time Step: 25:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 25:  30%|███       | 3/10 [00:00<00:00, 22.16it/s][A
+
+Mapping Time Step: 25:  60%|██████    | 6/10 [00:00<00:00, 21.15it/s][A
+
+Mapping Time Step: 25:  90%|█████████ | 9/10 [00:00<00:00, 21.51it/s][A
+Mapping Time Step: 25: 100%|██████████| 10/10 [00:00<00:00, 21.30it/s]
+
+ 32%|███▎      | 26/80 [00:39<01:23,  1.55s/it]
+
+Tracking Time Step: 26:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 26:  20%|██        | 2/10 [00:00<00:00, 12.43it/s][A
+
+Tracking Time Step: 26:  40%|████      | 4/10 [00:00<00:00, 12.45it/s][A
+
+Tracking Time Step: 26:  60%|██████    | 6/10 [00:00<00:00, 12.24it/s][A
+
+Tracking Time Step: 26:  80%|████████  | 8/10 [00:00<00:00, 12.34it/s][A
+
+Tracking Time Step: 26: 100%|██████████| 10/10 [00:00<00:00, 12.54it/s][A
+Tracking Time Step: 26: 100%|██████████| 10/10 [00:00<00:00, 12.45it/s]
+
+
+SplatGuard Refine: 26:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 26:  50%|█████     | 2/4 [00:00<00:00, 12.55it/s][A
+
+SplatGuard Refine: 26: 100%|██████████| 4/4 [00:00<00:00, 12.53it/s][A
+SplatGuard Refine: 26: 100%|██████████| 4/4 [00:00<00:00, 12.52it/s]
+
+ 34%|███▍      | 27/80 [00:40<01:16,  1.45s/it]
+
+Tracking Time Step: 27:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 27:  20%|██        | 2/10 [00:00<00:00, 12.57it/s][A
+
+Tracking Time Step: 27:  40%|████      | 4/10 [00:00<00:00, 12.97it/s][A
+
+Tracking Time Step: 27:  60%|██████    | 6/10 [00:00<00:00, 13.26it/s][A
+
+Tracking Time Step: 27:  80%|████████  | 8/10 [00:00<00:00, 13.91it/s][A
+
+Tracking Time Step: 27: 100%|██████████| 10/10 [00:00<00:00, 14.20it/s][A
+Tracking Time Step: 27: 100%|██████████| 10/10 [00:00<00:00, 13.77it/s]
+
+
+SplatGuard Refine: 27:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 27:  50%|█████     | 2/4 [00:00<00:00, 13.43it/s][A
+
+SplatGuard Refine: 27: 100%|██████████| 4/4 [00:00<00:00, 13.91it/s][A
+SplatGuard Refine: 27: 100%|██████████| 4/4 [00:00<00:00, 13.82it/s]
+
+Selected Keyframes at Frame 27: [0, 9, 19, 27]
+
+
+Mapping Time Step: 27:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 27:  30%|███       | 3/10 [00:00<00:00, 23.06it/s][A
+
+Mapping Time Step: 27:  60%|██████    | 6/10 [00:00<00:00, 21.67it/s][A
+
+Mapping Time Step: 27:  90%|█████████ | 9/10 [00:00<00:00, 21.41it/s][A
+Mapping Time Step: 27: 100%|██████████| 10/10 [00:00<00:00, 21.63it/s]
+
+ 35%|███▌      | 28/80 [00:42<01:19,  1.52s/it]
+
+Tracking Time Step: 28:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 28:  20%|██        | 2/10 [00:00<00:00, 12.33it/s][A
+
+Tracking Time Step: 28:  40%|████      | 4/10 [00:00<00:00, 12.50it/s][A
+
+Tracking Time Step: 28:  60%|██████    | 6/10 [00:00<00:00, 12.44it/s][A
+
+Tracking Time Step: 28:  80%|████████  | 8/10 [00:00<00:00, 12.61it/s][A
+
+Tracking Time Step: 28: 100%|██████████| 10/10 [00:00<00:00, 13.35it/s][A
+Tracking Time Step: 28: 100%|██████████| 10/10 [00:00<00:00, 12.95it/s]
+
+
+SplatGuard Refine: 28:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 28:  50%|█████     | 2/4 [00:00<00:00, 13.38it/s][A
+
+SplatGuard Refine: 28: 100%|██████████| 4/4 [00:00<00:00, 13.85it/s][A
+SplatGuard Refine: 28: 100%|██████████| 4/4 [00:00<00:00, 13.76it/s]
+
+ 36%|███▋      | 29/80 [00:43<01:11,  1.41s/it]
+
+Tracking Time Step: 29:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 29:  20%|██        | 2/10 [00:00<00:00, 13.66it/s][A
+
+Tracking Time Step: 29:  40%|████      | 4/10 [00:00<00:00, 13.49it/s][A
+
+Tracking Time Step: 29:  60%|██████    | 6/10 [00:00<00:00, 13.09it/s][A
+
+Tracking Time Step: 29:  80%|████████  | 8/10 [00:00<00:00, 12.78it/s][A
+
+Tracking Time Step: 29: 100%|██████████| 10/10 [00:00<00:00, 12.63it/s][A
+Tracking Time Step: 29: 100%|██████████| 10/10 [00:00<00:00, 12.85it/s]
+
+
+SplatGuard Refine: 29:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 29:  50%|█████     | 2/4 [00:00<00:00, 12.12it/s][A
+
+SplatGuard Refine: 29: 100%|██████████| 4/4 [00:00<00:00, 12.38it/s][A
+SplatGuard Refine: 29: 100%|██████████| 4/4 [00:00<00:00, 12.32it/s]
+
+
+Tracking Result Time Step: 29:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 29:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 29 | Rel Pose Error: 0.001055369 | Pose Error: 0.01198011 | ATE RMSE=0.003257][A
+
+Tracking Result Time Step: 29: 100%|██████████| 1/1 [00:00<00:00,  8.34it/s, Time-Step: 29 | Rel Pose Error: 0.001055369 | Pose Error: 0.01198011 | ATE RMSE=0.003257][A
+Tracking Result Time Step: 29: 100%|██████████| 1/1 [00:00<00:00,  8.32it/s, Time-Step: 29 | Rel Pose Error: 0.001055369 | Pose Error: 0.01198011 | ATE RMSE=0.003257]
+
+Selected Keyframes at Frame 29: [9, 0, 19, 29]
+
+
+Mapping Time Step: 29:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 29:  30%|███       | 3/10 [00:00<00:00, 21.92it/s][A
+
+Mapping Time Step: 29:  60%|██████    | 6/10 [00:00<00:00, 20.98it/s][A
+
+Mapping Time Step: 29:  90%|█████████ | 9/10 [00:00<00:00, 21.45it/s][A
+Mapping Time Step: 29: 100%|██████████| 10/10 [00:00<00:00, 21.23it/s]
+
+
+Mapping Result Time Step: 29:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 29:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 29 | Frame 29 | PSNR: 38.4358 | Depth RMSE: 0.004631018 | L1=0.004631018][A
+Mapping Result Time Step: 29: 100%|██████████| 1/1 [00:00<00:00, 32.45it/s, Time-Step: 29 | Frame 29 | PSNR: 38.4358 | Depth RMSE: 0.004631018 | L1=0.004631018]
+
+ 38%|███▊      | 30/80 [00:45<01:18,  1.56s/it]
+
+Tracking Time Step: 30:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 30:  20%|██        | 2/10 [00:00<00:00, 12.95it/s][A
+
+Tracking Time Step: 30:  40%|████      | 4/10 [00:00<00:00, 13.59it/s][A
+
+Tracking Time Step: 30:  60%|██████    | 6/10 [00:00<00:00, 13.76it/s][A
+
+Tracking Time Step: 30:  80%|████████  | 8/10 [00:00<00:00, 13.63it/s][A
+
+Tracking Time Step: 30: 100%|██████████| 10/10 [00:00<00:00, 13.44it/s][A
+Tracking Time Step: 30: 100%|██████████| 10/10 [00:00<00:00, 13.49it/s]
+
+
+SplatGuard Refine: 30:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 30:  50%|█████     | 2/4 [00:00<00:00, 12.38it/s][A
+
+SplatGuard Refine: 30: 100%|██████████| 4/4 [00:00<00:00, 12.98it/s][A
+SplatGuard Refine: 30: 100%|██████████| 4/4 [00:00<00:00, 12.87it/s]
+
+ 39%|███▉      | 31/80 [00:46<01:10,  1.43s/it]
+
+Tracking Time Step: 31:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 31:  20%|██        | 2/10 [00:00<00:00, 13.55it/s][A
+
+Tracking Time Step: 31:  40%|████      | 4/10 [00:00<00:00, 13.45it/s][A
+
+Tracking Time Step: 31:  60%|██████    | 6/10 [00:00<00:00, 13.54it/s][A
+
+Tracking Time Step: 31:  80%|████████  | 8/10 [00:00<00:00, 13.48it/s][A
+
+Tracking Time Step: 31: 100%|██████████| 10/10 [00:00<00:00, 13.25it/s][A
+Tracking Time Step: 31: 100%|██████████| 10/10 [00:00<00:00, 13.35it/s]
+
+
+SplatGuard Refine: 31:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 31:  50%|█████     | 2/4 [00:00<00:00, 12.51it/s][A
+
+SplatGuard Refine: 31: 100%|██████████| 4/4 [00:00<00:00, 12.55it/s][A
+SplatGuard Refine: 31: 100%|██████████| 4/4 [00:00<00:00, 12.53it/s]
+
+Selected Keyframes at Frame 31: [0, 19, 9, 29, 31]
+
+
+Mapping Time Step: 31:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 31:  30%|███       | 3/10 [00:00<00:00, 22.04it/s][A
+
+Mapping Time Step: 31:  60%|██████    | 6/10 [00:00<00:00, 21.15it/s][A
+
+Mapping Time Step: 31:  90%|█████████ | 9/10 [00:00<00:00, 21.19it/s][A
+Mapping Time Step: 31: 100%|██████████| 10/10 [00:00<00:00, 21.71it/s]
+
+ 40%|████      | 32/80 [00:48<01:13,  1.52s/it]
+
+Tracking Time Step: 32:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 32:  20%|██        | 2/10 [00:00<00:00, 13.46it/s][A
+
+Tracking Time Step: 32:  40%|████      | 4/10 [00:00<00:00, 13.28it/s][A
+
+Tracking Time Step: 32:  60%|██████    | 6/10 [00:00<00:00, 13.00it/s][A
+
+Tracking Time Step: 32:  80%|████████  | 8/10 [00:00<00:00, 12.77it/s][A
+
+Tracking Time Step: 32: 100%|██████████| 10/10 [00:00<00:00, 12.76it/s][A
+Tracking Time Step: 32: 100%|██████████| 10/10 [00:00<00:00, 12.88it/s]
+
+
+SplatGuard Refine: 32:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 32:  50%|█████     | 2/4 [00:00<00:00, 12.54it/s][A
+
+SplatGuard Refine: 32: 100%|██████████| 4/4 [00:00<00:00, 12.77it/s][A
+SplatGuard Refine: 32: 100%|██████████| 4/4 [00:00<00:00, 12.72it/s]
+
+ 41%|████▏     | 33/80 [00:49<01:06,  1.42s/it]
+
+Tracking Time Step: 33:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 33:  20%|██        | 2/10 [00:00<00:00, 13.55it/s][A
+
+Tracking Time Step: 33:  40%|████      | 4/10 [00:00<00:00, 12.82it/s][A
+
+Tracking Time Step: 33:  60%|██████    | 6/10 [00:00<00:00, 12.97it/s][A
+
+Tracking Time Step: 33:  80%|████████  | 8/10 [00:00<00:00, 12.71it/s][A
+
+Tracking Time Step: 33: 100%|██████████| 10/10 [00:00<00:00, 12.98it/s][A
+Tracking Time Step: 33: 100%|██████████| 10/10 [00:00<00:00, 12.95it/s]
+
+
+SplatGuard Refine: 33:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 33:  50%|█████     | 2/4 [00:00<00:00, 13.51it/s][A
+
+SplatGuard Refine: 33: 100%|██████████| 4/4 [00:00<00:00, 13.17it/s][A
+SplatGuard Refine: 33: 100%|██████████| 4/4 [00:00<00:00, 13.20it/s]
+
+Selected Keyframes at Frame 33: [9, 19, 0, 29, 33]
+
+
+Mapping Time Step: 33:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 33:  30%|███       | 3/10 [00:00<00:00, 23.31it/s][A
+
+Mapping Time Step: 33:  60%|██████    | 6/10 [00:00<00:00, 21.95it/s][A
+
+Mapping Time Step: 33:  90%|█████████ | 9/10 [00:00<00:00, 21.67it/s][A
+Mapping Time Step: 33: 100%|██████████| 10/10 [00:00<00:00, 22.27it/s]
+
+ 42%|████▎     | 34/80 [00:50<01:09,  1.51s/it]
+
+Tracking Time Step: 34:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 34:  20%|██        | 2/10 [00:00<00:00, 13.25it/s][A
+
+Tracking Time Step: 34:  40%|████      | 4/10 [00:00<00:00, 12.96it/s][A
+
+Tracking Time Step: 34:  60%|██████    | 6/10 [00:00<00:00, 12.89it/s][A
+
+Tracking Time Step: 34:  80%|████████  | 8/10 [00:00<00:00, 12.83it/s][A
+
+Tracking Time Step: 34: 100%|██████████| 10/10 [00:00<00:00, 13.17it/s][A
+Tracking Time Step: 34: 100%|██████████| 10/10 [00:00<00:00, 13.06it/s]
+
+
+SplatGuard Refine: 34:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 34:  50%|█████     | 2/4 [00:00<00:00, 12.74it/s][A
+
+SplatGuard Refine: 34: 100%|██████████| 4/4 [00:00<00:00, 12.51it/s][A
+SplatGuard Refine: 34: 100%|██████████| 4/4 [00:00<00:00, 12.53it/s]
+
+ 44%|████▍     | 35/80 [00:52<01:03,  1.41s/it]
+
+Tracking Time Step: 35:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 35:  20%|██        | 2/10 [00:00<00:00, 13.74it/s][A
+
+Tracking Time Step: 35:  40%|████      | 4/10 [00:00<00:00, 13.27it/s][A
+
+Tracking Time Step: 35:  60%|██████    | 6/10 [00:00<00:00, 13.12it/s][A
+
+Tracking Time Step: 35:  80%|████████  | 8/10 [00:00<00:00, 12.68it/s][A
+
+Tracking Time Step: 35: 100%|██████████| 10/10 [00:00<00:00, 12.92it/s][A
+Tracking Time Step: 35: 100%|██████████| 10/10 [00:00<00:00, 12.98it/s]
+
+
+SplatGuard Refine: 35:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 35:  50%|█████     | 2/4 [00:00<00:00, 12.80it/s][A
+
+SplatGuard Refine: 35: 100%|██████████| 4/4 [00:00<00:00, 12.54it/s][A
+SplatGuard Refine: 35: 100%|██████████| 4/4 [00:00<00:00, 12.56it/s]
+
+Selected Keyframes at Frame 35: [9, 19, 0, 29, 35]
+
+
+Mapping Time Step: 35:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 35:  30%|███       | 3/10 [00:00<00:00, 22.37it/s][A
+
+Mapping Time Step: 35:  60%|██████    | 6/10 [00:00<00:00, 23.19it/s][A
+
+Mapping Time Step: 35:  90%|█████████ | 9/10 [00:00<00:00, 22.09it/s][A
+Mapping Time Step: 35: 100%|██████████| 10/10 [00:00<00:00, 22.12it/s]
+
+ 45%|████▌     | 36/80 [00:53<01:06,  1.52s/it]
+
+Tracking Time Step: 36:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 36:  20%|██        | 2/10 [00:00<00:00, 12.52it/s][A
+
+Tracking Time Step: 36:  40%|████      | 4/10 [00:00<00:00, 13.30it/s][A
+
+Tracking Time Step: 36:  60%|██████    | 6/10 [00:00<00:00, 13.10it/s][A
+
+Tracking Time Step: 36:  80%|████████  | 8/10 [00:00<00:00, 13.49it/s][A
+
+Tracking Time Step: 36: 100%|██████████| 10/10 [00:00<00:00, 13.61it/s][A
+Tracking Time Step: 36: 100%|██████████| 10/10 [00:00<00:00, 13.42it/s]
+
+
+SplatGuard Refine: 36:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 36:  50%|█████     | 2/4 [00:00<00:00, 14.27it/s][A
+
+SplatGuard Refine: 36: 100%|██████████| 4/4 [00:00<00:00, 13.80it/s][A
+SplatGuard Refine: 36: 100%|██████████| 4/4 [00:00<00:00, 13.85it/s]
+
+ 46%|████▋     | 37/80 [00:55<01:00,  1.40s/it]
+
+Tracking Time Step: 37:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 37:  20%|██        | 2/10 [00:00<00:00, 13.65it/s][A
+
+Tracking Time Step: 37:  40%|████      | 4/10 [00:00<00:00, 13.42it/s][A
+
+Tracking Time Step: 37:  60%|██████    | 6/10 [00:00<00:00, 13.22it/s][A
+
+Tracking Time Step: 37:  80%|████████  | 8/10 [00:00<00:00, 13.14it/s][A
+
+Tracking Time Step: 37: 100%|██████████| 10/10 [00:00<00:00, 13.00it/s][A
+Tracking Time Step: 37: 100%|██████████| 10/10 [00:00<00:00, 13.12it/s]
+
+
+SplatGuard Refine: 37:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 37:  50%|█████     | 2/4 [00:00<00:00, 12.91it/s][A
+
+SplatGuard Refine: 37: 100%|██████████| 4/4 [00:00<00:00, 13.22it/s][A
+SplatGuard Refine: 37: 100%|██████████| 4/4 [00:00<00:00, 13.15it/s]
+
+Selected Keyframes at Frame 37: [0, 9, 19, 29, 37]
+
+
+Mapping Time Step: 37:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 37:  30%|███       | 3/10 [00:00<00:00, 22.27it/s][A
+
+Mapping Time Step: 37:  60%|██████    | 6/10 [00:00<00:00, 22.71it/s][A
+
+Mapping Time Step: 37:  90%|█████████ | 9/10 [00:00<00:00, 22.15it/s][A
+Mapping Time Step: 37: 100%|██████████| 10/10 [00:00<00:00, 21.81it/s]
+
+ 48%|████▊     | 38/80 [00:56<01:02,  1.49s/it]
+
+Tracking Time Step: 38:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 38:  20%|██        | 2/10 [00:00<00:00, 12.67it/s][A
+
+Tracking Time Step: 38:  40%|████      | 4/10 [00:00<00:00, 12.74it/s][A
+
+Tracking Time Step: 38:  60%|██████    | 6/10 [00:00<00:00, 13.01it/s][A
+
+Tracking Time Step: 38:  80%|████████  | 8/10 [00:00<00:00, 12.79it/s][A
+
+Tracking Time Step: 38: 100%|██████████| 10/10 [00:00<00:00, 12.98it/s][A
+Tracking Time Step: 38: 100%|██████████| 10/10 [00:00<00:00, 12.90it/s]
+
+
+SplatGuard Refine: 38:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 38:  50%|█████     | 2/4 [00:00<00:00, 12.88it/s][A
+
+SplatGuard Refine: 38: 100%|██████████| 4/4 [00:00<00:00, 13.08it/s][A
+SplatGuard Refine: 38: 100%|██████████| 4/4 [00:00<00:00, 13.03it/s]
+
+ 49%|████▉     | 39/80 [00:57<00:57,  1.39s/it]
+
+Tracking Time Step: 39:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 39:  20%|██        | 2/10 [00:00<00:00, 13.84it/s][A
+
+Tracking Time Step: 39:  40%|████      | 4/10 [00:00<00:00, 13.02it/s][A
+
+Tracking Time Step: 39:  60%|██████    | 6/10 [00:00<00:00, 12.89it/s][A
+
+Tracking Time Step: 39:  80%|████████  | 8/10 [00:00<00:00, 12.93it/s][A
+
+Tracking Time Step: 39: 100%|██████████| 10/10 [00:00<00:00, 13.13it/s][A
+Tracking Time Step: 39: 100%|██████████| 10/10 [00:00<00:00, 13.09it/s]
+
+
+SplatGuard Refine: 39:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 39:  50%|█████     | 2/4 [00:00<00:00, 13.02it/s][A
+
+SplatGuard Refine: 39: 100%|██████████| 4/4 [00:00<00:00, 12.63it/s][A
+SplatGuard Refine: 39: 100%|██████████| 4/4 [00:00<00:00, 12.67it/s]
+
+
+Tracking Result Time Step: 39:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 39:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 39 | Rel Pose Error: 0.002443669 | Pose Error: 0.01132752 | ATE RMSE=0.00335][A
+
+Tracking Result Time Step: 39: 100%|██████████| 1/1 [00:00<00:00,  6.64it/s, Time-Step: 39 | Rel Pose Error: 0.002443669 | Pose Error: 0.01132752 | ATE RMSE=0.00335][A
+Tracking Result Time Step: 39: 100%|██████████| 1/1 [00:00<00:00,  6.63it/s, Time-Step: 39 | Rel Pose Error: 0.002443669 | Pose Error: 0.01132752 | ATE RMSE=0.00335]
+
+Selected Keyframes at Frame 39: [9, 0, 19, 29, 39]
+
+
+Mapping Time Step: 39:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 39:  30%|███       | 3/10 [00:00<00:00, 21.32it/s][A
+
+Mapping Time Step: 39:  60%|██████    | 6/10 [00:00<00:00, 20.81it/s][A
+
+Mapping Time Step: 39:  90%|█████████ | 9/10 [00:00<00:00, 21.36it/s][A
+Mapping Time Step: 39: 100%|██████████| 10/10 [00:00<00:00, 21.11it/s]
+
+
+Mapping Result Time Step: 39:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 39:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 39 | Frame 39 | PSNR: 38.63438 | Depth RMSE: 0.004859441 | L1=0.004859441][A
+Mapping Result Time Step: 39: 100%|██████████| 1/1 [00:00<00:00, 32.52it/s, Time-Step: 39 | Frame 39 | PSNR: 38.63438 | Depth RMSE: 0.004859441 | L1=0.004859441]
+
+ 50%|█████     | 40/80 [00:59<01:02,  1.56s/it]
+
+Tracking Time Step: 40:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 40:  20%|██        | 2/10 [00:00<00:00, 12.61it/s][A
+
+Tracking Time Step: 40:  40%|████      | 4/10 [00:00<00:00, 13.27it/s][A
+
+Tracking Time Step: 40:  60%|██████    | 6/10 [00:00<00:00, 13.16it/s][A
+
+Tracking Time Step: 40:  80%|████████  | 8/10 [00:00<00:00, 13.13it/s][A
+
+Tracking Time Step: 40: 100%|██████████| 10/10 [00:00<00:00, 12.99it/s][A
+Tracking Time Step: 40: 100%|██████████| 10/10 [00:00<00:00, 13.03it/s]
+
+
+SplatGuard Refine: 40:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 40:  50%|█████     | 2/4 [00:00<00:00, 13.52it/s][A
+
+SplatGuard Refine: 40: 100%|██████████| 4/4 [00:00<00:00, 12.72it/s][A
+SplatGuard Refine: 40: 100%|██████████| 4/4 [00:00<00:00, 12.82it/s]
+
+ 51%|█████▏    | 41/80 [01:01<00:56,  1.44s/it]
+
+Tracking Time Step: 41:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 41:  20%|██        | 2/10 [00:00<00:00, 13.22it/s][A
+
+Tracking Time Step: 41:  40%|████      | 4/10 [00:00<00:00, 12.61it/s][A
+
+Tracking Time Step: 41:  60%|██████    | 6/10 [00:00<00:00, 12.79it/s][A
+
+Tracking Time Step: 41:  80%|████████  | 8/10 [00:00<00:00, 12.88it/s][A
+
+Tracking Time Step: 41: 100%|██████████| 10/10 [00:00<00:00, 12.83it/s][A
+Tracking Time Step: 41: 100%|██████████| 10/10 [00:00<00:00, 12.82it/s]
+
+
+SplatGuard Refine: 41:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 41:  50%|█████     | 2/4 [00:00<00:00, 12.66it/s][A
+
+SplatGuard Refine: 41: 100%|██████████| 4/4 [00:00<00:00, 12.94it/s][A
+SplatGuard Refine: 41: 100%|██████████| 4/4 [00:00<00:00, 12.88it/s]
+
+Selected Keyframes at Frame 41: [9, 0, 19, 29, 39, 41]
+
+
+Mapping Time Step: 41:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 41:  30%|███       | 3/10 [00:00<00:00, 21.45it/s][A
+
+Mapping Time Step: 41:  60%|██████    | 6/10 [00:00<00:00, 21.32it/s][A
+
+Mapping Time Step: 41:  90%|█████████ | 9/10 [00:00<00:00, 21.08it/s][A
+Mapping Time Step: 41: 100%|██████████| 10/10 [00:00<00:00, 21.50it/s]
+
+ 52%|█████▎    | 42/80 [01:02<00:58,  1.54s/it]
+
+Tracking Time Step: 42:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 42:  20%|██        | 2/10 [00:00<00:00, 13.01it/s][A
+
+Tracking Time Step: 42:  40%|████      | 4/10 [00:00<00:00, 12.98it/s][A
+
+Tracking Time Step: 42:  60%|██████    | 6/10 [00:00<00:00, 12.52it/s][A
+
+Tracking Time Step: 42:  80%|████████  | 8/10 [00:00<00:00, 12.52it/s][A
+
+Tracking Time Step: 42: 100%|██████████| 10/10 [00:00<00:00, 12.80it/s][A
+Tracking Time Step: 42: 100%|██████████| 10/10 [00:00<00:00, 12.75it/s]
+
+
+SplatGuard Refine: 42:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 42:  50%|█████     | 2/4 [00:00<00:00, 12.16it/s][A
+
+SplatGuard Refine: 42: 100%|██████████| 4/4 [00:00<00:00, 12.39it/s][A
+SplatGuard Refine: 42: 100%|██████████| 4/4 [00:00<00:00, 12.34it/s]
+
+ 54%|█████▍    | 43/80 [01:03<00:53,  1.44s/it]
+
+Tracking Time Step: 43:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 43:  20%|██        | 2/10 [00:00<00:00, 12.54it/s][A
+
+Tracking Time Step: 43:  40%|████      | 4/10 [00:00<00:00, 12.57it/s][A
+
+Tracking Time Step: 43:  60%|██████    | 6/10 [00:00<00:00, 12.59it/s][A
+
+Tracking Time Step: 43:  80%|████████  | 8/10 [00:00<00:00, 12.69it/s][A
+
+Tracking Time Step: 43: 100%|██████████| 10/10 [00:00<00:00, 12.79it/s][A
+Tracking Time Step: 43: 100%|██████████| 10/10 [00:00<00:00, 12.70it/s]
+
+
+SplatGuard Refine: 43:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 43:  50%|█████     | 2/4 [00:00<00:00, 13.07it/s][A
+
+SplatGuard Refine: 43: 100%|██████████| 4/4 [00:00<00:00, 12.68it/s][A
+SplatGuard Refine: 43: 100%|██████████| 4/4 [00:00<00:00, 12.72it/s]
+
+Selected Keyframes at Frame 43: [0, 9, 19, 29, 39, 43]
+
+
+Mapping Time Step: 43:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 43:  30%|███       | 3/10 [00:00<00:00, 21.59it/s][A
+
+Mapping Time Step: 43:  60%|██████    | 6/10 [00:00<00:00, 20.93it/s][A
+
+Mapping Time Step: 43:  90%|█████████ | 9/10 [00:00<00:00, 21.36it/s][A
+Mapping Time Step: 43: 100%|██████████| 10/10 [00:00<00:00, 21.15it/s]
+
+ 55%|█████▌    | 44/80 [01:05<00:55,  1.54s/it]
+
+Tracking Time Step: 44:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 44:  20%|██        | 2/10 [00:00<00:00, 13.69it/s][A
+
+Tracking Time Step: 44:  40%|████      | 4/10 [00:00<00:00, 13.48it/s][A
+
+Tracking Time Step: 44:  60%|██████    | 6/10 [00:00<00:00, 13.10it/s][A
+
+Tracking Time Step: 44:  80%|████████  | 8/10 [00:00<00:00, 12.86it/s][A
+
+Tracking Time Step: 44: 100%|██████████| 10/10 [00:00<00:00, 13.04it/s][A
+Tracking Time Step: 44: 100%|██████████| 10/10 [00:00<00:00, 13.10it/s]
+
+
+SplatGuard Refine: 44:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 44:  50%|█████     | 2/4 [00:00<00:00, 13.02it/s][A
+
+SplatGuard Refine: 44: 100%|██████████| 4/4 [00:00<00:00, 12.76it/s][A
+SplatGuard Refine: 44: 100%|██████████| 4/4 [00:00<00:00, 12.78it/s]
+
+ 56%|█████▋    | 45/80 [01:06<00:50,  1.43s/it]
+
+Tracking Time Step: 45:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 45:  20%|██        | 2/10 [00:00<00:00, 12.78it/s][A
+
+Tracking Time Step: 45:  40%|████      | 4/10 [00:00<00:00, 12.69it/s][A
+
+Tracking Time Step: 45:  60%|██████    | 6/10 [00:00<00:00, 12.64it/s][A
+
+Tracking Time Step: 45:  80%|████████  | 8/10 [00:00<00:00, 12.54it/s][A
+
+Tracking Time Step: 45: 100%|██████████| 10/10 [00:00<00:00, 12.61it/s][A
+Tracking Time Step: 45: 100%|██████████| 10/10 [00:00<00:00, 12.62it/s]
+
+
+SplatGuard Refine: 45:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 45:  50%|█████     | 2/4 [00:00<00:00, 12.68it/s][A
+
+SplatGuard Refine: 45: 100%|██████████| 4/4 [00:00<00:00, 12.73it/s][A
+SplatGuard Refine: 45: 100%|██████████| 4/4 [00:00<00:00, 12.70it/s]
+
+Selected Keyframes at Frame 45: [29, 9, 0, 19, 39, 45]
+
+
+Mapping Time Step: 45:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 45:  30%|███       | 3/10 [00:00<00:00, 21.44it/s][A
+
+Mapping Time Step: 45:  60%|██████    | 6/10 [00:00<00:00, 21.29it/s][A
+
+Mapping Time Step: 45:  90%|█████████ | 9/10 [00:00<00:00, 22.24it/s][A
+Mapping Time Step: 45: 100%|██████████| 10/10 [00:00<00:00, 21.76it/s]
+
+ 57%|█████▊    | 46/80 [01:08<00:52,  1.53s/it]
+
+Tracking Time Step: 46:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 46:  20%|██        | 2/10 [00:00<00:00, 12.84it/s][A
+
+Tracking Time Step: 46:  40%|████      | 4/10 [00:00<00:00, 12.32it/s][A
+
+Tracking Time Step: 46:  60%|██████    | 6/10 [00:00<00:00, 12.43it/s][A
+
+Tracking Time Step: 46:  80%|████████  | 8/10 [00:00<00:00, 12.48it/s][A
+
+Tracking Time Step: 46: 100%|██████████| 10/10 [00:00<00:00, 12.49it/s][A
+Tracking Time Step: 46: 100%|██████████| 10/10 [00:00<00:00, 12.48it/s]
+
+
+SplatGuard Refine: 46:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 46:  50%|█████     | 2/4 [00:00<00:00, 12.05it/s][A
+
+SplatGuard Refine: 46: 100%|██████████| 4/4 [00:00<00:00, 12.34it/s][A
+SplatGuard Refine: 46: 100%|██████████| 4/4 [00:00<00:00, 12.28it/s]
+
+ 59%|█████▉    | 47/80 [01:09<00:47,  1.44s/it]
+
+Tracking Time Step: 47:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 47:  20%|██        | 2/10 [00:00<00:00, 12.22it/s][A
+
+Tracking Time Step: 47:  40%|████      | 4/10 [00:00<00:00, 12.63it/s][A
+
+Tracking Time Step: 47:  60%|██████    | 6/10 [00:00<00:00, 12.61it/s][A
+
+Tracking Time Step: 47:  80%|████████  | 8/10 [00:00<00:00, 12.52it/s][A
+
+Tracking Time Step: 47: 100%|██████████| 10/10 [00:00<00:00, 12.88it/s][A
+Tracking Time Step: 47: 100%|██████████| 10/10 [00:00<00:00, 12.71it/s]
+
+
+SplatGuard Refine: 47:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 47:  50%|█████     | 2/4 [00:00<00:00, 13.05it/s][A
+
+SplatGuard Refine: 47: 100%|██████████| 4/4 [00:00<00:00, 12.45it/s][A
+SplatGuard Refine: 47: 100%|██████████| 4/4 [00:00<00:00, 12.52it/s]
+
+Selected Keyframes at Frame 47: [29, 9, 19, 0, 39, 47]
+
+
+Mapping Time Step: 47:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 47:  30%|███       | 3/10 [00:00<00:00, 21.46it/s][A
+
+Mapping Time Step: 47:  60%|██████    | 6/10 [00:00<00:00, 20.98it/s][A
+
+Mapping Time Step: 47:  90%|█████████ | 9/10 [00:00<00:00, 21.44it/s][A
+Mapping Time Step: 47: 100%|██████████| 10/10 [00:00<00:00, 21.20it/s]
+
+ 60%|██████    | 48/80 [01:11<00:49,  1.54s/it]
+
+Tracking Time Step: 48:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 48:  20%|██        | 2/10 [00:00<00:00, 13.64it/s][A
+
+Tracking Time Step: 48:  40%|████      | 4/10 [00:00<00:00, 12.86it/s][A
+
+Tracking Time Step: 48:  60%|██████    | 6/10 [00:00<00:00, 12.81it/s][A
+
+Tracking Time Step: 48:  80%|████████  | 8/10 [00:00<00:00, 12.67it/s][A
+
+Tracking Time Step: 48: 100%|██████████| 10/10 [00:00<00:00, 12.74it/s][A
+Tracking Time Step: 48: 100%|██████████| 10/10 [00:00<00:00, 12.79it/s]
+
+
+SplatGuard Refine: 48:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 48:  50%|█████     | 2/4 [00:00<00:00, 12.68it/s][A
+
+SplatGuard Refine: 48: 100%|██████████| 4/4 [00:00<00:00, 12.86it/s][A
+SplatGuard Refine: 48: 100%|██████████| 4/4 [00:00<00:00, 12.82it/s]
+
+ 61%|██████▏   | 49/80 [01:12<00:44,  1.43s/it]
+
+Tracking Time Step: 49:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 49:  20%|██        | 2/10 [00:00<00:00, 13.55it/s][A
+
+Tracking Time Step: 49:  40%|████      | 4/10 [00:00<00:00, 12.74it/s][A
+
+Tracking Time Step: 49:  60%|██████    | 6/10 [00:00<00:00, 13.19it/s][A
+
+Tracking Time Step: 49:  80%|████████  | 8/10 [00:00<00:00, 12.84it/s][A
+
+Tracking Time Step: 49: 100%|██████████| 10/10 [00:00<00:00, 13.09it/s][A
+Tracking Time Step: 49: 100%|██████████| 10/10 [00:00<00:00, 13.05it/s]
+
+
+SplatGuard Refine: 49:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 49:  50%|█████     | 2/4 [00:00<00:00, 13.00it/s][A
+
+SplatGuard Refine: 49: 100%|██████████| 4/4 [00:00<00:00, 12.40it/s][A
+SplatGuard Refine: 49: 100%|██████████| 4/4 [00:00<00:00, 12.47it/s]
+
+
+Tracking Result Time Step: 49:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 49:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 49 | Rel Pose Error: 0.001577709 | Pose Error: 0.0129528 | ATE RMSE=0.003337][A
+
+Tracking Result Time Step: 49: 100%|██████████| 1/1 [00:00<00:00,  5.52it/s, Time-Step: 49 | Rel Pose Error: 0.001577709 | Pose Error: 0.0129528 | ATE RMSE=0.003337][A
+Tracking Result Time Step: 49: 100%|██████████| 1/1 [00:00<00:00,  5.51it/s, Time-Step: 49 | Rel Pose Error: 0.001577709 | Pose Error: 0.0129528 | ATE RMSE=0.003337]
+
+Selected Keyframes at Frame 49: [29, 19, 0, 9, 39, 49]
+
+
+Mapping Time Step: 49:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 49:  30%|███       | 3/10 [00:00<00:00, 24.60it/s][A
+
+Mapping Time Step: 49:  60%|██████    | 6/10 [00:00<00:00, 21.96it/s][A
+
+Mapping Time Step: 49:  90%|█████████ | 9/10 [00:00<00:00, 21.55it/s][A
+Mapping Time Step: 49: 100%|██████████| 10/10 [00:00<00:00, 21.98it/s]
+
+
+Mapping Result Time Step: 49:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 49:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 49 | Frame 49 | PSNR: 36.68327 | Depth RMSE: 0.005592692 | L1=0.005592692][A
+Mapping Result Time Step: 49: 100%|██████████| 1/1 [00:00<00:00, 26.23it/s, Time-Step: 49 | Frame 49 | PSNR: 36.68327 | Depth RMSE: 0.005592692 | L1=0.005592692]
+
+ 62%|██████▎   | 50/80 [01:14<00:47,  1.59s/it]
+
+Tracking Time Step: 50:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 50:  20%|██        | 2/10 [00:00<00:00, 12.51it/s][A
+
+Tracking Time Step: 50:  40%|████      | 4/10 [00:00<00:00, 12.39it/s][A
+
+Tracking Time Step: 50:  60%|██████    | 6/10 [00:00<00:00, 12.56it/s][A
+
+Tracking Time Step: 50:  80%|████████  | 8/10 [00:00<00:00, 12.49it/s][A
+
+Tracking Time Step: 50: 100%|██████████| 10/10 [00:00<00:00, 12.71it/s][A
+Tracking Time Step: 50: 100%|██████████| 10/10 [00:00<00:00, 12.60it/s]
+
+
+SplatGuard Refine: 50:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 50:  50%|█████     | 2/4 [00:00<00:00, 12.70it/s][A
+
+SplatGuard Refine: 50: 100%|██████████| 4/4 [00:00<00:00, 12.84it/s][A
+SplatGuard Refine: 50: 100%|██████████| 4/4 [00:00<00:00, 12.80it/s]
+
+ 64%|██████▍   | 51/80 [01:16<00:42,  1.47s/it]
+
+Tracking Time Step: 51:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 51:  20%|██        | 2/10 [00:00<00:00, 13.05it/s][A
+
+Tracking Time Step: 51:  40%|████      | 4/10 [00:00<00:00, 12.81it/s][A
+
+Tracking Time Step: 51:  60%|██████    | 6/10 [00:00<00:00, 12.68it/s][A
+
+Tracking Time Step: 51:  80%|████████  | 8/10 [00:00<00:00, 12.60it/s][A
+
+Tracking Time Step: 51: 100%|██████████| 10/10 [00:00<00:00, 12.45it/s][A
+Tracking Time Step: 51: 100%|██████████| 10/10 [00:00<00:00, 12.57it/s]
+
+
+SplatGuard Refine: 51:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 51:  50%|█████     | 2/4 [00:00<00:00, 12.05it/s][A
+
+SplatGuard Refine: 51: 100%|██████████| 4/4 [00:00<00:00, 12.87it/s][A
+SplatGuard Refine: 51: 100%|██████████| 4/4 [00:00<00:00, 12.72it/s]
+
+Selected Keyframes at Frame 51: [0, 39, 29, 19, 9, 49, 51]
+
+
+Mapping Time Step: 51:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 51:  30%|███       | 3/10 [00:00<00:00, 23.03it/s][A
+
+Mapping Time Step: 51:  60%|██████    | 6/10 [00:00<00:00, 21.52it/s][A
+
+Mapping Time Step: 51:  90%|█████████ | 9/10 [00:00<00:00, 21.58it/s][A
+Mapping Time Step: 51: 100%|██████████| 10/10 [00:00<00:00, 21.58it/s]
+
+ 65%|██████▌   | 52/80 [01:17<00:43,  1.56s/it]
+
+Tracking Time Step: 52:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 52:  20%|██        | 2/10 [00:00<00:00, 13.39it/s][A
+
+Tracking Time Step: 52:  40%|████      | 4/10 [00:00<00:00, 12.65it/s][A
+
+Tracking Time Step: 52:  60%|██████    | 6/10 [00:00<00:00, 13.13it/s][A
+
+Tracking Time Step: 52:  80%|████████  | 8/10 [00:00<00:00, 12.66it/s][A
+
+Tracking Time Step: 52: 100%|██████████| 10/10 [00:00<00:00, 12.92it/s][A
+Tracking Time Step: 52: 100%|██████████| 10/10 [00:00<00:00, 12.90it/s]
+
+
+SplatGuard Refine: 52:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 52:  50%|█████     | 2/4 [00:00<00:00, 14.56it/s][A
+
+SplatGuard Refine: 52: 100%|██████████| 4/4 [00:00<00:00, 13.31it/s][A
+SplatGuard Refine: 52: 100%|██████████| 4/4 [00:00<00:00, 13.47it/s]
+
+ 66%|██████▋   | 53/80 [01:18<00:38,  1.44s/it]
+
+Tracking Time Step: 53:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 53:  20%|██        | 2/10 [00:00<00:00, 12.35it/s][A
+
+Tracking Time Step: 53:  40%|████      | 4/10 [00:00<00:00, 12.47it/s][A
+
+Tracking Time Step: 53:  60%|██████    | 6/10 [00:00<00:00, 12.53it/s][A
+
+Tracking Time Step: 53:  80%|████████  | 8/10 [00:00<00:00, 12.48it/s][A
+
+Tracking Time Step: 53: 100%|██████████| 10/10 [00:00<00:00, 12.38it/s][A
+Tracking Time Step: 53: 100%|██████████| 10/10 [00:00<00:00, 12.42it/s]
+
+
+SplatGuard Refine: 53:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 53:  50%|█████     | 2/4 [00:00<00:00, 12.48it/s][A
+
+SplatGuard Refine: 53: 100%|██████████| 4/4 [00:00<00:00, 12.73it/s][A
+SplatGuard Refine: 53: 100%|██████████| 4/4 [00:00<00:00, 12.68it/s]
+
+Selected Keyframes at Frame 53: [29, 0, 39, 9, 19, 49, 53]
+
+
+Mapping Time Step: 53:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 53:  30%|███       | 3/10 [00:00<00:00, 21.47it/s][A
+
+Mapping Time Step: 53:  60%|██████    | 6/10 [00:00<00:00, 21.37it/s][A
+
+Mapping Time Step: 53:  90%|█████████ | 9/10 [00:00<00:00, 21.08it/s][A
+Mapping Time Step: 53: 100%|██████████| 10/10 [00:00<00:00, 21.62it/s]
+
+ 68%|██████▊   | 54/80 [01:20<00:40,  1.55s/it]
+
+Tracking Time Step: 54:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 54:  20%|██        | 2/10 [00:00<00:00, 12.74it/s][A
+
+Tracking Time Step: 54:  40%|████      | 4/10 [00:00<00:00, 12.77it/s][A
+
+Tracking Time Step: 54:  60%|██████    | 6/10 [00:00<00:00, 12.43it/s][A
+
+Tracking Time Step: 54:  80%|████████  | 8/10 [00:00<00:00, 12.48it/s][A
+
+Tracking Time Step: 54: 100%|██████████| 10/10 [00:00<00:00, 12.50it/s][A
+Tracking Time Step: 54: 100%|██████████| 10/10 [00:00<00:00, 12.52it/s]
+
+
+SplatGuard Refine: 54:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 54:  50%|█████     | 2/4 [00:00<00:00, 12.69it/s][A
+
+SplatGuard Refine: 54: 100%|██████████| 4/4 [00:00<00:00, 12.35it/s][A
+SplatGuard Refine: 54: 100%|██████████| 4/4 [00:00<00:00, 12.39it/s]
+
+ 69%|██████▉   | 55/80 [01:21<00:36,  1.44s/it]
+
+Tracking Time Step: 55:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 55:  20%|██        | 2/10 [00:00<00:00, 12.39it/s][A
+
+Tracking Time Step: 55:  40%|████      | 4/10 [00:00<00:00, 12.31it/s][A
+
+Tracking Time Step: 55:  60%|██████    | 6/10 [00:00<00:00, 12.60it/s][A
+
+Tracking Time Step: 55:  80%|████████  | 8/10 [00:00<00:00, 12.52it/s][A
+
+Tracking Time Step: 55: 100%|██████████| 10/10 [00:00<00:00, 12.35it/s][A
+Tracking Time Step: 55: 100%|██████████| 10/10 [00:00<00:00, 12.40it/s]
+
+
+SplatGuard Refine: 55:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 55:  50%|█████     | 2/4 [00:00<00:00, 12.51it/s][A
+
+SplatGuard Refine: 55: 100%|██████████| 4/4 [00:00<00:00, 12.54it/s][A
+SplatGuard Refine: 55: 100%|██████████| 4/4 [00:00<00:00, 12.53it/s]
+
+Selected Keyframes at Frame 55: [19, 29, 39, 0, 9, 49, 55]
+
+
+Mapping Time Step: 55:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 55:  30%|███       | 3/10 [00:00<00:00, 25.00it/s][A
+
+Mapping Time Step: 55:  60%|██████    | 6/10 [00:00<00:00, 22.17it/s][A
+
+Mapping Time Step: 55:  90%|█████████ | 9/10 [00:00<00:00, 21.87it/s][A
+Mapping Time Step: 55: 100%|██████████| 10/10 [00:00<00:00, 22.19it/s]
+
+ 70%|███████   | 56/80 [01:23<00:37,  1.54s/it]
+
+Tracking Time Step: 56:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 56:  20%|██        | 2/10 [00:00<00:00, 12.80it/s][A
+
+Tracking Time Step: 56:  40%|████      | 4/10 [00:00<00:00, 12.67it/s][A
+
+Tracking Time Step: 56:  60%|██████    | 6/10 [00:00<00:00, 12.54it/s][A
+
+Tracking Time Step: 56:  80%|████████  | 8/10 [00:00<00:00, 12.92it/s][A
+
+Tracking Time Step: 56: 100%|██████████| 10/10 [00:00<00:00, 12.69it/s][A
+Tracking Time Step: 56: 100%|██████████| 10/10 [00:00<00:00, 12.70it/s]
+
+
+SplatGuard Refine: 56:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 56:  50%|█████     | 2/4 [00:00<00:00, 12.48it/s][A
+
+SplatGuard Refine: 56: 100%|██████████| 4/4 [00:00<00:00, 12.42it/s][A
+SplatGuard Refine: 56: 100%|██████████| 4/4 [00:00<00:00, 12.41it/s]
+
+ 71%|███████▏  | 57/80 [01:24<00:33,  1.44s/it]
+
+Tracking Time Step: 57:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 57:  20%|██        | 2/10 [00:00<00:00, 12.09it/s][A
+
+Tracking Time Step: 57:  40%|████      | 4/10 [00:00<00:00, 12.48it/s][A
+
+Tracking Time Step: 57:  60%|██████    | 6/10 [00:00<00:00, 12.47it/s][A
+
+Tracking Time Step: 57:  80%|████████  | 8/10 [00:00<00:00, 12.30it/s][A
+
+Tracking Time Step: 57: 100%|██████████| 10/10 [00:00<00:00, 12.41it/s][A
+Tracking Time Step: 57: 100%|██████████| 10/10 [00:00<00:00, 12.38it/s]
+
+
+SplatGuard Refine: 57:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 57:  50%|█████     | 2/4 [00:00<00:00, 12.66it/s][A
+
+SplatGuard Refine: 57: 100%|██████████| 4/4 [00:00<00:00, 12.83it/s][A
+SplatGuard Refine: 57: 100%|██████████| 4/4 [00:00<00:00, 12.79it/s]
+
+Selected Keyframes at Frame 57: [39, 29, 0, 9, 19, 49, 57]
+
+
+Mapping Time Step: 57:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 57:  30%|███       | 3/10 [00:00<00:00, 21.73it/s][A
+
+Mapping Time Step: 57:  60%|██████    | 6/10 [00:00<00:00, 21.47it/s][A
+
+Mapping Time Step: 57:  90%|█████████ | 9/10 [00:00<00:00, 21.06it/s][A
+Mapping Time Step: 57: 100%|██████████| 10/10 [00:00<00:00, 21.65it/s]
+
+ 72%|███████▎  | 58/80 [01:26<00:33,  1.54s/it]
+
+Tracking Time Step: 58:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 58:  20%|██        | 2/10 [00:00<00:00, 12.86it/s][A
+
+Tracking Time Step: 58:  40%|████      | 4/10 [00:00<00:00, 12.94it/s][A
+
+Tracking Time Step: 58:  60%|██████    | 6/10 [00:00<00:00, 12.83it/s][A
+
+Tracking Time Step: 58:  80%|████████  | 8/10 [00:00<00:00, 12.78it/s][A
+
+Tracking Time Step: 58: 100%|██████████| 10/10 [00:00<00:00, 12.47it/s][A
+Tracking Time Step: 58: 100%|██████████| 10/10 [00:00<00:00, 12.63it/s]
+
+
+SplatGuard Refine: 58:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 58:  50%|█████     | 2/4 [00:00<00:00, 12.55it/s][A
+
+SplatGuard Refine: 58: 100%|██████████| 4/4 [00:00<00:00, 12.70it/s][A
+SplatGuard Refine: 58: 100%|██████████| 4/4 [00:00<00:00, 12.66it/s]
+
+ 74%|███████▍  | 59/80 [01:27<00:30,  1.44s/it]
+
+Tracking Time Step: 59:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 59:  20%|██        | 2/10 [00:00<00:00, 12.92it/s][A
+
+Tracking Time Step: 59:  40%|████      | 4/10 [00:00<00:00, 13.17it/s][A
+
+Tracking Time Step: 59:  60%|██████    | 6/10 [00:00<00:00, 12.64it/s][A
+
+Tracking Time Step: 59:  80%|████████  | 8/10 [00:00<00:00, 12.71it/s][A
+
+Tracking Time Step: 59: 100%|██████████| 10/10 [00:00<00:00, 12.68it/s][A
+Tracking Time Step: 59: 100%|██████████| 10/10 [00:00<00:00, 12.74it/s]
+
+
+SplatGuard Refine: 59:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 59:  50%|█████     | 2/4 [00:00<00:00, 13.28it/s][A
+
+SplatGuard Refine: 59: 100%|██████████| 4/4 [00:00<00:00, 12.54it/s][A
+SplatGuard Refine: 59: 100%|██████████| 4/4 [00:00<00:00, 12.63it/s]
+
+
+Tracking Result Time Step: 59:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 59:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 59 | Rel Pose Error: 0.001138081 | Pose Error: 0.01057744 | ATE RMSE=0.003534][A
+
+Tracking Result Time Step: 59: 100%|██████████| 1/1 [00:00<00:00,  4.47it/s, Time-Step: 59 | Rel Pose Error: 0.001138081 | Pose Error: 0.01057744 | ATE RMSE=0.003534][A
+Tracking Result Time Step: 59: 100%|██████████| 1/1 [00:00<00:00,  4.46it/s, Time-Step: 59 | Rel Pose Error: 0.001138081 | Pose Error: 0.01057744 | ATE RMSE=0.003534]
+
+Selected Keyframes at Frame 59: [29, 9, 0, 19, 39, 49, 59]
+
+
+Mapping Time Step: 59:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 59:  30%|███       | 3/10 [00:00<00:00, 23.84it/s][A
+
+Mapping Time Step: 59:  60%|██████    | 6/10 [00:00<00:00, 22.63it/s][A
+
+Mapping Time Step: 59:  90%|█████████ | 9/10 [00:00<00:00, 21.45it/s][A
+Mapping Time Step: 59: 100%|██████████| 10/10 [00:00<00:00, 21.74it/s]
+
+
+Mapping Result Time Step: 59:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 59:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 59 | Frame 59 | PSNR: 35.02243 | Depth RMSE: 0.005912987 | L1=0.005912987][A
+Mapping Result Time Step: 59: 100%|██████████| 1/1 [00:00<00:00, 34.15it/s, Time-Step: 59 | Frame 59 | PSNR: 35.02243 | Depth RMSE: 0.005912987 | L1=0.005912987]
+
+ 75%|███████▌  | 60/80 [01:29<00:32,  1.61s/it]
+
+Tracking Time Step: 60:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 60:  20%|██        | 2/10 [00:00<00:00, 12.98it/s][A
+
+Tracking Time Step: 60:  40%|████      | 4/10 [00:00<00:00, 12.63it/s][A
+
+Tracking Time Step: 60:  60%|██████    | 6/10 [00:00<00:00, 12.58it/s][A
+
+Tracking Time Step: 60:  80%|████████  | 8/10 [00:00<00:00, 12.71it/s][A
+
+Tracking Time Step: 60: 100%|██████████| 10/10 [00:00<00:00, 12.50it/s][A
+Tracking Time Step: 60: 100%|██████████| 10/10 [00:00<00:00, 12.58it/s]
+
+
+SplatGuard Refine: 60:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 60:  50%|█████     | 2/4 [00:00<00:00, 12.62it/s][A
+
+SplatGuard Refine: 60: 100%|██████████| 4/4 [00:00<00:00, 12.84it/s][A
+SplatGuard Refine: 60: 100%|██████████| 4/4 [00:00<00:00, 12.79it/s]
+
+ 76%|███████▋  | 61/80 [01:31<00:28,  1.49s/it]
+
+Tracking Time Step: 61:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 61:  20%|██        | 2/10 [00:00<00:00, 12.54it/s][A
+
+Tracking Time Step: 61:  40%|████      | 4/10 [00:00<00:00, 12.54it/s][A
+
+Tracking Time Step: 61:  60%|██████    | 6/10 [00:00<00:00, 12.59it/s][A
+
+Tracking Time Step: 61:  80%|████████  | 8/10 [00:00<00:00, 12.39it/s][A
+
+Tracking Time Step: 61: 100%|██████████| 10/10 [00:00<00:00, 12.54it/s][A
+Tracking Time Step: 61: 100%|██████████| 10/10 [00:00<00:00, 12.52it/s]
+
+
+SplatGuard Refine: 61:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 61:  50%|█████     | 2/4 [00:00<00:00, 13.02it/s][A
+
+SplatGuard Refine: 61: 100%|██████████| 4/4 [00:00<00:00, 13.00it/s][A
+SplatGuard Refine: 61: 100%|██████████| 4/4 [00:00<00:00, 12.99it/s]
+
+Selected Keyframes at Frame 61: [29, 0, 9, 39, 49, 19, 59, 61]
+
+
+Mapping Time Step: 61:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 61:  30%|███       | 3/10 [00:00<00:00, 21.58it/s][A
+
+Mapping Time Step: 61:  60%|██████    | 6/10 [00:00<00:00, 21.46it/s][A
+
+Mapping Time Step: 61:  90%|█████████ | 9/10 [00:00<00:00, 21.15it/s][A
+Mapping Time Step: 61: 100%|██████████| 10/10 [00:00<00:00, 21.67it/s]
+
+ 78%|███████▊  | 62/80 [01:32<00:28,  1.58s/it]
+
+Tracking Time Step: 62:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 62:  20%|██        | 2/10 [00:00<00:00, 12.85it/s][A
+
+Tracking Time Step: 62:  40%|████      | 4/10 [00:00<00:00, 12.83it/s][A
+
+Tracking Time Step: 62:  60%|██████    | 6/10 [00:00<00:00, 12.47it/s][A
+
+Tracking Time Step: 62:  80%|████████  | 8/10 [00:00<00:00, 12.49it/s][A
+
+Tracking Time Step: 62: 100%|██████████| 10/10 [00:00<00:00, 12.55it/s][A
+Tracking Time Step: 62: 100%|██████████| 10/10 [00:00<00:00, 12.57it/s]
+
+
+SplatGuard Refine: 62:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 62:  50%|█████     | 2/4 [00:00<00:00, 13.02it/s][A
+
+SplatGuard Refine: 62: 100%|██████████| 4/4 [00:00<00:00, 12.45it/s][A
+SplatGuard Refine: 62: 100%|██████████| 4/4 [00:00<00:00, 12.52it/s]
+
+ 79%|███████▉  | 63/80 [01:34<00:24,  1.46s/it]
+
+Tracking Time Step: 63:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 63:  20%|██        | 2/10 [00:00<00:00, 12.93it/s][A
+
+Tracking Time Step: 63:  40%|████      | 4/10 [00:00<00:00, 12.53it/s][A
+
+Tracking Time Step: 63:  60%|██████    | 6/10 [00:00<00:00, 12.47it/s][A
+
+Tracking Time Step: 63:  80%|████████  | 8/10 [00:00<00:00, 12.52it/s][A
+
+Tracking Time Step: 63: 100%|██████████| 10/10 [00:00<00:00, 12.37it/s][A
+Tracking Time Step: 63: 100%|██████████| 10/10 [00:00<00:00, 12.45it/s]
+
+
+SplatGuard Refine: 63:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 63:  50%|█████     | 2/4 [00:00<00:00, 12.56it/s][A
+
+SplatGuard Refine: 63: 100%|██████████| 4/4 [00:00<00:00, 12.71it/s][A
+SplatGuard Refine: 63: 100%|██████████| 4/4 [00:00<00:00, 12.67it/s]
+
+Selected Keyframes at Frame 63: [0, 49, 39, 9, 29, 19, 59, 63]
+
+
+Mapping Time Step: 63:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 63:  30%|███       | 3/10 [00:00<00:00, 22.27it/s][A
+
+Mapping Time Step: 63:  60%|██████    | 6/10 [00:00<00:00, 21.00it/s][A
+
+Mapping Time Step: 63:  90%|█████████ | 9/10 [00:00<00:00, 21.24it/s][A
+Mapping Time Step: 63: 100%|██████████| 10/10 [00:00<00:00, 21.40it/s]
+
+ 80%|████████  | 64/80 [01:35<00:24,  1.56s/it]
+
+Tracking Time Step: 64:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 64:  20%|██        | 2/10 [00:00<00:00, 12.38it/s][A
+
+Tracking Time Step: 64:  40%|████      | 4/10 [00:00<00:00, 12.52it/s][A
+
+Tracking Time Step: 64:  60%|██████    | 6/10 [00:00<00:00, 12.58it/s][A
+
+Tracking Time Step: 64:  80%|████████  | 8/10 [00:00<00:00, 12.50it/s][A
+
+Tracking Time Step: 64: 100%|██████████| 10/10 [00:00<00:00, 12.80it/s][A
+Tracking Time Step: 64: 100%|██████████| 10/10 [00:00<00:00, 12.66it/s]
+
+
+SplatGuard Refine: 64:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 64:  50%|█████     | 2/4 [00:00<00:00, 13.30it/s][A
+
+SplatGuard Refine: 64: 100%|██████████| 4/4 [00:00<00:00, 12.54it/s][A
+SplatGuard Refine: 64: 100%|██████████| 4/4 [00:00<00:00, 12.63it/s]
+
+ 81%|████████▏ | 65/80 [01:37<00:21,  1.45s/it]
+
+Tracking Time Step: 65:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 65:  20%|██        | 2/10 [00:00<00:00, 12.93it/s][A
+
+Tracking Time Step: 65:  40%|████      | 4/10 [00:00<00:00, 12.41it/s][A
+
+Tracking Time Step: 65:  60%|██████    | 6/10 [00:00<00:00, 12.48it/s][A
+
+Tracking Time Step: 65:  80%|████████  | 8/10 [00:00<00:00, 12.55it/s][A
+
+Tracking Time Step: 65: 100%|██████████| 10/10 [00:00<00:00, 12.36it/s][A
+Tracking Time Step: 65: 100%|██████████| 10/10 [00:00<00:00, 12.44it/s]
+
+
+SplatGuard Refine: 65:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 65:  50%|█████     | 2/4 [00:00<00:00, 12.35it/s][A
+
+SplatGuard Refine: 65: 100%|██████████| 4/4 [00:00<00:00, 12.61it/s][A
+SplatGuard Refine: 65: 100%|██████████| 4/4 [00:00<00:00, 12.56it/s]
+
+Selected Keyframes at Frame 65: [0, 19, 9, 49, 39, 29, 59, 65]
+
+
+Mapping Time Step: 65:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 65:  30%|███       | 3/10 [00:00<00:00, 24.56it/s][A
+
+Mapping Time Step: 65:  60%|██████    | 6/10 [00:00<00:00, 23.01it/s][A
+
+Mapping Time Step: 65:  90%|█████████ | 9/10 [00:00<00:00, 21.68it/s][A
+Mapping Time Step: 65: 100%|██████████| 10/10 [00:00<00:00, 21.92it/s]
+
+ 82%|████████▎ | 66/80 [01:38<00:21,  1.55s/it]
+
+Tracking Time Step: 66:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 66:  20%|██        | 2/10 [00:00<00:00, 12.80it/s][A
+
+Tracking Time Step: 66:  40%|████      | 4/10 [00:00<00:00, 12.91it/s][A
+
+Tracking Time Step: 66:  60%|██████    | 6/10 [00:00<00:00, 12.78it/s][A
+
+Tracking Time Step: 66:  80%|████████  | 8/10 [00:00<00:00, 12.46it/s][A
+
+Tracking Time Step: 66: 100%|██████████| 10/10 [00:00<00:00, 12.52it/s][A
+Tracking Time Step: 66: 100%|██████████| 10/10 [00:00<00:00, 12.59it/s]
+
+
+SplatGuard Refine: 66:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 66:  50%|█████     | 2/4 [00:00<00:00, 12.73it/s][A
+
+SplatGuard Refine: 66: 100%|██████████| 4/4 [00:00<00:00, 12.89it/s][A
+SplatGuard Refine: 66: 100%|██████████| 4/4 [00:00<00:00, 12.86it/s]
+
+ 84%|████████▍ | 67/80 [01:40<00:18,  1.44s/it]
+
+Tracking Time Step: 67:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 67:  20%|██        | 2/10 [00:00<00:00, 13.74it/s][A
+
+Tracking Time Step: 67:  40%|████      | 4/10 [00:00<00:00, 12.95it/s][A
+
+Tracking Time Step: 67:  60%|██████    | 6/10 [00:00<00:00, 12.70it/s][A
+
+Tracking Time Step: 67:  80%|████████  | 8/10 [00:00<00:00, 12.58it/s][A
+
+Tracking Time Step: 67: 100%|██████████| 10/10 [00:00<00:00, 12.38it/s][A
+Tracking Time Step: 67: 100%|██████████| 10/10 [00:00<00:00, 12.58it/s]
+
+
+SplatGuard Refine: 67:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 67:  50%|█████     | 2/4 [00:00<00:00, 12.19it/s][A
+
+SplatGuard Refine: 67: 100%|██████████| 4/4 [00:00<00:00, 12.41it/s][A
+SplatGuard Refine: 67: 100%|██████████| 4/4 [00:00<00:00, 12.37it/s]
+
+Selected Keyframes at Frame 67: [0, 39, 9, 19, 49, 29, 59, 67]
+
+
+Mapping Time Step: 67:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 67:  30%|███       | 3/10 [00:00<00:00, 24.60it/s][A
+
+Mapping Time Step: 67:  60%|██████    | 6/10 [00:00<00:00, 22.99it/s][A
+
+Mapping Time Step: 67:  90%|█████████ | 9/10 [00:00<00:00, 21.60it/s][A
+Mapping Time Step: 67: 100%|██████████| 10/10 [00:00<00:00, 21.86it/s]
+
+ 85%|████████▌ | 68/80 [01:41<00:18,  1.55s/it]
+
+Tracking Time Step: 68:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 68:  20%|██        | 2/10 [00:00<00:00, 12.72it/s][A
+
+Tracking Time Step: 68:  40%|████      | 4/10 [00:00<00:00, 12.88it/s][A
+
+Tracking Time Step: 68:  60%|██████    | 6/10 [00:00<00:00, 12.68it/s][A
+
+Tracking Time Step: 68:  80%|████████  | 8/10 [00:00<00:00, 12.56it/s][A
+
+Tracking Time Step: 68: 100%|██████████| 10/10 [00:00<00:00, 12.92it/s][A
+Tracking Time Step: 68: 100%|██████████| 10/10 [00:00<00:00, 12.81it/s]
+
+
+SplatGuard Refine: 68:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 68:  50%|█████     | 2/4 [00:00<00:00, 13.73it/s][A
+
+SplatGuard Refine: 68: 100%|██████████| 4/4 [00:00<00:00, 13.31it/s][A
+SplatGuard Refine: 68: 100%|██████████| 4/4 [00:00<00:00, 13.35it/s]
+
+ 86%|████████▋ | 69/80 [01:43<00:15,  1.43s/it]
+
+Tracking Time Step: 69:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 69:  20%|██        | 2/10 [00:00<00:00, 12.49it/s][A
+
+Tracking Time Step: 69:  40%|████      | 4/10 [00:00<00:00, 12.75it/s][A
+
+Tracking Time Step: 69:  60%|██████    | 6/10 [00:00<00:00, 12.78it/s][A
+
+Tracking Time Step: 69:  80%|████████  | 8/10 [00:00<00:00, 12.92it/s][A
+
+Tracking Time Step: 69: 100%|██████████| 10/10 [00:00<00:00, 12.91it/s][A
+Tracking Time Step: 69: 100%|██████████| 10/10 [00:00<00:00, 12.84it/s]
+
+
+SplatGuard Refine: 69:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 69:  50%|█████     | 2/4 [00:00<00:00, 13.01it/s][A
+
+SplatGuard Refine: 69: 100%|██████████| 4/4 [00:00<00:00, 13.34it/s][A
+SplatGuard Refine: 69: 100%|██████████| 4/4 [00:00<00:00, 13.27it/s]
+
+
+Tracking Result Time Step: 69:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 69:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 69 | Rel Pose Error: 0.002587708 | Pose Error: 0.01140823 | ATE RMSE=0.003513][A
+
+Tracking Result Time Step: 69: 100%|██████████| 1/1 [00:00<00:00,  3.88it/s, Time-Step: 69 | Rel Pose Error: 0.002587708 | Pose Error: 0.01140823 | ATE RMSE=0.003513][A
+Tracking Result Time Step: 69: 100%|██████████| 1/1 [00:00<00:00,  3.87it/s, Time-Step: 69 | Rel Pose Error: 0.002587708 | Pose Error: 0.01140823 | ATE RMSE=0.003513]
+
+Selected Keyframes at Frame 69: [29, 19, 0, 39, 49, 9, 59, 69]
+
+
+Mapping Time Step: 69:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 69:  30%|███       | 3/10 [00:00<00:00, 22.51it/s][A
+
+Mapping Time Step: 69:  60%|██████    | 6/10 [00:00<00:00, 21.28it/s][A
+
+Mapping Time Step: 69:  90%|█████████ | 9/10 [00:00<00:00, 21.31it/s][A
+Mapping Time Step: 69: 100%|██████████| 10/10 [00:00<00:00, 21.54it/s]
+
+
+Mapping Result Time Step: 69:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 69:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 69 | Frame 69 | PSNR: 35.10044 | Depth RMSE: 0.006220714 | L1=0.006220714][A
+Mapping Result Time Step: 69: 100%|██████████| 1/1 [00:00<00:00, 26.57it/s, Time-Step: 69 | Frame 69 | PSNR: 35.10044 | Depth RMSE: 0.006220714 | L1=0.006220714]
+
+ 88%|████████▊ | 70/80 [01:45<00:16,  1.61s/it]
+
+Tracking Time Step: 70:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 70:  20%|██        | 2/10 [00:00<00:00, 12.87it/s][A
+
+Tracking Time Step: 70:  40%|████      | 4/10 [00:00<00:00, 12.83it/s][A
+
+Tracking Time Step: 70:  60%|██████    | 6/10 [00:00<00:00, 12.71it/s][A
+
+Tracking Time Step: 70:  80%|████████  | 8/10 [00:00<00:00, 12.58it/s][A
+
+Tracking Time Step: 70: 100%|██████████| 10/10 [00:00<00:00, 12.92it/s][A
+Tracking Time Step: 70: 100%|██████████| 10/10 [00:00<00:00, 12.82it/s]
+
+
+SplatGuard Refine: 70:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 70:  50%|█████     | 2/4 [00:00<00:00, 13.34it/s][A
+
+SplatGuard Refine: 70: 100%|██████████| 4/4 [00:00<00:00, 12.56it/s][A
+SplatGuard Refine: 70: 100%|██████████| 4/4 [00:00<00:00, 12.66it/s]
+
+ 89%|████████▉ | 71/80 [01:46<00:13,  1.48s/it]
+
+Tracking Time Step: 71:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 71:  20%|██        | 2/10 [00:00<00:00, 13.03it/s][A
+
+Tracking Time Step: 71:  40%|████      | 4/10 [00:00<00:00, 12.44it/s][A
+
+Tracking Time Step: 71:  60%|██████    | 6/10 [00:00<00:00, 12.50it/s][A
+
+Tracking Time Step: 71:  80%|████████  | 8/10 [00:00<00:00, 12.71it/s][A
+
+Tracking Time Step: 71: 100%|██████████| 10/10 [00:00<00:00, 12.65it/s][A
+Tracking Time Step: 71: 100%|██████████| 10/10 [00:00<00:00, 12.63it/s]
+
+
+SplatGuard Refine: 71:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 71:  50%|█████     | 2/4 [00:00<00:00, 12.52it/s][A
+
+SplatGuard Refine: 71: 100%|██████████| 4/4 [00:00<00:00, 12.48it/s][A
+SplatGuard Refine: 71: 100%|██████████| 4/4 [00:00<00:00, 12.47it/s]
+
+Selected Keyframes at Frame 71: [19, 9, 0, 29, 59, 49, 39, 69, 71]
+
+
+Mapping Time Step: 71:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 71:  30%|███       | 3/10 [00:00<00:00, 23.14it/s][A
+
+Mapping Time Step: 71:  60%|██████    | 6/10 [00:00<00:00, 22.05it/s][A
+
+Mapping Time Step: 71:  90%|█████████ | 9/10 [00:00<00:00, 21.88it/s][A
+Mapping Time Step: 71: 100%|██████████| 10/10 [00:00<00:00, 22.34it/s]
+
+ 90%|█████████ | 72/80 [01:47<00:12,  1.57s/it]
+
+Tracking Time Step: 72:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 72:  20%|██        | 2/10 [00:00<00:00, 13.31it/s][A
+
+Tracking Time Step: 72:  40%|████      | 4/10 [00:00<00:00, 14.39it/s][A
+
+Tracking Time Step: 72:  60%|██████    | 6/10 [00:00<00:00, 13.46it/s][A
+
+Tracking Time Step: 72:  80%|████████  | 8/10 [00:00<00:00, 13.31it/s][A
+
+Tracking Time Step: 72: 100%|██████████| 10/10 [00:00<00:00, 13.14it/s][A
+Tracking Time Step: 72: 100%|██████████| 10/10 [00:00<00:00, 13.33it/s]
+
+
+SplatGuard Refine: 72:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 72:  50%|█████     | 2/4 [00:00<00:00, 12.56it/s][A
+
+SplatGuard Refine: 72: 100%|██████████| 4/4 [00:00<00:00, 12.61it/s][A
+SplatGuard Refine: 72: 100%|██████████| 4/4 [00:00<00:00, 12.59it/s]
+
+ 91%|█████████▏| 73/80 [01:49<00:10,  1.45s/it]
+
+Tracking Time Step: 73:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 73:  20%|██        | 2/10 [00:00<00:00, 12.50it/s][A
+
+Tracking Time Step: 73:  40%|████      | 4/10 [00:00<00:00, 12.72it/s][A
+
+Tracking Time Step: 73:  60%|██████    | 6/10 [00:00<00:00, 12.68it/s][A
+
+Tracking Time Step: 73:  80%|████████  | 8/10 [00:00<00:00, 12.44it/s][A
+
+Tracking Time Step: 73: 100%|██████████| 10/10 [00:00<00:00, 12.59it/s][A
+Tracking Time Step: 73: 100%|██████████| 10/10 [00:00<00:00, 12.58it/s]
+
+
+SplatGuard Refine: 73:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 73:  50%|█████     | 2/4 [00:00<00:00, 12.77it/s][A
+
+SplatGuard Refine: 73: 100%|██████████| 4/4 [00:00<00:00, 12.89it/s][A
+SplatGuard Refine: 73: 100%|██████████| 4/4 [00:00<00:00, 12.86it/s]
+
+Selected Keyframes at Frame 73: [19, 9, 29, 49, 39, 0, 59, 69, 73]
+
+
+Mapping Time Step: 73:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 73:  30%|███       | 3/10 [00:00<00:00, 22.36it/s][A
+
+Mapping Time Step: 73:  60%|██████    | 6/10 [00:00<00:00, 21.04it/s][A
+
+Mapping Time Step: 73:  90%|█████████ | 9/10 [00:00<00:00, 21.18it/s][A
+Mapping Time Step: 73: 100%|██████████| 10/10 [00:00<00:00, 21.36it/s]
+
+ 92%|█████████▎| 74/80 [01:50<00:09,  1.55s/it]
+
+Tracking Time Step: 74:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 74:  20%|██        | 2/10 [00:00<00:00, 12.09it/s][A
+
+Tracking Time Step: 74:  40%|████      | 4/10 [00:00<00:00, 12.48it/s][A
+
+Tracking Time Step: 74:  60%|██████    | 6/10 [00:00<00:00, 12.52it/s][A
+
+Tracking Time Step: 74:  80%|████████  | 8/10 [00:00<00:00, 12.34it/s][A
+
+Tracking Time Step: 74: 100%|██████████| 10/10 [00:00<00:00, 12.48it/s][A
+Tracking Time Step: 74: 100%|██████████| 10/10 [00:00<00:00, 12.43it/s]
+
+
+SplatGuard Refine: 74:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 74:  50%|█████     | 2/4 [00:00<00:00, 12.61it/s][A
+
+SplatGuard Refine: 74: 100%|██████████| 4/4 [00:00<00:00, 12.81it/s][A
+SplatGuard Refine: 74: 100%|██████████| 4/4 [00:00<00:00, 12.76it/s]
+
+ 94%|█████████▍| 75/80 [01:52<00:07,  1.44s/it]
+
+Tracking Time Step: 75:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 75:  20%|██        | 2/10 [00:00<00:00, 12.80it/s][A
+
+Tracking Time Step: 75:  40%|████      | 4/10 [00:00<00:00, 12.37it/s][A
+
+Tracking Time Step: 75:  60%|██████    | 6/10 [00:00<00:00, 12.22it/s][A
+
+Tracking Time Step: 75:  80%|████████  | 8/10 [00:00<00:00, 12.35it/s][A
+
+Tracking Time Step: 75: 100%|██████████| 10/10 [00:00<00:00, 12.47it/s][A
+Tracking Time Step: 75: 100%|██████████| 10/10 [00:00<00:00, 12.42it/s]
+
+
+SplatGuard Refine: 75:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 75:  50%|█████     | 2/4 [00:00<00:00, 13.09it/s][A
+
+SplatGuard Refine: 75: 100%|██████████| 4/4 [00:00<00:00, 12.58it/s][A
+SplatGuard Refine: 75: 100%|██████████| 4/4 [00:00<00:00, 12.64it/s]
+
+Selected Keyframes at Frame 75: [49, 59, 29, 39, 19, 0, 9, 69, 75]
+
+
+Mapping Time Step: 75:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 75:  30%|███       | 3/10 [00:00<00:00, 22.08it/s][A
+
+Mapping Time Step: 75:  60%|██████    | 6/10 [00:00<00:00, 21.58it/s][A
+
+Mapping Time Step: 75:  90%|█████████ | 9/10 [00:00<00:00, 21.85it/s][A
+Mapping Time Step: 75: 100%|██████████| 10/10 [00:00<00:00, 21.60it/s]
+
+ 95%|█████████▌| 76/80 [01:53<00:06,  1.55s/it]
+
+Tracking Time Step: 76:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 76:  20%|██        | 2/10 [00:00<00:00, 12.93it/s][A
+
+Tracking Time Step: 76:  40%|████      | 4/10 [00:00<00:00, 12.73it/s][A
+
+Tracking Time Step: 76:  60%|██████    | 6/10 [00:00<00:00, 13.01it/s][A
+
+Tracking Time Step: 76:  80%|████████  | 8/10 [00:00<00:00, 12.53it/s][A
+
+Tracking Time Step: 76: 100%|██████████| 10/10 [00:00<00:00, 12.54it/s][A
+Tracking Time Step: 76: 100%|██████████| 10/10 [00:00<00:00, 12.63it/s]
+
+
+SplatGuard Refine: 76:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 76:  50%|█████     | 2/4 [00:00<00:00, 12.09it/s][A
+
+SplatGuard Refine: 76: 100%|██████████| 4/4 [00:00<00:00, 12.45it/s][A
+SplatGuard Refine: 76: 100%|██████████| 4/4 [00:00<00:00, 12.38it/s]
+
+ 96%|█████████▋| 77/80 [01:55<00:04,  1.45s/it]
+
+Tracking Time Step: 77:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 77:  20%|██        | 2/10 [00:00<00:00, 12.07it/s][A
+
+Tracking Time Step: 77:  40%|████      | 4/10 [00:00<00:00, 12.60it/s][A
+
+Tracking Time Step: 77:  60%|██████    | 6/10 [00:00<00:00, 12.61it/s][A
+
+Tracking Time Step: 77:  80%|████████  | 8/10 [00:00<00:00, 12.37it/s][A
+
+Tracking Time Step: 77: 100%|██████████| 10/10 [00:00<00:00, 12.46it/s][A
+Tracking Time Step: 77: 100%|██████████| 10/10 [00:00<00:00, 12.45it/s]
+
+
+SplatGuard Refine: 77:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 77:  50%|█████     | 2/4 [00:00<00:00, 12.77it/s][A
+
+SplatGuard Refine: 77: 100%|██████████| 4/4 [00:00<00:00, 12.91it/s][A
+SplatGuard Refine: 77: 100%|██████████| 4/4 [00:00<00:00, 12.87it/s]
+
+Selected Keyframes at Frame 77: [0, 19, 59, 9, 39, 29, 49, 69, 77]
+
+
+Mapping Time Step: 77:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 77:  30%|███       | 3/10 [00:00<00:00, 22.36it/s][A
+
+Mapping Time Step: 77:  60%|██████    | 6/10 [00:00<00:00, 21.41it/s][A
+
+Mapping Time Step: 77:  90%|█████████ | 9/10 [00:00<00:00, 21.55it/s][A
+Mapping Time Step: 77: 100%|██████████| 10/10 [00:00<00:00, 21.95it/s]
+
+ 98%|█████████▊| 78/80 [01:56<00:03,  1.55s/it]
+
+Tracking Time Step: 78:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 78:  20%|██        | 2/10 [00:00<00:00, 12.61it/s][A
+
+Tracking Time Step: 78:  40%|████      | 4/10 [00:00<00:00, 12.83it/s][A
+
+Tracking Time Step: 78:  60%|██████    | 6/10 [00:00<00:00, 12.47it/s][A
+
+Tracking Time Step: 78:  80%|████████  | 8/10 [00:00<00:00, 12.76it/s][A
+
+Tracking Time Step: 78: 100%|██████████| 10/10 [00:00<00:00, 12.69it/s][A
+Tracking Time Step: 78: 100%|██████████| 10/10 [00:00<00:00, 12.67it/s]
+
+
+SplatGuard Refine: 78:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 78:  50%|█████     | 2/4 [00:00<00:00, 12.25it/s][A
+
+SplatGuard Refine: 78: 100%|██████████| 4/4 [00:00<00:00, 12.67it/s][A
+SplatGuard Refine: 78: 100%|██████████| 4/4 [00:00<00:00, 12.59it/s]
+
+ 99%|█████████▉| 79/80 [01:58<00:01,  1.44s/it]
+
+Tracking Time Step: 79:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Tracking Time Step: 79:  20%|██        | 2/10 [00:00<00:00, 12.36it/s][A
+
+Tracking Time Step: 79:  40%|████      | 4/10 [00:00<00:00, 13.29it/s][A
+
+Tracking Time Step: 79:  60%|██████    | 6/10 [00:00<00:00, 13.21it/s][A
+
+Tracking Time Step: 79:  80%|████████  | 8/10 [00:00<00:00, 13.12it/s][A
+
+Tracking Time Step: 79: 100%|██████████| 10/10 [00:00<00:00, 12.99it/s][A
+Tracking Time Step: 79: 100%|██████████| 10/10 [00:00<00:00, 13.02it/s]
+
+
+SplatGuard Refine: 79:   0%|          | 0/4 [00:00<?, ?it/s][A
+
+SplatGuard Refine: 79:  50%|█████     | 2/4 [00:00<00:00, 12.16it/s][A
+
+SplatGuard Refine: 79: 100%|██████████| 4/4 [00:00<00:00, 12.56it/s][A
+SplatGuard Refine: 79: 100%|██████████| 4/4 [00:00<00:00, 12.48it/s]
+
+
+Tracking Result Time Step: 79:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Tracking Result Time Step: 79:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 79 | Rel Pose Error: 0.00138919 | Pose Error: 0.01104964 | ATE RMSE=0.00344][A
+
+Tracking Result Time Step: 79: 100%|██████████| 1/1 [00:00<00:00,  3.43it/s, Time-Step: 79 | Rel Pose Error: 0.00138919 | Pose Error: 0.01104964 | ATE RMSE=0.00344][A
+Tracking Result Time Step: 79: 100%|██████████| 1/1 [00:00<00:00,  3.42it/s, Time-Step: 79 | Rel Pose Error: 0.00138919 | Pose Error: 0.01104964 | ATE RMSE=0.00344]
+
+Selected Keyframes at Frame 79: [49, 69, 19, 29, 0, 59, 9, 39, 78, 79]
+
+
+Mapping Time Step: 79:   0%|          | 0/10 [00:00<?, ?it/s][A
+
+Mapping Time Step: 79:  30%|███       | 3/10 [00:00<00:00, 23.09it/s][A
+
+Mapping Time Step: 79:  60%|██████    | 6/10 [00:00<00:00, 21.69it/s][A
+
+Mapping Time Step: 79:  90%|█████████ | 9/10 [00:00<00:00, 21.54it/s][A
+Mapping Time Step: 79: 100%|██████████| 10/10 [00:00<00:00, 21.74it/s]
+
+
+Mapping Result Time Step: 79:   0%|          | 0/1 [00:00<?, ?it/s][A
+
+Mapping Result Time Step: 79:   0%|          | 0/1 [00:00<?, ?it/s, Time-Step: 79 | Frame 79 | PSNR: 36.38425 | Depth RMSE: 0.004879272 | L1=0.004879272][A
+Mapping Result Time Step: 79: 100%|██████████| 1/1 [00:00<00:00, 27.36it/s, Time-Step: 79 | Frame 79 | PSNR: 36.38425 | Depth RMSE: 0.004879272 | L1=0.004879272]
+
+100%|██████████| 80/80 [02:00<00:00,  1.63s/it]
+100%|██████████| 80/80 [02:00<00:00,  1.50s/it]
+
+Average Tracking/Iteration Time: 78.34462063221991 ms
+Average Tracking/Frame Time: 1.111147478222847 s
+Average Mapping/Iteration Time: 46.74741233267436 ms
+Average Mapping/Frame Time: 0.46814534140796193 s
+Evaluating Final Parameters ...
+
+  0%|          | 0/80 [00:00<?, ?it/s]
+  1%|▏         | 1/80 [00:02<03:40,  2.79s/it]
+  5%|▌         | 4/80 [00:02<00:42,  1.79it/s]
+  9%|▉         | 7/80 [00:03<00:20,  3.59it/s]
+ 12%|█▎        | 10/80 [00:03<00:12,  5.73it/s]
+ 16%|█▋        | 13/80 [00:03<00:08,  8.16it/s]
+ 20%|██        | 16/80 [00:03<00:05, 10.92it/s]
+ 24%|██▍       | 19/80 [00:03<00:04, 13.66it/s]
+ 28%|██▊       | 22/80 [00:05<00:12,  4.50it/s]
+ 31%|███▏      | 25/80 [00:05<00:08,  6.13it/s]
+ 35%|███▌      | 28/80 [00:05<00:06,  8.05it/s]
+ 39%|███▉      | 31/80 [00:05<00:04, 10.14it/s]
+ 42%|████▎     | 34/80 [00:05<00:03, 12.40it/s]
+ 46%|████▋     | 37/80 [00:05<00:02, 14.71it/s]
+ 50%|█████     | 40/80 [00:07<00:08,  4.70it/s]
+ 54%|█████▍    | 43/80 [00:07<00:05,  6.22it/s]
+ 57%|█████▊    | 46/80 [00:07<00:04,  8.06it/s]
+ 61%|██████▏   | 49/80 [00:07<00:03, 10.08it/s]
+ 65%|██████▌   | 52/80 [00:07<00:02, 12.21it/s]
+ 69%|██████▉   | 55/80 [00:07<00:01, 14.31it/s]
+ 72%|███████▎  | 58/80 [00:08<00:01, 16.39it/s]
+ 76%|███████▋  | 61/80 [00:09<00:03,  4.84it/s]
+ 80%|████████  | 64/80 [00:09<00:02,  6.43it/s]
+ 84%|████████▍ | 67/80 [00:09<00:01,  8.25it/s]
+ 88%|████████▊ | 70/80 [00:10<00:00, 10.31it/s]
+ 91%|█████████▏| 73/80 [00:10<00:00, 12.59it/s]
+ 95%|█████████▌| 76/80 [00:10<00:00, 15.05it/s]
+ 99%|█████████▉| 79/80 [00:10<00:00, 17.33it/s]
+100%|██████████| 80/80 [00:11<00:00,  6.72it/s]
+Final Average ATE RMSE: 0.34 cm
+Average PSNR: 39.14
+Average Depth RMSE: 0.30 cm
+Average Depth L1: 0.30 cm
+Average MS-SSIM: 0.992
+Average LPIPS: 0.069
+Saving parameters to: /home/tahiti/SplaTAM/splatguard_artifacts/asoc_empirical_moo_campaign_FORCED_DIRECT_SMOKE_20260806_065106/runs/phase_b/phaseB__cond00_Replica_office1_clean_s0__balanced_prior
+
+====================================================================================================
+RETURN_CODE=0
+ELAPSED_SEC=137.889
+====================================================================================================

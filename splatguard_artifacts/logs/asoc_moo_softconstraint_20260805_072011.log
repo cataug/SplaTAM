@@ -1,0 +1,168 @@
+[2026-08-05 07:20:11] Current ASOC MOO study is still running.
+[2026-08-05 07:21:11] Current ASOC MOO study is still running.
+[2026-08-05 07:22:11] Current ASOC MOO study is still running.
+[2026-08-05 07:23:11] Current ASOC MOO study is still running.
+[2026-08-05 07:24:12] Current ASOC MOO study is still running.
+[2026-08-05 07:25:12] Current ASOC MOO study is still running.
+[2026-08-05 07:26:12] Current ASOC MOO study is still running.
+[2026-08-05 07:27:12] Current ASOC MOO study is still running.
+[2026-08-05 07:28:12] Current ASOC MOO study is still running.
+[2026-08-05 07:29:12] Current ASOC MOO study is still running.
+[2026-08-05 07:30:12] Current ASOC MOO study is still running.
+[2026-08-05 07:31:12] Current ASOC MOO study is still running.
+[2026-08-05 07:32:12] Current ASOC MOO study is still running.
+[2026-08-05 07:33:12] Current ASOC MOO study is still running.
+[2026-08-05 07:34:12] Current ASOC MOO study is still running.
+
+[2026-08-05 07:35:12] Current ASOC MOO study has finished.
+Waiting 10 seconds for CSV and JSON files to be flushed.
+
+============================================================
+PATCHING HARD CONSTRAINT INTO SOFT PENALTY
+============================================================
+
+=== PATCH VERIFICATION ===
+1033:            n_ieq_constr=0,
+output_G_occurrences=0
+
+=== MOEA/D COMPATIBILITY SMOKE TEST ===
+
+============================================================
+STARTING CLEAN 75-RUN ASOC MOO STUDY
+============================================================
+Algorithms:
+  NSGA-II
+  NSGA-III
+  MOEA/D
+  RVEA
+  AGE-MOEA2
+Objectives:
+  false_safe_rate
+  selective_error
+  intervention_rate
+  compute_cost
+Constraint model:
+  soft trust-region penalty in objective space
+Robustness:
+  nominal
+  moderate
+  conservative
+Seeds:       5
+Generations: 120
+Population:  120
+Expected:    75 runs
+Output:      /home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011
+
+[MOO] NSGA-II__nominal__seed42
+[MOO] NSGA-II__nominal__seed43
+[MOO] NSGA-II__nominal__seed44
+[MOO] NSGA-II__nominal__seed45
+[MOO] NSGA-II__nominal__seed46
+[MOO] NSGA-III__nominal__seed42
+[MOO] NSGA-III__nominal__seed43
+[MOO] NSGA-III__nominal__seed44
+[MOO] NSGA-III__nominal__seed45
+[MOO] NSGA-III__nominal__seed46
+[MOO] MOEA-D__nominal__seed42
+[MOO] MOEA-D__nominal__seed43
+[MOO] MOEA-D__nominal__seed44
+[MOO] MOEA-D__nominal__seed45
+[MOO] MOEA-D__nominal__seed46
+[MOO] RVEA__nominal__seed42
+[MOO] RVEA__nominal__seed43
+[MOO] RVEA__nominal__seed44
+[MOO] RVEA__nominal__seed45
+[MOO] RVEA__nominal__seed46
+[MOO] AGE-MOEA2__nominal__seed42
+[MOO] AGE-MOEA2__nominal__seed43
+[MOO] AGE-MOEA2__nominal__seed44
+[MOO] AGE-MOEA2__nominal__seed45
+[MOO] AGE-MOEA2__nominal__seed46
+[MOO] NSGA-II__moderate__seed42
+[MOO] NSGA-II__moderate__seed43
+[MOO] NSGA-II__moderate__seed44
+[MOO] NSGA-II__moderate__seed45
+[MOO] NSGA-II__moderate__seed46
+[MOO] NSGA-III__moderate__seed42
+[MOO] NSGA-III__moderate__seed43
+[MOO] NSGA-III__moderate__seed44
+[MOO] NSGA-III__moderate__seed45
+[MOO] NSGA-III__moderate__seed46
+[MOO] MOEA-D__moderate__seed42
+[MOO] MOEA-D__moderate__seed43
+[MOO] MOEA-D__moderate__seed44
+[MOO] MOEA-D__moderate__seed45
+[MOO] MOEA-D__moderate__seed46
+[MOO] RVEA__moderate__seed42
+[MOO] RVEA__moderate__seed43
+[MOO] RVEA__moderate__seed44
+[MOO] RVEA__moderate__seed45
+[MOO] RVEA__moderate__seed46
+[MOO] AGE-MOEA2__moderate__seed42
+[MOO] AGE-MOEA2__moderate__seed43
+[MOO] AGE-MOEA2__moderate__seed44
+[MOO] AGE-MOEA2__moderate__seed45
+[MOO] AGE-MOEA2__moderate__seed46
+[MOO] NSGA-II__conservative__seed42
+[MOO] NSGA-II__conservative__seed43
+[MOO] NSGA-II__conservative__seed44
+[MOO] NSGA-II__conservative__seed45
+[MOO] NSGA-II__conservative__seed46
+[MOO] NSGA-III__conservative__seed42
+[MOO] NSGA-III__conservative__seed43
+[MOO] NSGA-III__conservative__seed44
+[MOO] NSGA-III__conservative__seed45
+[MOO] NSGA-III__conservative__seed46
+[MOO] MOEA-D__conservative__seed42
+[MOO] MOEA-D__conservative__seed43
+[MOO] MOEA-D__conservative__seed44
+[MOO] MOEA-D__conservative__seed45
+[MOO] MOEA-D__conservative__seed46
+[MOO] RVEA__conservative__seed42
+[MOO] RVEA__conservative__seed43
+[MOO] RVEA__conservative__seed44
+[MOO] RVEA__conservative__seed45
+[MOO] RVEA__conservative__seed46
+[MOO] AGE-MOEA2__conservative__seed42
+[MOO] AGE-MOEA2__conservative__seed43
+[MOO] AGE-MOEA2__conservative__seed44
+[MOO] AGE-MOEA2__conservative__seed45
+[MOO] AGE-MOEA2__conservative__seed46
+/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/sklearn/base.py:1365: ConvergenceWarning: Number of distinct clusters (1) found smaller than n_clusters (10). Possibly due to duplicate points in X.
+  return fit_method(estimator, *args, **kwargs)
+Traceback (most recent call last):
+  File "/home/tahiti/SplaTAM/scripts/asoc_robust_moo.py", line 4198, in <module>
+    main()
+  File "/home/tahiti/SplaTAM/scripts/asoc_robust_moo.py", line 2932, in main
+    np.argmin(
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/numpy/core/fromnumeric.py", line 1325, in argmin
+    return _wrapfunc(a, 'argmin', axis=axis, out=out, **kwds)
+  File "/home/tahiti/SplaTAM/.conda_splatguard/lib/python3.10/site-packages/numpy/core/fromnumeric.py", line 59, in _wrapfunc
+    return bound(*args, **kwds)
+ValueError: attempt to get argmin of an empty sequence
+
+============================================================
+SOFT-CONSTRAINED ASOC MOO RETURNED
+============================================================
+Status: 1
+Output: /home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011
+Log:    /home/tahiti/SplaTAM/splatguard_artifacts/logs/asoc_moo_softconstraint_20260805_072011.log
+
+=== GENERATED FILES ===
+/home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011/algorithm_run_metrics.csv
+/home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011/algorithm_summary.csv
+/home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011/all_surrogate_moo_candidates.csv
+/home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011/convergence_history.csv
+/home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011/failed_moo_runs.csv
+/home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011/friedman_tests.csv
+/home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011/global_robust_pareto.csv
+/home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011/mcda_selected_policies.csv
+/home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011/pairwise_wilcoxon_holm.csv
+/home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011/preference_weight_stability.csv
+/home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011/surrogate_cross_validation.csv
+/home/tahiti/SplaTAM/splatguard_artifacts/asoc_moo_softconstraint_20260805_072011/surrogate_feature_importance.csv
+
+=== SUMMARY ===
+asoc_moo_summary.json was not generated.
+
+=== LAST 120 LOG LINES ===

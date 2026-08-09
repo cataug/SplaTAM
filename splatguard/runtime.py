@@ -212,6 +212,11 @@ class SplatGuardController:
         self.config = dict(sg_config or {})
         self.enabled = bool(self.config.get('enabled', False))
         self.mode = str(self.config.get('mode', 'collect'))
+        if self.enabled and (
+            self.mode in {'asoc', 'active', 'guard', 'online_policy'}
+            or str(self.config.get('policy', '')).lower() == 'asoc'
+        ):
+            self.mode = 'policy'
         self.output_dir = Path(output_dir)
         self.output_dir.mkdir(parents=True, exist_ok=True)
         self.dataset = str(self.config.get('dataset', 'unknown'))
@@ -237,15 +242,30 @@ class SplatGuardController:
             'n_extra': 0,
             'rollback_pose': False,
         }
+        # Inline ASOC policy parameters from config always count. This makes
+        # generated experiment configs self-contained and prevents accidental
+        # fallback to the default no-action thresholds.
+        inline_policy = {}
+        for key in ('tau_refine', 'tau_freeze', 'freeze_len', 'n_extra', 'rollback_pose'):
+            if key in self.config:
+                inline_policy[key] = self.config[key]
+        self.policy.update(inline_policy)
+
         if self.enabled and self.mode == 'policy':
             model_dir = self.config.get('model_dir')
             policy_path = self.config.get('policy_path')
-            if not model_dir or not policy_path:
-                raise ValueError('Policy mode requires model_dir and policy_path.')
-            self.predictor = RiskPredictor(model_dir, device=str(self.config.get('device', 'cuda:0')))
-            self.feature_history = deque(maxlen=self.predictor.window)
-            loaded_policy = json.loads(Path(policy_path).read_text(encoding='utf-8'))
-            self.policy.update(loaded_policy)
+
+            if model_dir:
+                self.predictor = RiskPredictor(model_dir, device=str(self.config.get('device', 'cuda:0')))
+                self.feature_history = deque(maxlen=self.predictor.window)
+            else:
+                print('[SplatGuard][WARN] policy mode has no model_dir; risk remains zero unless supplied elsewhere.')
+
+            if policy_path and Path(policy_path).exists():
+                loaded_policy = json.loads(Path(policy_path).read_text(encoding='utf-8'))
+                self.policy.update(loaded_policy)
+            elif not inline_policy:
+                raise ValueError('Policy mode requires policy_path or inline tau_refine/tau_freeze/freeze_len/n_extra.')
 
         self.csv_path = self.output_dir / 'frame_diagnostics.csv'
         self.csv_handle = self.csv_path.open('w', newline='', encoding='utf-8')

@@ -1,0 +1,35 @@
+{
+  "horizon": 10,
+  "clean_thresholds": {
+    "office0": {
+      "translation_m": 0.9604960560798643,
+      "rotation_deg": 149.23858795166012
+    },
+    "office1": {
+      "translation_m": 0.06254317723214615,
+      "rotation_deg": 5.0
+    },
+    "office2": {
+      "translation_m": 0.05,
+      "rotation_deg": 5.0
+    },
+    "rgbd_dataset_freiburg2_360_kidnap": {
+      "translation_m": 16.5303861618042,
+      "rotation_deg": 164.52876739501954
+    },
+    "rgbd_dataset_freiburg2_desk_with_person": {
+      "translation_m": 0.18759371787309634,
+      "rotation_deg": 5.566061735153198
+    },
+    "room0": {
+      "translation_m": 0.0663907598704099,
+      "rotation_deg": 5.0
+    },
+    "room1": {
+      "translation_m": 47.77792510986323,
+      "rotation_deg": 347.5314666748047
+    }
+  },
+  "rows": 62089,
+  "runs": 41
+}
